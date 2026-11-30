@@ -80,7 +80,7 @@
     "textlint-rule-prh": "^6.1.1",
     "tsx": "^4.23.15",
     "typescript": "^5.0.0",
-    "wrangler": "^4.156.1",
+    "wrangler": "^4.166.0",
     "yaml": "^2.9.1"
   },
   "overrides": {
