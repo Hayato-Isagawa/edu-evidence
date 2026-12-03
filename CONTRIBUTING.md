@@ -167,20 +167,15 @@ Claude Code のサブエージェントを **作業フローの各段階に組�
 
 | 場面 | エージェント | 主な用途 |
 |---|---|---|
-| UI / デザインシステム変更時 | `a11y-architect` | WCAG 2.2 準拠チェック。教員・保護者向けなのでアクセシビリティは中核価値 |
 | JSON-LD / meta / sitemap 関連 | `seo-specialist` | 構造化データ・Core Web Vitals・キーワードマッピング監査 |
-| パフォーマンス監査 | `performance-optimizer` | バンドルサイズ・レンダリング・OG 生成時間 |
-| dead code 除去 | `refactor-cleaner` | knip / depcheck / ts-prune で未使用コード検出 |
-| 新機能の計画フェーズ | `planner` | 実装前の設計レビュー |
-| E2E / ユニットテスト設計 | `tdd-guide` | テスト駆動の支援 |
 | 例外の握り潰し検出 | `silent-failure-hunter` | try-catch の黙殺・無効データのスルーを検出 |
 | PR のテストカバレッジ評価 | `pr-test-analyzer` | 行動カバレッジ観点のレビュー |
 
 ### 使い分けの原則
 
 - **執筆系のフロー**(`pre-write-verifier` → 執筆 → `content-reviewer` →(数値・帰属を含むもののみ)`adversarial-verifier`)は、新規コラム / 戦略ページを書くたびに回す
-- **汎用エージェントは場面駆動**(UI 変更時に a11y-architect、等)
-- **運営者が修正を行う** 前提で、カスタム 2 種は指摘のみ(`Edit` / `Write` なし)
+- **汎用エージェントは場面駆動**(JSON-LD を変えたときに seo-specialist、等)
+- **運営者が修正を行う** 前提で、カスタム 3 種は指摘のみ(`Edit` / `Write` なし)
 - 汎用エージェントの出力が大きすぎる場合は Issue に貼って段階的に対応する
 
 ### 姉妹サイト(edu-watch)との扱い

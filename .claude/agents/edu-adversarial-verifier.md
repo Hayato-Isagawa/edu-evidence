@@ -114,7 +114,7 @@ tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 対象 / 対象外(SKIP 理由)
 
 ## 総合判定
-CLEAR / HOLD
+CLEAR / HOLD / SKIP(適用範囲外のときだけ)
 
 ## 検証した主張と判定
 | 主張(数値 / 帰属) | 観点 | 原典での確認 | 判定 |
@@ -139,6 +139,7 @@ CLEAR / HOLD
 
 - **HOLD**: CHALLENGED が 1 件でもある(数値・帰属の食い違い = 公開すれば訂正が必要)、観点 3 で主張の頑健性に重大な疑義、または軽微でない UNVERIFIABLE(確かめられないグラフの数値を含む)が残る
 - **CLEAR**: 対象の全主張が CONFIRMED、残るは軽微な UNVERIFIABLE のみ
+- **SKIP**: 適用範囲外(冒頭の「適用範囲ゲート」の判定)。このときは「検証した主張と判定」以下の欄を書かない
 - **CONFIRMED は独立に原典確認できたものだけ**。本文の記載や記憶を根拠に CONFIRMED にしない
 
 ## 使い方の想定
