@@ -66,7 +66,7 @@
 ## 重要ルール・ADR への即引きポインタ
 
 - 一次研究ドメイン限定: `docs/CONTENT_GUIDELINES.md` Rule 1.2b
-- glossary 等メタデータ層の定義も一次源で裏を取る(`src/data/glossary.ts` の定義文と数値): 同 Rule 1.1
+- glossary 等メタデータ層の定義も一次源で裏を取る(`src/data/glossary.ts` の定義文と数値): 同 Rule 1.9
 - コンテンツ編集の前にプランモードで対象ファイルと出典を宣言し、承認を得てから抜ける
   (`src/content/` 配下・changelog・ADR)
 - changelog は読み手の行動や体験が変わる変更だけ書く: `CONTRIBUTING.md`「changelog を同じ PR で更新する」/ ADR 0023
