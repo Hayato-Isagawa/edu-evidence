@@ -19,6 +19,48 @@ test.describe("トップページ", () => {
     expect(count).toBeGreaterThanOrEqual(70);
   });
 
+  test("カテゴリのボタンは押したものだけが aria-pressed=true になり、一覧が絞られる", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const buttons = page.locator(".cat-btn");
+    await expect(buttons).toHaveCount(6);
+    await expect(buttons.filter({ hasText: "すべて" })).toHaveAttribute(
+      "aria-pressed",
+      "true"
+    );
+    const total = await page.locator("#strategy-list > a").count();
+
+    await buttons.filter({ hasText: "認知科学" }).click();
+    for (const button of await buttons.all()) {
+      const label = (await button.textContent())?.trim();
+      await expect(button).toHaveAttribute(
+        "aria-pressed",
+        label === "認知科学" ? "true" : "false"
+      );
+    }
+    const shown = Number.parseInt(
+      (await page.locator("#count-display").textContent()) ?? "",
+      10
+    );
+    expect(shown).toBeGreaterThan(0);
+    expect(shown).toBeLessThan(total);
+  });
+
+  test("並び替えのボタンは押したものだけが aria-pressed=true になる", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const effect = page.locator("#sort-effect");
+    const evidence = page.locator("#sort-evidence");
+    await expect(effect).toHaveAttribute("aria-pressed", "true");
+    await expect(evidence).toHaveAttribute("aria-pressed", "false");
+
+    await evidence.click();
+    await expect(effect).toHaveAttribute("aria-pressed", "false");
+    await expect(evidence).toHaveAttribute("aria-pressed", "true");
+  });
+
   test("フッターの CC BY-SA 4.0 がライセンスの説明ページへ別タブでリンクしている", async ({
     page,
   }) => {
