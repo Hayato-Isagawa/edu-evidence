@@ -489,11 +489,18 @@ const currentFor = (href: string) => {
           bubble.dataset.state = "visible";
           var rect = el.getBoundingClientRect();
           var bw = bubble.offsetWidth;
-          var left = rect.left + rect.width / 2 - bw / 2;
+          var left = rect.left;
           if (left < 8) left = 8;
           if (left + bw > window.innerWidth - 8) left = window.innerWidth - 8 - bw;
           bubble.style.left = left + "px";
-          bubble.style.top = (rect.top - bubble.offsetHeight - 8 + window.scrollY) + "px";
+          // 上に出すと sticky のヘッダーにかかるときは、用語の下に出す
+          var header = document.querySelector(".site-header");
+          var headerBottom = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+          var top = rect.top - bubble.offsetHeight - 8;
+          var below = top < headerBottom + 8;
+          if (below) top = rect.bottom + 8;
+          bubble.dataset.placement = below ? "below" : "above";
+          bubble.style.top = (top + window.scrollY) + "px";
           bubble.style.position = "absolute";
         }
 

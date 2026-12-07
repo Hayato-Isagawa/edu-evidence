@@ -326,22 +326,22 @@ const featuredConcerns = featuredConcernSlugs.map((slug) => {
 
       <div class="flex flex-wrap items-center gap-2 px-2">
         <span class="text-xs text-sub">カテゴリ</span>
-        <button data-category="all" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-accent text-accent bg-accent/5 motion-safe:transition cursor-pointer">
+        <button type="button" data-category="all" aria-pressed="true" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           すべて
         </button>
-        <button data-category="指導法" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
+        <button type="button" data-category="指導法" aria-pressed="false" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           指導法
         </button>
-        <button data-category="認知科学" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
+        <button type="button" data-category="認知科学" aria-pressed="false" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           認知科学
         </button>
-        <button data-category="制度・環境" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
+        <button type="button" data-category="制度・環境" aria-pressed="false" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           制度・環境
         </button>
-        <button data-category="知っておくべき知見" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
+        <button type="button" data-category="知っておくべき知見" aria-pressed="false" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           知っておくべき知見
         </button>
-        <button data-category="家庭・外部" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
+        <button type="button" data-category="家庭・外部" aria-pressed="false" class="cat-btn font-mono text-[11px] tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out">
           家庭・外部
         </button>
       </div>
@@ -349,14 +349,18 @@ const featuredConcerns = featuredConcernSlugs.map((slug) => {
       <div class="flex items-center gap-3 px-2">
         <span class="text-xs text-sub">並び替え</span>
         <button
+          type="button"
           id="sort-effect"
-          class="font-mono text-[11px] uppercase tracking-widest px-3 py-1 rounded-full border border-accent text-accent bg-accent/5 motion-safe:transition cursor-pointer"
+          aria-pressed="true"
+          class="font-mono text-[11px] uppercase tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out"
         >
           効果量順
         </button>
         <button
+          type="button"
           id="sort-evidence"
-          class="font-mono text-[11px] uppercase tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out"
+          aria-pressed="false"
+          class="font-mono text-[11px] uppercase tracking-widest px-3 py-1 rounded-full border border-line text-sub hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-bg cursor-pointer motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-out"
         >
           エビデンス強さ順
         </button>
@@ -386,8 +390,6 @@ const featuredConcerns = featuredConcernSlugs.map((slug) => {
       const list = document.getElementById("strategy-list");
       const btnEffect = document.getElementById("sort-effect");
       const btnEvidence = document.getElementById("sort-evidence");
-      const active = "border-accent text-accent bg-accent/5";
-      const inactive = "border-line text-sub";
 
       function sortList(key: string) {
         if (!list) return;
@@ -409,8 +411,8 @@ const featuredConcerns = featuredConcernSlugs.map((slug) => {
 
       function setActive(btn: HTMLElement | null, other: HTMLElement | null) {
         if (!btn || !other) return;
-        btn.className = btn.className.replace(inactive, active);
-        other.className = other.className.replace(active, inactive);
+        btn.setAttribute("aria-pressed", "true");
+        other.setAttribute("aria-pressed", "false");
       }
 
       btnEffect?.addEventListener("click", () => {
@@ -443,9 +445,7 @@ const featuredConcerns = featuredConcernSlugs.map((slug) => {
 
         catBtns.forEach((btn) => {
           const isActive = btn.dataset.category === cat;
-          btn.className = btn.className
-            .replace(active, inactive)
-            .replace(inactive, isActive ? active : inactive);
+          btn.setAttribute("aria-pressed", String(isActive));
         });
       }
 

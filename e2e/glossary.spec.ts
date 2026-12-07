@@ -26,6 +26,93 @@ test.describe("用語ツールチップ", () => {
     const bubble = page.locator('.glossary-bubble[data-state="visible"]');
     await expect(bubble).toContainText(expectedText!);
   });
+
+  for (const { name, gap, placement } of [
+    {
+      name: "ヘッダーの直下の用語では、ヘッダーにかからないよう下に出る",
+      gap: 10,
+      placement: "below",
+    },
+    { name: "上に余裕のある用語では、上に出る", gap: 300, placement: "above" },
+  ]) {
+    test(name, async ({ page }) => {
+      await page.goto("/strategies/metacognition/");
+      const tip = page.locator(".glossary-tip").first();
+      // 用語の上端をヘッダーの下端から gap px の位置に合わせる(smooth スクロールを避ける)
+      await tip.evaluate((el, gap) => {
+        const headerBottom = document
+          .querySelector(".site-header")!
+          .getBoundingClientRect().bottom;
+        const top =
+          el.getBoundingClientRect().top + window.scrollY - headerBottom - gap;
+        window.scrollTo({ top, behavior: "instant" });
+      }, gap);
+      await tip.hover();
+      const bubble = page.locator('.glossary-bubble[data-state="visible"]');
+      await expect(bubble).toBeVisible();
+      await expect(bubble).toHaveAttribute("data-placement", placement);
+      const box = await bubble.evaluate((el) =>
+        el.getBoundingClientRect().toJSON()
+      );
+      const tipBox = await tip.evaluate((el) =>
+        el.getBoundingClientRect().toJSON()
+      );
+      const headerBottom = await page
+        .locator(".site-header")
+        .evaluate((el) => el.getBoundingClientRect().bottom);
+      expect(box.top).toBeGreaterThanOrEqual(headerBottom);
+      if (placement === "below")
+        expect(box.top).toBeGreaterThanOrEqual(tipBox.bottom);
+      else expect(box.bottom).toBeLessThanOrEqual(tipBox.top);
+      // 横は用語の左端から始まる(右端に当たらない位置の用語なので寄せは起きない)
+      expect(Math.abs(box.left - tipBox.left)).toBeLessThanOrEqual(1);
+    });
+  }
+
+  test("出したままスクロールすると、ヘッダーの上ではなく下を通る", async ({
+    page,
+  }) => {
+    await page.goto("/strategies/metacognition/");
+    const tip = page.locator(".glossary-tip").first();
+    await tip.evaluate((el) => {
+      const headerBottom = document
+        .querySelector(".site-header")!
+        .getBoundingClientRect().bottom;
+      window.scrollTo({
+        top:
+          el.getBoundingClientRect().top + window.scrollY - headerBottom - 10,
+        behavior: "instant",
+      });
+    });
+    // フォーカスで出すと、スクロールしても閉じない
+    await page.keyboard.press("Tab");
+    await tip.focus();
+    const bubble = page.locator('.glossary-bubble[data-state="visible"]');
+    await expect(bubble).toBeVisible();
+    await page.evaluate(() =>
+      window.scrollBy({ top: 80, behavior: "instant" })
+    );
+    // 吹き出しとヘッダーが重なる点で、手前に描かれているのはどちらか。吹き出しは
+    // pointer-events:none でヒットテストから外れるので、測る間だけ戻す
+    const onTop = await bubble.evaluate((el) => {
+      const header = document.querySelector(".site-header")!;
+      const b = el.getBoundingClientRect();
+      const h = header.getBoundingClientRect();
+      if (!(b.top < h.bottom && b.bottom > h.top)) return "no-overlap";
+      el.style.pointerEvents = "auto";
+      const hit = document.elementFromPoint(
+        b.left + b.width / 2,
+        (Math.max(b.top, h.top) + h.bottom) / 2
+      );
+      el.style.pointerEvents = "";
+      return header.contains(hit)
+        ? "header"
+        : hit === el
+          ? "bubble"
+          : String(hit?.tagName);
+    });
+    expect(onTop).toBe("header");
+  });
 });
 
 test.describe("用語ツールチップ(タッチ)", () => {
