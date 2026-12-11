@@ -32,7 +32,7 @@
 
 ## セットアップ
 
-Node.js のバージョンは `.tool-versions` で固定(`nodejs 26.13.1`)。[mise](https://mise.jdx.dev/) を推奨。
+Node.js のバージョンは `.tool-versions` で固定(`nodejs 26.15.0`)。[mise](https://mise.jdx.dev/) を推奨。
 
 ```bash
 # クローン

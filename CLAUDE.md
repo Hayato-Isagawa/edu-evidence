@@ -10,7 +10,7 @@
 
 ## 環境
 
-Node.js のバージョンは `.tool-versions` で固定している(`nodejs 26.13.1`。版の決定は ADR 0046、`engines` と `packageManager` は ADR 0047)。[mise](https://mise.jdx.dev/) を使う前提。
+Node.js のバージョンは `.tool-versions` で固定している(`nodejs 26.15.0`。26 LTS に上げた決定は ADR 0046、`engines` と `packageManager` は ADR 0047)。[mise](https://mise.jdx.dev/) を使う前提。
 
 ```bash
 mise install               # .tool-versions に従って Node 26 を導入
