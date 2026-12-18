@@ -2,7 +2,7 @@
 title: 給食無償化は何を変えるのか — 政策目的とエビデンスを整理する
 summary: 2026年4月、公立小学校の給食が全国一律で無償化された。この政策は何を目的としていて、研究は何を示しているのか。自治体の政策目的、米国主軸の先行研究、そして日本の制度文脈との差を整理する。
 date: "2026-04-14"
-lastVerified: "2026-06-01"
+lastVerified: "2026-12-18"
 tags: ["給食", "政策", "格差"]
 relatedStrategies: ["breakfast-skipping", "early-years-intervention"]
 series:
@@ -79,6 +79,25 @@ series:
 
 この「対象を絞った型のほうが効く」という示唆は、現実の政策選択にも表れています。英国(イングランド)は 2025 年 6 月、[2026 年 9 月から、低所得世帯向けの公的給付(Universal Credit)を受けるすべての家庭の子どもを無償給食の対象に加える](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals)と発表しました。2018 年以来の「世帯年収 7,400 ポンド未満」という所得要件を撤廃する拡大で、50 万人超が新たに対象になります。日本が所得制限なしの一律無償化に進んだのに対し、英国は **支援対象を絞った型(means-tested)を広げる** 方向を選びました。同じ「給食無償化」でも、一律で配るか対象を絞るかで設計思想は分かれており、先進国メタ分析が効果を認めたのは後者の型でした。
 
+### ロンドンの 2 年間の評価も、学力の上乗せは 0 ヶ月
+
+英国では、所得制限なしの無償化を地域単位で行った例の評価も出ています。英国の教育基金財団 EEF(Education Endowment Foundation)は 2026 年 12 月、[ロンドンの給食無償化の最終評価](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/universal-primary-free-school-meals-in-london-evaluation) を公表しました。評価したのはロンドン大学教育研究所(UCL Institute of Education)の Hardman・Sims らです。ロンドンは 2023 年 9 月から、公立小学校の 7〜11 歳の学年(KS2)の全員に、所得を問わず給食を無償で出しています。4〜7 歳の学年は、2014 年から国の制度で無償です。
+
+導入から 2 年後に、小学校の最終学年(Year 6、10〜11 歳)の全国テストの成績を、ロンドン外の似た児童と比べました。結果は **効果量 0.02、月数に換算して 0 ヶ月** で、EEF はこの結果の確実性を「高い」と評価しています。
+
+報告書は、効果が出なかった理由の候補として次の点を挙げています。
+
+- 恩恵が大きかったのは、所得基準をわずかに上回り、給食費の支払いに苦しんでいた比較的少数の家庭だった
+- 導入前から、学校が未納分を肩代わりするなどして、食に困る家庭を支えていた
+- 最終学年の児童は、ほかの学年より給食を食べる割合が低かった
+- 受けた期間が 2 年と短い一方で、全国テストは何年分もの学習の積み上げを測る
+
+このため読み方としては、「学力効果が無いと確定した」ではなく、「2 年後の時点では上乗せが測れなかった」となります。
+
+出席は、年に 0.63 日ほど増えたと推定されています。ただし事前に計画した 2 つの比較は、比べる前提が成り立たず使えませんでした。そこで、データを見た後に、ロンドン内で先に無償化していた 5 区のうち 2 区との比較に切り替えています。事前に計画した比較のうち、ロンドン外の児童との比較では逆向きの値が出ていました。また、1 年目の中間報告は、出席について結論を出していませんでした。EEF の確実性の評価も、学力の結果にしか付いていません。報告書の著者は出席の改善を因果効果とみていますが、本サイトでは、これらの点から「示唆」として扱います。
+
+また、ロンドンは弁当も選べる地域です。学校が答えた調査では、KS2 の児童が給食を食べる割合は、導入前の 60.9% から 2 年目には 79.9% に上がっています。ただしこの調査は、約 2,100 校のうち 87 校の回答と小さく、報告書は慎重に読むよう注記しています。無償化によって、給食を食べる子そのものが増えた変化と言えます。全員給食が原則の日本とは変化の中身が違うため、出席の推定をそのまま日本に当てはめることはできません(後段「米国研究の指標を日本に転用する際の注意」を参照)。
+
 ### 中室牧子氏の指摘との整合
 
 教育経済学者の中室牧子氏は、[幼児教育無償化に関する講演](https://www.hitachi-zaidan.org/mirai/02/symposium/nakamuro-01.html) で、「無償化は経済的に恵まれた層にもメリットがあるため、格差是正に直結しない」と指摘しています。給食無償化でも同じ構造が研究データに表れており、**所得制限なしの一律無償化は、格差是正の手段としては限定的** という評価は研究結果とも一致します。
@@ -111,6 +130,7 @@ series:
 - 米国研究で確認されている参加率・出席率・肥満・停学率の改善は、**米国 NSLP 固有の制度文脈に依拠した効果指標** であり、日本の学校給食法・就学援助・徴収運用・栄養基準告示の前提では同等の効果として転用できない
 - 学力への効果は小さく、かつ **貧困層より非貧困層のほうが大きく出る**(Schwartz & Rothbart 2020 / Cohen 2021)
 - 先進国メタ分析は **所得制限なしの一律無償化の効果は最小限** と結論。所得制限型の支援のほうが効果が大きい(Ayllón & Lado 2025)
+- 英国ロンドンの 2 年間の評価でも、学力の上乗せは **0 ヶ月**。出席の小さな改善は示唆にとどまる(EEF 2026)
 - 日本固有の文脈で確実に発生する変化(徴収業務の消滅、海外実装データから予見される効果)は姉妹コラム [給食無償化、日本は周回遅れ](/columns/school-lunch-free-followup) で扱う
 
 給食無償化を「学力を上げる施策」として評価すると、エビデンス上は期待が裏切られることになります。一方 **「子育て家庭の生活基盤を下支えする施策」** として評価すれば、月額 5,200 円相当の家計支援自体に合理性があり、就学援助対象外の中間層に届く点で意義があります。**何を期待するか** が、評価の分かれ目になります。
@@ -133,3 +153,5 @@ series:
 - Cohen, J. F. W., et al. (2021). [Universal School Meals and Associations with Student Participation, Attendance, Academic Performance, Diet Quality, Food Security, and Body Mass Index: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8000006/). *Nutrients*, 13(3), 911. — 高所得層で効果が大きいと報告。
 - Schwartz, A. E., & Rothbart, M. W. (2020). [Let Them Eat Lunch: The Impact of Universal Free Meals on Student Performance](https://onlinelibrary.wiley.com/doi/abs/10.1002/pam.22175). *Journal of Policy Analysis and Management*, 39(2), 376–410. — NYC 中学校での差分の差分分析。非貧困層・貧困層別の効果量を報告。
 - Department for Education (2025). [Over half a million more children to get free school meals](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals). 2025-06-04 公表. — イングランドで 2026 年 9 月(2026/27 学年度)から低所得世帯向けの公的給付(Universal Credit)を受ける全家庭の児童に無償給食を拡大。2018 年以来の所得要件(世帯年収 7,400 ポンド未満)を撤廃し、50 万人超が新規対象。一律ではなく means-tested の拡大(政策発表)。
+- Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2026). [Universal Primary Free School Meals in London: Final report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — ロンドンの公立小学校で 2023 年 9 月に始まった KS2 の給食無償化を、差分の差分法で 2 年間評価。KS2 の平均点は効果量 0.02(95% 信頼区間 0.01〜0.03)・0 ヶ月で、確実性は高い。出席は年 0.63 日の増加と推定したが、事前に計画した比較は前提が成り立たず、ロンドン内で先に無償化した 2 区との比較に切り替えた分析。
+- Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2025). [Universal Primary Free School Meals in London: Interim report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_interim-evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — 導入 1 年目の中間報告。出席への効果は、比べる前提が成り立たず結論が出ないとした。
