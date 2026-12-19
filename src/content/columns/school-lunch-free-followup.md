@@ -2,7 +2,7 @@
 title: 給食無償化、日本は周回遅れ — 海外 80 年の実装データから見える期待と落とし穴
 summary: 2026 年 4 月、日本は公立小学校の給食を全国一律で無償化した。だがフィンランドは 1948 年から、スウェーデンは 1969 年完了、韓国は 2021 年全面と、多くの国は何十年も前から所得制限なしの給食無償化を実施している。海外の長期検証データを並べて、日本がこれから経験する効果と踏みやすい轍を整理する。
 date: "2026-04-25"
-lastVerified: "2026-07-02"
+lastVerified: "2026-12-18"
 tags: ["給食", "政策", "検証", "働き方改革"]
 relatedStrategies: ["breakfast-skipping", "early-years-intervention"]
 series:
@@ -90,11 +90,13 @@ series:
 
 さらに文科省 [「学校給食費の無償化を実施する各教育委員会における取組の実態調査」](https://www.mext.go.jp/content/20240612-mxt-kenshoku-000036402-1.pdf)(2024 年 6 月公表、令和 5 年度実施分)が、独自無償化を実施していた 722 自治体を対象に調査しています。**199 自治体(約 27.6%)が「給食費の徴収や未納者等への対応負担の解消」を無償化の効果として挙げました**。働き方改革と直結する変化として、現場で確実に観察される影響です。給特法改正(2026 年 4 月施行、教職調整額の段階引き上げ)と並走する文脈に位置づきます。
 
+海外でも同じ変化が報告されています。ロンドンは 2023 年 9 月に、公立小学校の 7〜11 歳の学年の給食を無償化しました。英国の教育基金財団 EEF の評価(2026 年 12 月の最終報告)では、調査に回答した学校の約 70% が、給食費の支払い処理と未納の督促の事務が減ったと答えています。ただし、保護者が給食を事前に予約する仕組みを残した学校では、事務の減り方が小さかったとされています。
+
 加えて、督促業務の消滅は教師期待バイアスを抑える接点でも副次的に意味があります。教師期待バイアス(ゴーレム効果 / ピグマリオン効果)は近年の追試・メタ分析では「文脈依存」と整理され、確立された普遍効果とは見なされていません(整理は [教師の期待とラベルは子どもの未来を決めるか](/columns/pygmalion-and-labeling-reconsidered) を参照してください)。給食費未納と教師期待を直接結びつけた研究も確認できないため、本コラムでの位置づけは「未納督促という接点が消滅することで、教師期待バイアスが入り込む経路の一つが減る可能性」にとどまります。
 
-## 質と逆進性の落とし穴 — 他国が踏んだ轍
+## 質の落とし穴と申請減少の懸念 — 他国の実装後に見えた課題
 
-長期データから見える効果と並んで、**他国が実装後に踏んだ轍** も明確に出ています。日本でも同じ問題が起こりうるので、無視できません。
+長期データから見える効果と並んで、**他国が実装した後に見えた課題** も報告されています。日本でも同じ問題が起こりうるので、無視できません。
 
 ### スウェーデン: 栄養基準は法制化後も半分しか改善しなかった
 
@@ -104,13 +106,17 @@ series:
 
 日本でも、無償化財源は児童 1 人あたり月額 5,200 円相当ですが、自治体の調達コスト・地場産食材率・栄養基準遵守状況には既に差があります。**実装後の質的バラつきを継続監視する仕組み**(検証実施率 16.5% を引き上げる)が、海外の轍を避けるための前提条件です。
 
-### ウェールズ: 全員一律化で逆進的な副作用が出ている
+### 英国: 所得基準の支援への登録が減ることが心配された
 
-英国ウェールズは 2022 年に開始した一律給食無償化を 2024 年 9 月に小学校全学年で完了させました。ウェールズ政府委託で ICF / Arad が実施した [中間評価(2026 年 2 月公表)](https://www.gov.wales/sites/default/files/statistics-and-research/2026-02/evaluation-of-welsh-governments-universal-free-school-meals-policy-interim-report.pdf) は、取り込み 69%、家計圧迫の緩和、スティグマ解消といった成果を確認しました。一方で、想定外の副作用も報告しています。
+英国ウェールズは 2022 年 9 月に始めた一律給食無償化を、2024 年 9 月までに小学校全学年に広げました。ウェールズ政府が ICF と Arad Research に委託した [中間評価(2026 年 2 月公表)](https://www.gov.wales/sites/default/files/statistics-and-research/2026-02/evaluation-of-welsh-governments-universal-free-school-meals-policy-interim-report.pdf) は、給食を食べる割合 69%(2024 年 7 月の平均)、家計の負担の緩和、スティグマの軽減を報告しました。
 
-全員一律化により、**最貧困層が pupil premium(日本の就学援助に相当)の申請をしなくなり、学用品費・修学旅行費などの追加支援が届きにくくなった** という現象です。給食費の支払い負担が消えたことで、申請動機そのものが弱まったためと評価では分析されています。
+一方で、学校職員と自治体の担当者の多くは、意図しない結果として、**所得基準の無償給食(eFSM)に登録する保護者が減った** と受け止めています。eFSM の登録は、給食だけでなく、制服の補助や校外学習の費用の補助など、日本の就学援助に近い支援の入口にもなっています。職員の中には、給食が全員無償になったので申請はもう要らないと、保護者が誤解しているとみる人もいました。
 
-日本では、就学援助は給食費以外にも学用品・通学・校外活動・修学旅行など多項目をカバーしています。**給食費が消えたことで全体の申請率が下がれば、最貧困層への他項目支援が結果的に縮小しかねません**。これは全員一律化の「逆進性」と呼ばれる副作用で、ウェールズが先に踏んだ轍を日本も踏みうる構造を持っています。
+ただし評価は、別の要因も挙げています。所得基準(年 7,400 ポンド)が据え置かれたまま最低賃金が上がり、対象から外れた世帯がある可能性です。また、以前の eFSM の数字には誤って分類された児童が含まれていて、その訂正で率が下がった面もあるとしています。学校への追加予算(Pupil Development Grant)の総額は、実際には減っていません。そのうえで評価は、定量のデータが無いため、登録が変わった理由は特定できないとしています。
+
+同じ心配は、2023 年 9 月に無償化したロンドンでも出ました。EEF の評価では、1 年目の調査に回答した学校の 55% が、所得基準の無償給食への登録が減ったと考えていました。ただし国の学校統計では、導入 1 年目までに、学校への追加予算(Pupil Premium)の対象となる子の登録は、ロンドン全体で減っていませんでした。報告書は、区が進めた自動登録や申請の呼びかけが効いた結果かもしれず、無償化の影響が無かったとは言えないと注記しています。
+
+日本では、就学援助は給食費以外にも学用品・通学・校外活動・修学旅行など多項目をカバーしています。**給食費の負担が消えたことで就学援助の申請が減れば、給食費以外の項目の支援も届きにくくなるおそれがあります**。英国の 2 地域では、このリスクが繰り返し指摘されました。ロンドンでは、自治体の自動登録などで登録を保てた可能性が示されています。申請を促す仕組みは、学校の教員の仕事として足すのではなく、自治体の制度設計(所得情報からの自動判定や案内)の側で用意するものです。
 
 ## まとめ — 何を期待し、何を監視するか
 
@@ -128,10 +134,10 @@ series:
 - 学力の直接的向上 — 効果量は小、貧困層では一層小さい
 - 全員一律化のみによる格差是正 — 高所得層にも恩恵があるため格差縮小には限界
 
-**監視すべきこと**(他国が踏んだ轍):
+**監視すべきこと**(他国の実装後に見えた課題):
 
 - 給食の質・栄養基準の自治体間ばらつき(スウェーデン法制化後も半数の項目しか有意改善しなかった事例)
-- 就学援助の他項目申請率の推移(ウェールズの逆進的副作用)
+- 就学援助の申請率の推移(ウェールズ・ロンドンで繰り返し指摘された、申請が減るリスク)
 - 検証実施率 16.5% を引き上げる仕組み(文科省 2024 課題整理)
 
 日本は 78 年遅れで同じ政策に到達しましたが、**その遅れの分だけ、他国の検証データを参照できる立場**にあります。期待を測り、監視点を決めて運用することが、政策効果を最大化する条件になります。
@@ -153,6 +159,7 @@ series:
 - Altindag, D. T., Baek, D., Lee, H., & Merkle, J. (2020). [Free Lunch for All? The Impact of Universal School Lunch on Student Misbehavior](https://doi.org/10.1016/j.econedurev.2019.101945). *Economics of Education Review*, 74: 101945. — 韓国の Free School Meal Program 段階導入を自然実験として分析。無償給食対象校で生徒間の暴力行為(physical fights)が約 35% 減少。
 - Toossi, S. (2024). State Universal Free School Meal Policies Reduced Food Insufficiency Among Children in the 2022–2023 School Year. USDA Economic Research Service [*Amber Waves* (2024-06)](https://www.ers.usda.gov/amber-waves/2024/june/state-universal-free-school-meal-policies-reduced-food-insufficiency-among-children-in-the-2022-2023-school-year) によるレビュー. — CA・ME 等の州別恒久化による子どもの食料不足発生率の低下。
 - Patterson, E., & Schäfer Elinder, L. (2015). [Improvements in school meal quality in Sweden after the introduction of new legislation—a 2-year follow-up](https://doi.org/10.1093/eurpub/cku184). *European Journal of Public Health*, 25(4), 655–660. — スウェーデン栄養基準法制化(2011)前後 2 年で 4 項目を追跡し、有意改善は食物繊維(68% → 80%)と鉄(70% → 75%)の 2 項目のみ。脂質質・ビタミン D は変化なし。
-- ICF / Arad (2026). [Evaluation of the Welsh Government's Universal Primary Free School Meals Policy: Interim Report](https://www.gov.wales/sites/default/files/statistics-and-research/2026-02/evaluation-of-welsh-governments-universal-free-school-meals-policy-interim-report.pdf). Welsh Government. — 取り込み 69%、家計圧迫緩和、ただし pupil premium 申請低下による逆進的副作用を警告。
+- Haysey, N., Smiles, B., Falla, A., Cooper, P., Cleaver, R. R., & Cross, R. (2026). [Evaluation of Welsh Government's Universal Free School Meals Policy: Interim Report](https://www.gov.wales/sites/default/files/statistics-and-research/2026-02/evaluation-of-welsh-governments-universal-free-school-meals-policy-interim-report.pdf). Welsh Government(受託は ICF と Arad Research). — 給食を食べる割合 69%(2024 年 7 月の自治体平均)、家計の負担の緩和。学校職員と自治体の担当者が、所得基準の無償給食(eFSM)への登録の減少を意図しない結果として受け止めていると報告。定量のデータが無く、理由は特定できないとする。
+- Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2026). [Universal Primary Free School Meals in London: Final report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — ロンドンの KS2 給食無償化の 2 年間の評価。学校の約 70% が支払い処理と未納督促の事務の減少を報告。1 年目に学校の 55% が所得基準の無償給食への登録減を懸念したが、学校統計では導入 1 年目までに Pupil Premium の登録の全体的な減少は見られず、自動登録などの対策の効果の可能性を注記。
 - Kuusipalo, H., & Manninen, M. (2023). [School Meals in Finland: A Case Study](https://schoolmealscoalition.org/sites/default/files/2024-05/Kuusipalo_Manninen_2023_Food_Meals_Case_Study_Finland.pdf). School Meals Coalition. — 1948 年法以来 75 年以上の継続実施記録。
 - Brennan, M., et al. (2022). [School Meals in Scotland: A Case Study](https://schoolmealscoalition.org/sites/default/files/2024-05/Brennan_etal_2022_School_Meals_Case_Study_Scotland.pdf). School Meals Coalition. — 2015 段階導入から 2022 P1–P5 完了。
