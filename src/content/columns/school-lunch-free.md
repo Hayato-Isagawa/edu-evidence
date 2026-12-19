@@ -2,7 +2,7 @@
 title: 給食無償化は何を変えるのか — 政策目的とエビデンスを整理する
 summary: 2026年4月、公立小学校の給食が全国一律で無償化された。この政策は何を目的としていて、研究は何を示しているのか。自治体の政策目的、米国主軸の先行研究、そして日本の制度文脈との差を整理する。
 date: "2026-04-14"
-lastVerified: "2026-12-18"
+lastVerified: "2026-12-19"
 tags: ["給食", "政策", "格差"]
 relatedStrategies: ["breakfast-skipping", "early-years-intervention"]
 series:
@@ -77,7 +77,7 @@ series:
 
 なお同論文の下位分析では、**所得制限型(means-tested)の給食プログラムと [朝食](/strategies/breakfast-skipping) プログラムが最も効果を生む** とも報告されています。所得制限なしの一律無償化そのものより、支援対象を絞ったプログラムのほうが効果が大きい、という示唆です。
 
-この「対象を絞った型のほうが効く」という示唆は、現実の政策選択にも表れています。英国(イングランド)は 2025 年 6 月、[2026 年 9 月から、低所得世帯向けの公的給付(Universal Credit)を受けるすべての家庭の子どもを無償給食の対象に加える](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals)と発表しました。2018 年以来の「世帯年収 7,400 ポンド未満」という所得要件を撤廃する拡大で、50 万人超が新たに対象になります。日本が所得制限なしの一律無償化に進んだのに対し、英国は **支援対象を絞った型(means-tested)を広げる** 方向を選びました。同じ「給食無償化」でも、一律で配るか対象を絞るかで設計思想は分かれており、先進国メタ分析が効果を認めたのは後者の型でした。
+この「対象を絞った型のほうが効く」という示唆は、現実の政策選択にも表れています。英国(イングランド)は 2025 年 6 月、[2026 年 9 月から、低所得世帯向けの公的給付(Universal Credit)を受けるすべての家庭の子どもを無償給食の対象に加える](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals)と発表しました。2018 年以来、Universal Credit を受ける世帯の子が無償給食の対象になるには、世帯の就労収入(税引き後、給付を除く)が[年 7,400 ポンド以下](https://www.gov.uk/apply-free-school-meals)である必要がありました。拡大でこの所得要件が給食の受給資格から外れ、50 万人超が新たに対象になります(7,400 ポンドの線は、学校への追加予算〈Pupil Premium〉の対象を決める区分として残ります)。日本が所得制限なしの一律無償化に進んだのに対し、英国は **支援対象を絞った型(means-tested)を広げる** 方向を選びました。同じ「給食無償化」でも、一律で配るか対象を絞るかで設計思想は分かれており、先進国メタ分析が効果を認めたのは後者の型でした。
 
 ### ロンドンの 2 年間の評価も、学力の上乗せは 0 ヶ月
 
@@ -122,7 +122,7 @@ series:
 - **スティグマの可視化解消** — 米国型の専用カードや韓国の段階導入混在校のような可視化機構は日本の徴収運用には存在せず、解消すべき可視化スティグマ自体が限定的
 - **肥満の減少** — 学校給食実施基準が栄養素を法定しており、無償化で「未確保だった栄養が確保される」という効果は成立しない
 
-の 4 指標は、無償化単独で「日本で新たに期待できる効果」として並べるのは適切ではありません。日本における給食無償化の効果は、2 つに整理するほうがエビデンスと制度文脈に整合します。本コラムで示した **保護者の経済的負担軽減** と、姉妹コラムで詳述する **徴収業務の消滅・海外長期検証から予見される効果** です。
+の 4 指標は、無償化単独で「日本で新たに期待できる効果」として並べるのは適切ではありません。日本における給食無償化の効果は、2 つに整理するほうがエビデンスと制度文脈に整合します。本コラムで示した **保護者の経済的負担軽減** と、姉妹コラムで詳述する **徴収業務の縮小・海外長期検証から予見される効果** です。
 
 ## まとめ
 
@@ -131,7 +131,7 @@ series:
 - 学力への効果は小さく、かつ **貧困層より非貧困層のほうが大きく出る**(Schwartz & Rothbart 2020 / Cohen 2021)
 - 先進国メタ分析は **所得制限なしの一律無償化の効果は最小限** と結論。所得制限型の支援のほうが効果が大きい(Ayllón & Lado 2025)
 - 英国ロンドンの 2 年間の評価でも、学力の上乗せは **0 ヶ月**。出席の小さな改善は示唆にとどまる(EEF 2026)
-- 日本固有の文脈で確実に発生する変化(徴収業務の消滅、海外実装データから予見される効果)は姉妹コラム [給食無償化、日本は周回遅れ](/columns/school-lunch-free-followup) で扱う
+- 日本固有の文脈で発生する変化(徴収業務の縮小、海外実装データから予見される効果)は姉妹コラム [給食無償化、日本は周回遅れ](/columns/school-lunch-free-followup) で扱う
 
 給食無償化を「学力を上げる施策」として評価すると、エビデンス上は期待が裏切られることになります。一方 **「子育て家庭の生活基盤を下支えする施策」** として評価すれば、月額 5,200 円相当の家計支援自体に合理性があり、就学援助対象外の中間層に届く点で意義があります。**何を期待するか** が、評価の分かれ目になります。
 
@@ -152,6 +152,7 @@ series:
 - Spill, M. K., et al. (2024). [Universal Free School Meals and School and Student Outcomes: A Systematic Review](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2822155). *JAMA Network Open*, 7(8), e2424082. — 米国 11,000 校超を対象とした系統的レビュー。参加率・出席率・肥満・停学に関する結果。
 - Cohen, J. F. W., et al. (2021). [Universal School Meals and Associations with Student Participation, Attendance, Academic Performance, Diet Quality, Food Security, and Body Mass Index: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8000006/). *Nutrients*, 13(3), 911. — 高所得層で効果が大きいと報告。
 - Schwartz, A. E., & Rothbart, M. W. (2020). [Let Them Eat Lunch: The Impact of Universal Free Meals on Student Performance](https://onlinelibrary.wiley.com/doi/abs/10.1002/pam.22175). *Journal of Policy Analysis and Management*, 39(2), 376–410. — NYC 中学校での差分の差分分析。非貧困層・貧困層別の効果量を報告。
-- Department for Education (2025). [Over half a million more children to get free school meals](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals). 2025-06-04 公表. — イングランドで 2026 年 9 月(2026/27 学年度)から低所得世帯向けの公的給付(Universal Credit)を受ける全家庭の児童に無償給食を拡大。2018 年以来の所得要件(世帯年収 7,400 ポンド未満)を撤廃し、50 万人超が新規対象。一律ではなく means-tested の拡大(政策発表)。
+- Department for Education (2025). [Over half a million more children to get free school meals](https://www.gov.uk/government/news/over-half-a-million-more-children-to-get-free-school-meals). 2025-06-04 公表. — イングランドで 2026 年 9 月(2026/27 学年度)から低所得世帯向けの公的給付(Universal Credit)を受ける全家庭の児童に無償給食を拡大。2018 年以来の所得要件(世帯の収入が年 7,400 ポンド未満)を給食の受給資格から外し、50 万人超が新規対象。一律ではなく means-tested の拡大(政策発表)。
+- Department for Education (2026). [Free school meals: guidance for schools and local authorities](https://www.gov.uk/government/publications/free-school-meals-guidance-for-schools-and-local-authorities). 2026-10-07 更新. — Universal Credit 受給世帯の基準は、世帯の就労収入(税引き後、給付を除く)が年 7,400 ポンド以下(Annex B)。この基準を満たす子は給食に加えて Pupil Premium の対象(Targeted FSM)、超える世帯の子は給食のみ(Expanded FSM)。
 - Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2026). [Universal Primary Free School Meals in London: Final report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — ロンドンの公立小学校で 2023 年 9 月に始まった KS2 の給食無償化を、差分の差分法で 2 年間評価。KS2 の平均点は効果量 0.02(95% 信頼区間 0.01〜0.03)・0 ヶ月で、確実性は高い。出席は年 0.63 日の増加と推定したが、事前に計画した比較は前提が成り立たず、ロンドン内で先に無償化した 2 区との比較に切り替えた分析。
 - Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2025). [Universal Primary Free School Meals in London: Interim report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_interim-evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — 導入 1 年目の中間報告。出席への効果は、比べる前提が成り立たず結論が出ないとした。
