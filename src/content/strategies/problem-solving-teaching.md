@@ -26,7 +26,7 @@ methodology:
   limitations: "小学校段階(K-5)では優位な問題解決指導法が確認されていない。発見的指導の優位は中学(6-8 年)でやや見られ、高校で明確になる(出版社抄録より逐語確認)。1992 年のメタ分析で対象研究は古く、『問題解決型学習』の操作的定義も研究間で幅広い。EEF Toolkit に問題解決型学習の項目は無い。EEF の Project Based Learning 試験はプロジェクト学習を扱った別の取り組みで、探究学習のページで紹介している。"
 lastVerified: "2026-06-13"
 culturalContext: |
-  日本の算数教育で広く実践される「問題提示 → 自力解決 → 練り上げ → まとめ」の授業構造は、**世界的に『Japanese Problem Solving』として評価** され、シンガポールや TIMSS でも参照されている。ただし日本国内では、この枠組みの効果を RCT で検証した研究は極めて限定的。『問題解決型学習』の効果は『構造化の質』に強く依存する(放任型は逆効果の可能性)。日本の算数の授業構造そのものが、この構造化を体現している面がある。
+  日本の算数教育で広く実践される「問題提示 → 自力解決 → 練り上げ → まとめ」の授業構造は、**世界的に『Japanese Problem Solving』として評価** され、シンガポールや TIMSS でも参照されている。ただし日本国内では、この枠組みの効果を RCT で検証した研究は極めて限定的。『問題解決型学習』の効果は『構造化の質』に強く依存する(放任型は逆効果の可能性)。日本の算数の授業構造そのものが、この構造化を体現している面がある。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。授業の進め方を、問題を先に出して子どもに考えさせる形に変える取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(協同学習、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -68,6 +68,13 @@ culturalContext: |
 - Stigler, J. W., & Hiebert, J. (1999). *The Teaching Gap: Best Ideas from the World's Teachers for Improving Education in the Classroom*. Free Press. — 日本の授業研究と問題解決型学習の強みを国際的に紹介した著作。
 - Kapur, M. (2014). [Productive failure in learning math](https://doi.org/10.1111/cogs.12107). *Cognitive Science*, 38(5), 1008–1022. — 最初に「失敗」する経験が、その後の理解を深めることを実証。問題解決型学習の理論的根拠を補強。
 - Hembree, R. (1992). [Experiments and relational studies in problem solving: A meta-analysis](https://eric.ed.gov/?id=EJ447764). *Journal for Research in Mathematics Education*, 23(3), 242–273. — 487報告を統合した問題解決研究の包括的メタ分析。図解付き問題提示と表現スキル訓練の効果、学校段階による指導法効果の違いを示した。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Collaborative learning approaches](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/collaborative-learning-approaches). — 費用は very low で、学校の費用は主に教員の研修と教材
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 

@@ -29,7 +29,7 @@ methodology:
     url: "https://link.springer.com/article/10.1007/s10648-017-9403-9"
   limitations: "『コンセプトマップ』の定義は幅広く、実施形態(紙 vs デジタル、個人 vs ペア、評価の有無)で効果量が変動する。メタ分析は 1972〜2014 年の研究が中心で、近年のデジタルツール前提の授業とは条件が異なる可能性がある。日本の『思考ツール』実践との重なりは大きいが、効果の中核は『作成プロセスを子ども自身が経る』点にある。"
 culturalContext: |
-  日本の授業で「思考ツール」として Y字チャート・ベン図・マトリクス等が広く使われており、コンセプトマップも同じ系譜に位置づく。メタ分析では、**子ども自身が作る** 場合の効果が、読むだけの場合より大きかった。一方で EEF の 2021 年の認知科学レビューは、教師が作ったマップの方が効果的な場合や、子どもの既有知識が十分な場合に効果が出やすいとする知見も挙げ、どの形式かより、子どもが情報にどう取り組むかが大事だとしている。日本の思考ツール指導で「作成のプロセス」と「振り返り」を強化することで、追加の効果が期待できる。
+  日本の授業で「思考ツール」として Y字チャート・ベン図・マトリクス等が広く使われており、コンセプトマップも同じ系譜に位置づく。メタ分析では、**子ども自身が作る** 場合の効果が、読むだけの場合より大きかった。一方で EEF の 2021 年の認知科学レビューは、教師が作ったマップの方が効果的な場合や、子どもの既有知識が十分な場合に効果が出やすいとする知見も挙げ、どの形式かより、子どもが情報にどう取り組むかが大事だとしている。日本の思考ツール指導で「作成のプロセス」と「振り返り」を強化することで、追加の効果が期待できる。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。紙と鉛筆で、概念どうしの関係を図に描かせる取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(フィードバック、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -68,6 +68,13 @@ culturalContext: |
 
 - Nesbit, J. C., & Adesope, O. O. (2006). [Learning with concept and knowledge maps: A meta-analysis](https://doi.org/10.3102/00346543076003413). *Review of Educational Research*, 76(3), 413–448. — 55研究のメタ分析。コンセプトマップの学習効果を教科横断的に確認。自作マップの方が既成マップの読解より効果が高いことを示した。
 - Novak, J. D., & Cañas, A. J. (2008). The theory underlying concept maps and how to construct and use them. IHMC Technical Report. — コンセプトマップの理論的背景と実践的な作成方法を体系的に整理。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). — 費用は very low で、学校の費用は主に研修
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 

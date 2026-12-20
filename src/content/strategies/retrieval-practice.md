@@ -30,7 +30,7 @@ methodology:
     url: "https://journals.sagepub.com/doi/abs/10.3102/0034654316689306"
   limitations: "テスト形式で効果量が変わり、形式を混ぜたテスト(g = 0.80)と選択式(0.70)が大きかった。最終テストまでの間隔は、1 日未満より 1〜6 日の方が大きかった(0.82)。練習テストは 1 回の方が 2 回以上より大きかった(0.70 対 0.51)。フィードバックの有無では有意な差がなかった(0.63 対 0.60)。学校段階では中等教育が最も大きかった(0.83。小学校 0.64・高等教育 0.60)。教室(0.67)と実験室(0.62)で差はなかった。"
 culturalContext: |
-  日本の教室では『テスト = 評価・成績』という文化が強く、**『学ぶためのテスト』**という位置づけの転換が必要。小テストを点数化せず、「何を覚えていたか自分で確認するための道具」として運用する工夫が鍵。ただし、既に日本の小学校で広く行われている「漢字ドリル」「計算プリント」「百マス計算」は検索練習の性質を持っており、認知科学的な裏付けがある実践と言える。
+  日本の教室では『テスト = 評価・成績』という文化が強く、**『学ぶためのテスト』**という位置づけの転換が必要。小テストを点数化せず、「何を覚えていたか自分で確認するための道具」として運用する工夫が鍵。ただし、既に日本の小学校で広く行われている「漢字ドリル」「計算プリント」「百マス計算」は検索練習の性質を持っており、認知科学的な裏付けがある実践と言える。導入コスト(¥)は、EEF の関連する試験の費用で数えた。理科の Science Self-Testing Toolkit の試行では、学校の費用は 3 年で均して生徒 1 人あたり年 £15(代わりの教員・保護者向けの会・紙やカードを含む)、研修を担う主催校の費用は生徒 1 人あたり約 £40 で、足しても帯 1 に収まる。授業の冒頭に小テストをする Teacher Choices の試験(A Winning Start)は、費用はかからないとしている。どちらも英国の中等教育の試験で、小学校の費用を直接示したものではない。
 ---
 
 ## 一言でいうと
@@ -71,6 +71,11 @@ culturalContext: |
 - Agarwal, P. K., Nunes, L. D., & Blunt, J. R. (2021). [Retrieval practice consistently benefits student learning: A systematic review of applied research in schools and classrooms](https://doi.org/10.1007/s10648-021-09595-9). *Educational Psychology Review*, 33(4), 1409–1453. — 学校・教室で行われた検索練習の応用研究をまとめた系統的レビュー。
 - Yang, C., Luo, L., Vadillo, M. A., Yu, R., & Shanks, D. R. (2021). [Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review](https://doi.org/10.1037/bul0000309). *Psychological Bulletin*, 147(4), 399–435. — 教室で行われた 222 研究・48,478 名のメタ分析。小テストの効果は全体で g = 0.499(中程度)で、正答を示すフィードバックの有無などが効果を左右する。
 - Dunlosky, J., et al. (2013). [Improving students' learning with effective learning techniques](https://doi.org/10.1177/1529100612453266). *Psychological Science in the Public Interest*, 14(1), 4–58. — 10の学習法を評価し、検索練習を「高い有用性」と評価。
+
+### 導入コスト(¥)の出典
+
+- Education Endowment Foundation. [Science Self-Testing Toolkit](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/science-self-testing-toolkit). — 学校の費用は 3 年で均して生徒 1 人あたり年 £15、主催校は生徒 1 人あたり約 £40
+- Education Endowment Foundation. [Teacher Choices trial: A Winning Start](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/teacher-choices-trial-a-winning-start). — 費用はかからない
 
 ## 関連する学習指導要領
 
