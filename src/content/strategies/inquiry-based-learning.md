@@ -3,7 +3,7 @@ title: 探究学習
 summary: 子どもが自ら問いを持ち、調べ、考え、まとめ、表現する学習。ガイダンスを付けた探究は他の指導法より +3ヶ月(Alfieri ほか 2011, d=0.30)、ガイダンスのない発見学習は明示的な指導を下回る。ただし EEF の英国での試験は結果が分かれ、小規模な試験で +3ヶ月だった理科の探究型プログラムも、規模を広げた 2 つの試験では効果が確認されなかった。
 monthsGained: 3
 evidenceStrength: 2
-cost: 2
+cost: 1
 subjects: ["総合", "理科", "社会", "全教科"]
 grades: ["中学年", "高学年"]
 source: mixed
@@ -28,7 +28,7 @@ methodology:
     url: "https://doi.org/10.3102/0034654315627366"
   limitations: "ページ上部の効果の目安(+3ヶ月)はこのメタ分析ではなく、ガイダンス付きの探究を他の指導法と比べた Alfieri ほか(2011)の d=0.30 による。Alfieri の値は成人を対象にした研究や運動技能など教科以外の課題の研究も含み、成人の方が子どもより効果が大きく、理科に限ると d=0.11 と小さい。このメタ分析が比較したのは『探究 vs 一斉指導』ではなく『ガイダンスの多い探究 vs 少ない探究』で、d = 0.50 は探究にガイダンスを加えることの効果。研究数の制約から年齢差は確定的な結論が出ていない。EEF の Project Based Learning 試験(構造化された PBL、確実性は 5 段階中 1)でも読み書きの力への明確な効果は確認されておらず、探究型の授業を取り入れるだけで学力が上がるとは言えない。"
 culturalContext: |
-  日本の「総合的な学習の時間」は世界的にも先進的な探究学習の枠組みだが、『放任』と『ガイダンス付きの探究』の区別が曖昧な実践も多い。Lazonder & Harmsen のメタ分析が示すように、**探究にガイダンス(問いの立て方や調査の進め方への支援など。教師が出すものに限らず、教材やソフトウェアに組み込まれたものも含む)を加えると学習成果が高まる**。なお EEF の PBL 試験は構造化された PBL で行われたが、それでも読み書きの力への明確な効果は見られなかった(脱落が多く、確実性は低い)。「子どもに任せる」のではなく「探究の方法を明示的に教える」姿勢が必要。
+  日本の「総合的な学習の時間」は世界的にも先進的な探究学習の枠組みだが、『放任』と『ガイダンス付きの探究』の区別が曖昧な実践も多い。Lazonder & Harmsen のメタ分析が示すように、**探究にガイダンス(問いの立て方や調査の進め方への支援など。教師が出すものに限らず、教材やソフトウェアに組み込まれたものも含む)を加えると学習成果が高まる**。なお EEF の PBL 試験は構造化された PBL で行われたが、それでも読み書きの力への明確な効果は見られなかった(脱落が多く、確実性は低い)。「子どもに任せる」のではなく「探究の方法を明示的に教える」姿勢が必要。導入コスト(¥)は、EEF の試験報告の費用で数えた。Project Based Learning は外部の団体の支援パッケージの費用で児童 1 人あたり年約 £58(約 12,500 円)、Thinking, Doing, Talking Science は試験ごとに 1 人あたり £20〜£71.40 だった。
 ---
 
 ## 一言でいうと
@@ -82,6 +82,13 @@ culturalContext: |
 - 文部科学省 (2018). [「総合的な学習の時間の成果と課題について」](https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/__icsFiles/afieldfile/2018/10/10/1409925_4.pdf) 教育課程部会資料. — 全国学力・学習状況調査の分析から、探究のプロセスを意識的に取り入れている児童ほど各教科の正答率が高い傾向が示されている。
 - 文部科学省 (2017). [「総合的な学習の時間 学習指導要領解説」](https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm). — 探究的な学習の過程(課題設定→情報収集→整理分析→まとめ表現)を定義。日本の探究学習の公式な枠組み。
 - 国立教育政策研究所 (2023). [全国学力・学習状況調査 報告書](https://www.nier.go.jp/kaihatsu/zenkokugakuryoku.html). — 質問紙調査で「総合的な学習の時間に探究のプロセスを意識した活動に取り組んでいる」と回答した児童の割合と正答率の関連を分析。
+
+### 導入コスト(¥)の出典
+
+- Education Endowment Foundation. [Project Based Learning](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/project-based-learning). — 外部の団体の支援パッケージの費用(児童 1 人あたり年約 £58)
+- Education Endowment Foundation. [Thinking, Doing, Talking Science](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/thinking-doing-talking-science). — 1 回目の試験の費用(児童 1 人あたり年 £20)
+- Education Endowment Foundation. [Thinking, Doing, Talking Science: Effectiveness trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/thinking-doing-talking-science-effectiveness-trial). — 2 回目の試験の費用(3 年で均して児童 1 人あたり £29)
+- Education Endowment Foundation. [Thinking, Doing, Talking Science: Third trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/thinking-doing-talking-science-third-trial). — 3 回目の試験の費用(3 年で均して児童 1 人あたり年 £71.40)
 
 ### 注記
 
