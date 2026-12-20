@@ -1,8 +1,8 @@
 ---
 title: 給食無償化、日本は周回遅れ — 海外 80 年の実装データから見える期待と落とし穴
-summary: 2026 年 4 月、日本は公立小学校の給食を全国一律で無償化した。だがフィンランドは 1948 年から、スウェーデンは 1969 年完了、韓国は 2021 年全面と、多くの国は何十年も前から所得制限なしの給食無償化を実施している。海外の長期検証データを並べて、日本がこれから経験する効果と踏みやすい轍を整理する。
+summary: 2026 年 4 月、日本は公立小学校の給食費を、保護者の所得に関わらず国と都道府県が支える制度(学校給食費の抜本的な負担軽減、いわゆる給食無償化)を始めた。だがフィンランドは 1948 年から、スウェーデンは 1969 年完了、韓国は 2021 年全面と、多くの国は何十年も前から所得制限なしの給食無償化を実施している。海外の長期検証データを並べて、日本がこれから経験する効果と踏みやすい轍を整理する。
 date: "2026-04-25"
-lastVerified: "2026-12-19"
+lastVerified: "2026-12-20"
 tags: ["給食", "政策", "検証", "働き方改革"]
 relatedStrategies: ["breakfast-skipping", "early-years-intervention"]
 series:
@@ -12,21 +12,21 @@ series:
 
 ## 実施 1 ヶ月、何を検証すべきか
 
-2026 年 4 月、公立小学校の給食が全国一律で無償化されました。政策目的と先行研究のエビデンスは姉妹コラム [給食無償化は何を変えるのか — 政策目的とエビデンスを整理する](/columns/school-lunch-free) で整理した通りです。
+2026 年 4 月、公立小学校の給食費を国と都道府県が支える「学校給食費の抜本的な負担軽減」(いわゆる給食無償化)が始まりました。食材費が基準額を超える分は保護者から集めることができるため、保護者負担が 0 円になるかは自治体によります。本コラムでは、この国の制度と、自治体が独自に行ってきた無償化をまとめて「給食無償化」と呼びます。政策目的と先行研究のエビデンスは姉妹コラム [給食無償化は何を変えるのか — 政策目的とエビデンスを整理する](/columns/school-lunch-free) で整理した通りです。
 
 実施から 1 ヶ月。問題は「日本国内ではまだ何も検証できていない」ことです。
 
 [文部科学省「給食無償化」に関する課題の整理](https://www.mext.go.jp/content/20241227-mxt_kenshoku-000039428_1.pdf)(2024 年 12 月公表)によると、2023 年 9 月時点で 722 自治体が既に独自無償化を実施していました。そのうち、**成果検証を実施していたのは 119 自治体(16.5%)**、**成果目標を設定していたのは 13.4%** にとどまります。先行自治体の段階で 8 割以上が「やったが効果は測っていない」状態です。
 
-全国実施に伴う研究データが日本で蓄積されるのは、これからです。ただし **同じ政策を何十年も前から動かしてきた国は多く**、それらの検証データを読み解くことで、日本がこれから経験することはかなりの精度で予見できます。
+全国実施に伴う研究データが日本で蓄積されるのは、これからです。ただし **同じ方向の政策を何十年も前から続けてきた国は多く**、それらの検証データは、日本がこれから経験することを考える手がかりになります。
 
 ## 日本は周回遅れの参入だった
 
-所得制限なしの給食無償化(全員一律の無償化)を、国レベルまたは大規模地方レベルで既に実施している国・地域を年表に並べると、日本の位置がはっきり見えます。
+所得制限なしの給食無償化(全員一律の無償化)を、国レベルまたは大規模地方レベルで既に実施している国・地域と、日本の制度を年表に並べると、日本の位置がはっきり見えます。
 
 | 国 / 地域 | 開始年 | 対象範囲 |
 |---|---|---|
-| **フィンランド** | **1948**(全国法、世界最長) | 就学前〜高校全員 |
+| **フィンランド** | **1948**(全国で施行、世界最長) | 就学前〜高校全員 |
 | **ブラジル PNAE** | 1955 → 2009 法 11.947 で家族農業調達 30% 義務 | 公立全段階(約 4,500 万人) |
 | **スウェーデン** | 1946–1969 段階導入 → 2011 法制化 | 小〜中学校全員 |
 | **インド PM POSHAN** | 1995 → 2021 改称 | 公立 8 年生まで(約 1.18 億人) |
@@ -37,9 +37,9 @@ series:
 | **米国 California / Maine** | 2021 法、2022–23 学年実施 | 公立 K–12 全員(全米初の州恒久法) |
 | **米国 MN / MI / NM / VT / MA / NY / CO 等** | 2023–2024 学年から順次 | 公立 K–12(州により差) |
 | **英国ウェールズ** | 2022 開始 → 2024-09 完了 | 小学校全員 |
-| **日本** | **2026 年 4 月** | **公立小学校全員** |
+| **日本** | **2026 年 4 月** | **公立小学校全員**(基準額までの食材費を国と都道府県が支援。超える分は保護者負担になりうる) |
 
-フィンランドの 1948 年法から数えれば、日本は **78 年遅れ**で同じ政策に到達したことになります。
+フィンランドが全国で実施した 1948 年から数えれば、日本は **78 年遅れ**で、同じ方向の政策に踏み出したことになります。ただし日本の制度は基準額までの食材費の支援で、表の他の国・地域のような全員の無償給食とは、保護者負担が残りうる点で異なります。
 
 ## 海外の長期検証が示すもの
 
@@ -61,7 +61,7 @@ series:
 
 ### 英国: 全員一律化で入学 1 年目の子の肥満の割合が下がった
 
-イングランドは 2014 年から **UIFSM**(Universal Infant Free School Meals。公立校の入学から 3 年間、4〜7 歳の全員)を実施しています。Holford & Rabe (2022) の [*Journal of Public Economics Plus*](https://www.sciencedirect.com/science/article/pii/S2666551422000031) は、政策前後の National Child Measurement Programme データを分析した研究です。UIFSM 導入後、入学 1 年目(レセプション、4〜5 歳)の子で **BMI が約 0.041 SD 低下、肥満の割合が 0.7 ポイント低下**(政策前の平均は 9.4%)という結果です。SD は標準偏差換算の効果量で 0.2 程度から「小」が目安、0.041 SD は集団平均の微小な変化、0.7 ポイントは実数の有病率差です。
+イングランドは 2014 年から **UIFSM**(Universal Infant Free School Meals。公立校の入学から 3 年間、4〜7 歳の全員)を実施しています。Holford & Rabe (2022) の [*Journal of Public Economics Plus*](https://doi.org/10.1016/j.pubecp.2022.100016) は、政策前後の National Child Measurement Programme データを分析した研究です。UIFSM 導入後、入学 1 年目(レセプション、4〜5 歳)の子で **BMI が約 0.041 SD 低下、肥満の割合が 0.7 ポイント低下**(政策前の平均は 9.4%)という結果です。SD は標準偏差換算の効果量で 0.2 程度から「小」が目安、0.041 SD は集団平均の微小な変化、0.7 ポイントは実数の有病率差です。
 
 ### 韓国: 生徒間の暴力行為が 35% 減った
 
@@ -75,9 +75,9 @@ series:
 
 ## すでに見えている日本の変化 — 徴収業務の軽減
 
-学術検証はこれからですが、**実装直後から起きている変化** が一つあります。給食費の徴収業務の縮小です。食材費が国の基準額(完全給食で児童 1 人あたり月 5,200 円)に収まる自治体と、差額を独自に負担する自治体では、保護者から給食費を集める必要がなくなりました。一方、文部科学省の[案内](https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html)によると、基準額を超える部分は、引き続き保護者から徴収できます。差額を保護者から集める自治体では、金額は減っても徴収の事務は残ります。
+学術検証はこれからですが、**実装直後から起きている変化** が一つあります。給食費の徴収業務の縮小です。食材費が基準額(都道府県が、国の上限の月 5,200 円以下で決める。完全給食の場合)に収まる自治体と、差額を独自に負担する自治体では、保護者から給食費を集める必要がなくなりました。一方、文部科学省の[案内](https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html)によると、基準額を超える部分は、引き続き保護者から徴収できます。差額を保護者から集める自治体では、金額は減っても徴収の事務は残ります。
 
-文部科学省「[学校給食費徴収・管理に関するガイドライン](https://www.mext.go.jp/content/20230821-mxt_kenshoku-100003364_4.pdf)」(令和 5 年改訂版)は、平成 28 年度の徴収状況調査(572 校抽出)を踏まえ、無償化前の現場の実態を以下のように記録しています。
+文部科学省「[学校給食費徴収・管理に関するガイドライン](https://www.mext.go.jp/content/20230821-mxt_kenshoku-100003364_4.pdf)」(令和 5 年改訂版)は、平成 28 年度の徴収状況調査(572 校抽出)を踏まえ、国の制度が始まる前の現場の実態を以下のように記録しています。
 
 | 督促業務の主な担当者 | 割合 |
 |---|---|
@@ -104,7 +104,7 @@ series:
 
 実施から 60 年以上が経過した時点でも、栄養基準遵守は半分の項目で頭打ちだったわけです。「無償で提供すれば質は保証される」という前提は成立しません。栄養水準を担保する仕組みは別途必要だった、というのが法制化前後 2 年の追跡が示したことです。
 
-日本でも、無償化財源は児童 1 人あたり月額 5,200 円相当ですが、自治体の調達コスト・地場産食材率・栄養基準遵守状況には既に差があります。**実装後の質的バラつきを継続監視する仕組み**(検証実施率 16.5% を引き上げる)が、海外の轍を避けるための前提条件です。
+日本でも、国と都道府県の支援の基準額の上限は完全給食で児童 1 人あたり月 5,200 円ですが、自治体の調達コスト・地場産食材率・栄養基準遵守状況には既に差があります。**実装後の質的バラつきを継続監視する仕組み**(検証実施率 16.5% を引き上げる)が、海外の轍を避けるための前提条件です。
 
 ### 英国: 所得基準の支援への登録が減ることが心配された
 
@@ -116,7 +116,7 @@ series:
 
 同じ心配は、2023 年 9 月に無償化したロンドンでも出ました。EEF の評価では、1 年目の調査に回答した学校の 55% が、所得基準の無償給食への登録が減ったと考えていました。ただし国の学校統計では、導入 1 年目までに、学校への追加予算(Pupil Premium)の対象となる子の登録は、ロンドン全体で減っていませんでした。報告書は、区が進めた自動登録や申請の呼びかけが効いた結果かもしれず、無償化の影響が無かったとは言えないと注記しています。
 
-日本では、就学援助は給食費以外にも学用品・通学・校外活動・修学旅行など多項目をカバーしています。**給食費の負担が消えたことで就学援助の申請が減れば、給食費以外の項目の支援も届きにくくなるおそれがあります**。英国の 2 地域では、このリスクが繰り返し指摘されました。ロンドンでは、自治体の自動登録などで登録を保てた可能性が示されています。申請を促す仕組みは、学校の教員の仕事として足すのではなく、自治体の制度設計(所得情報からの自動判定や案内)の側で用意するものです。
+日本では、就学援助は給食費以外にも学用品・通学・校外活動・修学旅行など多項目をカバーしています。**給食費の負担が減った、またはなくなったことで就学援助の申請が減れば、給食費以外の項目の支援も届きにくくなるおそれがあります**。英国の 2 地域では、このリスクが繰り返し指摘されました。ロンドンでは、自治体の自動登録などで登録を保てた可能性が示されています。申請を促す仕組みは、学校の教員の仕事として足すのではなく、自治体の制度設計(所得情報からの自動判定や案内)の側で用意するものです。
 
 ## まとめ — 何を期待し、何を監視するか
 
@@ -140,7 +140,7 @@ series:
 - 就学援助の申請率の推移(ウェールズ・ロンドンで繰り返し指摘された、申請が減るリスク)
 - 検証実施率 16.5% を引き上げる仕組み(文科省 2024 課題整理)
 
-日本は 78 年遅れで同じ政策に到達しましたが、**その遅れの分だけ、他国の検証データを参照できる立場**にあります。期待を測り、監視点を決めて運用することが、政策効果を最大化する条件になります。
+日本は 78 年遅れで同じ方向の政策に踏み出しましたが、**その遅れの分だけ、他国の検証データを参照できる立場**にあります。期待を測り、監視点を決めて運用することが、政策効果を最大化する条件になります。
 
 ## 参考資料
 
@@ -149,18 +149,20 @@ series:
 - [「給食無償化」に関する課題の整理について](https://www.mext.go.jp/a_menu/sports/syokuiku/mext_00001.html). 文部科学省 (2024-12). — 2023 年 9 月時点で独自無償化実施 722 自治体のうち成果検証実施 16.5%、成果目標設定 13.4%。
 - [学校給食費の無償化を実施する各教育委員会における取組の実態調査について](https://www.mext.go.jp/content/20240612-mxt-kenshoku-000036402-1.pdf). 文部科学省 (2024-06). — 令和 5 年度時点で独自無償化を実施していた 722 自治体のうち 199 自治体(722 中の比率で約 27.6%)が「給食費の徴収や未納者等への対応負担の解消」を効果として挙げる。
 - [学校給食費徴収・管理に関するガイドライン](https://www.mext.go.jp/content/20230821-mxt_kenshoku-100003364_4.pdf). 文部科学省 (2023, 改訂版). — 平成 28 年度 572 校抽出調査を踏まえ、未納督促の主担当が学級担任 46.0% / 副校長・教頭 41.0% と記載。
-- [学校給食費の抜本的な負担軽減](https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html). 文部科学省. — 2026 年 4 月からの国の支援。基準額(完全給食で児童 1 人あたり月 5,200 円)を超える部分は、学校給食法に基づき引き続き保護者から徴収できるとする。
+- [令和 8 年度 文部科学省予算のポイント](https://www.mext.go.jp/content/20260407-ope_dev02-000044426_1.pdf). 文部科学省. p.53. — 「給食費負担軽減交付金」で公立小学校の給食の食材費を支援(国 1/2、都道府県 1/2)。都道府県の申請が基準額を下回る場合はその額。
+- [学校給食費の抜本的な負担軽減に関する Q&A(市町村向け)](https://www.mext.go.jp/content/20260724-mxt-kenshoku-000047726_4.pdf). 文部科学省. — 都道府県の支援基準額は国の基準額を上限とする(問 3-1-1)。支援額を超える部分は、引き続き保護者から学校給食費として徴収できる(問 3-2-6)。
+- [学校給食費の抜本的な負担軽減](https://www.mext.go.jp/a_menu/sports/syokuiku/kyu-lighten.html). 文部科学省. — 2026 年 4 月からの国と都道府県の支援。基準額(完全給食で児童 1 人あたり月 5,200 円が上限)を超える部分は、学校給食法に基づき引き続き保護者から徴収できるとする。
 - [学校給食費の公会計化について(概要資料)](https://www.mext.go.jp/component/a_menu/education/detail/__icsFiles/afieldfile/2019/09/04/1420661-1_1.pdf). 文部科学省 (2019). — 公会計化により「督促業務等から解放されて子供に向き合う時間や授業改善の時間を確保できる」と整理。
 
 ### 海外の研究
 
 - Babad, E. Y., Inbar, J., & Rosenthal, R. (1982). [Pygmalion, Galatea, and the Golem: Investigations of biased and unbiased teachers](https://doi.org/10.1037/0022-0663.74.4.459). *Journal of Educational Psychology*, 74(4), 459–474. — 教師期待バイアスの負の側面(ゴーレム効果)を実験的に検証した古典研究。
 - Lundborg, P., Rooth, D.-O., & Alex-Petersen, J. (2022). [Long-Term Effects of Childhood Nutrition: Evidence from a School Lunch Reform](https://doi.org/10.1093/restud/rdab028). *Review of Economic Studies*, 89(2), 876–908. — スウェーデン段階導入を自然実験として活用。生涯所得 +3%、低所得層 +6%、身長 +0.5〜0.7cm(性別差あり)、教育年数 +0.3 年。
-- Holford, A., & Rabe, B. (2022). [Going universal. The impact of free school lunches on child body weight outcomes](https://www.sciencedirect.com/science/article/pii/S2666551422000031). *Journal of Public Economics Plus*, 3, 100016. — 英 UIFSM 導入で入学 1 年目(レセプション、4〜5 歳)の BMI -0.041 SD、肥満率 -0.7pt(政策前の平均 9.4%)。
+- Holford, A., & Rabe, B. (2022). [Going universal. The impact of free school lunches on child body weight outcomes](https://doi.org/10.1016/j.pubecp.2022.100016). *Journal of Public Economics Plus*, 3, 100016. — 英 UIFSM 導入で入学 1 年目(レセプション、4〜5 歳)の BMI -0.041 SD、肥満率 -0.7pt(政策前の平均 9.4%)。
 - Altindag, D. T., Baek, D., Lee, H., & Merkle, J. (2020). [Free Lunch for All? The Impact of Universal School Lunch on Student Misbehavior](https://doi.org/10.1016/j.econedurev.2019.101945). *Economics of Education Review*, 74: 101945. — 韓国の Free School Meal Program 段階導入を自然実験として分析。無償給食対象校で生徒間の暴力行為(physical fights)が約 35% 減少。
 - Toossi, S. (2024). State Universal Free School Meal Policies Reduced Food Insufficiency Among Children in the 2022–2023 School Year. USDA Economic Research Service [*Amber Waves* (2024-06)](https://www.ers.usda.gov/amber-waves/2024/june/state-universal-free-school-meal-policies-reduced-food-insufficiency-among-children-in-the-2022-2023-school-year) によるレビュー. — CA・ME 等の州別恒久化による子どもの食料不足発生率の低下。
 - Patterson, E., & Schäfer Elinder, L. (2015). [Improvements in school meal quality in Sweden after the introduction of new legislation—a 2-year follow-up](https://doi.org/10.1093/eurpub/cku184). *European Journal of Public Health*, 25(4), 655–660. — スウェーデン栄養基準法制化(2011)前後 2 年で 4 項目を追跡し、有意改善は食物繊維(68% → 80%)と鉄(70% → 75%)の 2 項目のみ。脂質質・ビタミン D は変化なし。
 - Haysey, N., Smiles, B., Falla, A., Cooper, P., Cleaver, R. R., & Cross, R. (2026). [Evaluation of Welsh Government's Universal Free School Meals Policy: Interim Report](https://www.gov.wales/sites/default/files/statistics-and-research/2026-02/evaluation-of-welsh-governments-universal-free-school-meals-policy-interim-report.pdf). Welsh Government(受託は ICF と Arad Research). — 給食を食べる割合 69%(2024 年 7 月の自治体平均)、家計の負担の緩和。学校職員と自治体の担当者が、所得基準の無償給食(eFSM)への登録の減少を意図しない結果として受け止めていると報告。定量のデータが無く、理由は特定できないとする。
 - Hardman, M., Sims, S., Anders, J., Crawford, C., et al. (2026). [Universal Primary Free School Meals in London: Final report](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/UPFSML_evaluation-report_v.1.0.0.pdf). Education Endowment Foundation. — ロンドンの KS2 給食無償化の 2 年間の評価。保護者の生活満足度・家計の苦しさ・スーパーでの食費に測れる変化は無かった(標本が小さく、小〜中程度の効果は否定できないとする)。学校の約 70% が支払い処理と未納督促の事務の減少を報告。1 年目に学校の 55% が所得基準の無償給食への登録減を懸念したが、学校統計では導入 1 年目までに Pupil Premium の登録の全体的な減少は見られず、自動登録などの対策の効果の可能性を注記。
-- Kuusipalo, H., & Manninen, M. (2023). [School Meals in Finland: A Case Study](https://schoolmealscoalition.org/sites/default/files/2024-05/Kuusipalo_Manninen_2023_Food_Meals_Case_Study_Finland.pdf). School Meals Coalition. — 1948 年法以来 75 年以上の継続実施記録。
+- Kuusipalo, H., & Manninen, M. (2023). [School Meals in Finland: A Case Study](https://schoolmealscoalition.org/sites/default/files/2024-05/Kuusipalo_Manninen_2023_Food_Meals_Case_Study_Finland.pdf). School Meals Coalition. — 1948 年の全国施行以来 75 年以上の継続実施記録。
 - Brennan, M., et al. (2022). [School Meals in Scotland: A Case Study](https://schoolmealscoalition.org/sites/default/files/2024-05/Brennan_etal_2022_School_Meals_Case_Study_Scotland.pdf). School Meals Coalition. — 2015 段階導入から 2022 P1–P5 完了。
