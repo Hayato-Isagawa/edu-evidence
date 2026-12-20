@@ -3,7 +3,7 @@ title: マスタリーラーニング
 summary: 全員が一定の到達基準に達するまで学習を進める方式。理解の差を時間で吸収する。
 monthsGained: 5
 evidenceStrength: 3
-cost: 2
+cost: 1
 subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["習熟", "個別最適化"]
@@ -15,7 +15,7 @@ evidence:
     monthsGained: 5
     strength: 2
     note: "EEF Toolkit の 2021 年 9 月レビュー(80 研究)で +5ヶ月。確実性評価は 5 段階中 2(limited)。Kulik, Kulik & Bangert-Drowns(1990)の 108 研究メタ分析で d=0.52。ただし研究の多くが 1970-80 年代と古く、近年の質の高い RCT は限定的。到達度確認と再指導の仕組みがあるときに効果が出る。"
-lastVerified: "2026-09-17"
+lastVerified: "2026-12-20"
 methodology:
   studies: 108
   sampleSize: "108 の対照評価研究(対象は大学・高校・小学校高学年。うち 72 研究は大学での Keller 式 PSI)"

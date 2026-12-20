@@ -18,7 +18,7 @@
 - `summary` — 1〜2 文の本文要約。教員が一覧画面で読む粒度
 - `monthsGained` — 効果量(月数換算、整数 -12〜12)。**一次研究で裏付けたものだけ書く**(`docs/CONTENT_GUIDELINES.md` Rule 1.1)
 - `evidenceStrength` — 1〜5 の段階評価。研究の頑健性(★3 以上が日本研究の採用閾値)
-- `cost` — 1〜5 の段階評価。導入コスト(時間 / 物的 / 心理的の総合)
+- `cost` — 1〜5 の段階評価。導入に追加でかかる費用(児童 1 人あたり年。EEF Toolkit のコスト帯。段階の定義は `docs/CONTENT_GUIDELINES.md` の frontmatter の節)
 - `subjects` — 教科配列。default `["全教科"]`
 - `grades` — 学年配列。default `["全学年"]`
 - `tags` — 自由タグ配列

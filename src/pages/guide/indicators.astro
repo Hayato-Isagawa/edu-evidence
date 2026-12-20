@@ -173,8 +173,13 @@ import Layout from "../../layouts/Layout.astro";
       <div class="text-4xl text-cost tracking-widest">¥¥···</div>
       <div class="leading-loose text-ink/90 space-y-6">
         <p>
-          その指導法を導入するのに、児童1人あたり年間どのくらいの<strong>金銭的コスト</strong>がかかるかの概算です。
-          EEF Toolkit の基準(英ポンド £)を日本円に換算し、日本の小学校の文脈に合わせた目安としています。
+          その指導法を導入するのに、児童1人あたり年間どのくらいの<strong>追加の費用</strong>がかかるかの目安です。
+          EEF Toolkit に項目がある指導法は、EEF のコスト評価(英ポンド £ の金額の帯)をそのまま使い、日本円に換算して示しています。
+          EEF に項目が無い指導法は、同じ金額の帯に当てはめたサイトの見積もりです。
+        </p>
+        <p>
+          EEF の見積もりは追加でかかる費用で、学校がすでに持っていると想定される資源(教員など。追加の教員が必要な場合を除く)は含みません。
+          必要な教員の時間は、EEF の多くの項目で費用とは別に書かれています。そのため、¥ が少なくても、準備や運用の手間が少ないとは限りません。
         </p>
         <p class="text-xs text-sub">
           ※ 下記の日本円換算は <strong>2026年4月時点(1£ ≒ 215円)</strong> の為替レートに基づく概算です。為替変動により数値は変わります。
@@ -186,35 +191,35 @@ import Layout from "../../layouts/Layout.astro";
               <span class="text-cost shrink-0 font-mono">¥····</span>
               <div>
                 <div><strong>0円〜約17,000円</strong>（EEF: £0–£80）</div>
-                <div class="text-sub text-sm">教師の工夫で始められる。特別な予算不要。例: フィードバック、メタ認知の指導、検索練習</div>
+                <div class="text-sub text-sm">EEF の「非常に低い」。例: フィードバック、メタ認知の指導、保護者との連携</div>
               </div>
             </div>
             <div class="flex gap-4 items-start">
               <span class="text-cost shrink-0 font-mono">¥¥···</span>
               <div>
                 <div><strong>約17,000〜43,000円</strong>（EEF: £80–£200）</div>
-                <div class="text-sub text-sm">少額の教材費や短時間の研修。例: 協同学習、SEL、マスタリーラーニング</div>
+                <div class="text-sub text-sm">EEF の「低い」。例: 少人数指導、行動への働きかけ</div>
               </div>
             </div>
             <div class="flex gap-4 items-start">
               <span class="text-cost shrink-0 font-mono">¥¥¥··</span>
               <div>
                 <div><strong>約43,000〜155,000円</strong>（EEF: £200–£720）</div>
-                <div class="text-sub text-sm">まとまった教材費、定期的な研修、一部人員の確保。例: 少人数指導、保護者との連携プログラム</div>
+                <div class="text-sub text-sm">EEF の「中程度」。例: 個別指導、補助スタッフの活用、サマースクール</div>
               </div>
             </div>
             <div class="flex gap-4 items-start">
               <span class="text-cost shrink-0 font-mono">¥¥¥¥·</span>
               <div>
                 <div><strong>約155,000〜258,000円</strong>（EEF: £720–£1,200）</div>
-                <div class="text-sub text-sm">専門スタッフの配置、大規模な研修、ICT環境整備。例: 個別指導、補助スタッフの活用</div>
+                <div class="text-sub text-sm">EEF の「高い」。サイトで扱う EEF Toolkit の項目には、この評価のものはありません(2026年12月時点)。</div>
               </div>
             </div>
             <div class="flex gap-4 items-start">
               <span class="text-cost shrink-0 font-mono">¥¥¥¥¥</span>
               <div>
                 <div><strong>約258,000円以上</strong>（EEF: £1,200以上）</div>
-                <div class="text-sub text-sm">学級編成の変更、教員増員など、組織的・制度的投資。例: 学級規模の縮小、教科担任制</div>
+                <div class="text-sub text-sm">EEF の「非常に高い」。例: 学級規模の縮小、留年(原級留置)</div>
               </div>
             </div>
           </div>
@@ -224,7 +229,7 @@ import Layout from "../../layouts/Layout.astro";
           <p>
             「+◯ヶ月」の効果が大きくても、コストが見合わない場合があります。
             たとえば学級規模の縮小は +1ヶ月の効果に対して ¥¥¥¥¥ のコストがかかる一方、
-            フィードバックの改善は +6ヶ月の効果を ¥ つまりほぼ無料で得られます。
+            フィードバックの改善は +6ヶ月の効果を、最も低い費用の帯(¥)で得られます。
             「効果 ÷ コスト」で考えると、後者の方が圧倒的に費用対効果が高いと言えます。
           </p>
         </div>

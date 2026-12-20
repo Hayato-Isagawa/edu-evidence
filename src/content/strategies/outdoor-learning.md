@@ -4,7 +4,7 @@ summary: 自然や校外での体験を伴う学習。EEF は冒険的な屋外�
 monthsGained: 0
 monthsUnmeasured: true
 evidenceStrength: 2
-cost: 4
+cost: 3
 subjects: ["生活", "理科", "社会"]
 grades: ["全学年"]
 tags: ["体験学習", "校外"]
@@ -14,7 +14,7 @@ sourceTitle: "EEF Teaching and Learning Toolkit — Outdoor adventure learning"
 evidence:
   eef:
     note: "EEF の評価の対象は冒険的な屋外学習(ふつうは教科の学習を含まない活動)で、森の学校や社会科見学は入っていない。その範囲で、学力への効果について月数を公表していない。確実性評価が 5 段階中 0(extremely low)で、対象となった研究が 6 件しかなく、いずれも独立評価を受けていないため。EEF はこれを「効果が無い証拠ではなく、学力への効果について確かなエビデンスが無いということ」(EEF Teaching and Learning Toolkit「Outdoor adventure learning」)と明記している。月数の取り下げは 2021 年 7 月のレビュー(9 研究)からで、2025 年 10 月の更新では研究数が 6 件に減った。学力以外の成果については、Toolkit の対象外の研究も含めると、自己効力感・動機づけ・チームワークによい影響がありうるとされる。ただし効果の大きさはプログラムや測る成果の種類によって大きくばらつく。"
-lastVerified: "2026-09-06"
+lastVerified: "2026-12-20"
 methodology:
   studies: 96
   sampleSize: "冒険教育プログラムの 96 研究・151 独立サンプル・1,728 効果量のメタ分析"

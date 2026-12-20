@@ -3,7 +3,7 @@ title: 保護者との連携
 summary: 家庭と学校が学びを支え合う仕組みづくり。EEF のまとめでは、就学前・小学校とも平均 +4ヶ月と推定されている。
 monthsGained: 4
 evidenceStrength: 4
-cost: 3
+cost: 1
 subjects: ["全教科"]
 grades: ["低学年", "中学年"]
 tags: ["家庭", "連携"]
@@ -20,7 +20,7 @@ evidence:
     strength: 3
     note: "松岡亮二(2015, 2019)は日本の縦断データで、保護者の教育的関与(学習時間管理・読み聞かせ・文化資本)が SES により大きく異なり、それが学力格差につながることを実証。耳塚寛明(2007)も小学校段階で既に文化的・経済的資本が学力と関連することを示した。"
     researcher: "松岡亮二(龍谷大学)、耳塚寛明(お茶の水女子大学)"
-lastVerified: "2026-12-19"
+lastVerified: "2026-12-20"
 methodology:
   studies: 51
   sampleSize: "都市部の就学前〜高校生(51 研究)"

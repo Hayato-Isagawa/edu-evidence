@@ -9,32 +9,32 @@ const allStrategies = await getCollection("strategies");
 const costGroups = [
   {
     level: 1,
-    label: "明日から始められる",
-    desc: "教師の工夫だけで可能。特別な予算不要。",
+    label: "費用は非常に低い",
+    desc: "児童1人あたり年 約17,000円まで(EEF: £80 まで)。",
     yen: "¥",
   },
   {
     level: 2,
-    label: "少しの準備で始められる",
-    desc: "少額の教材費、または短時間の研修が必要。",
+    label: "費用は低い",
+    desc: "児童1人あたり年 約17,000〜43,000円(EEF: £80–£200)。",
     yen: "¥¥",
   },
   {
     level: 3,
-    label: "まとまった準備が必要",
-    desc: "教材費、定期的な研修、一部人員の確保が必要。",
+    label: "費用は中程度",
+    desc: "児童1人あたり年 約43,000〜155,000円(EEF: £200–£720)。",
     yen: "¥¥¥",
   },
   {
     level: 4,
-    label: "相当な投資が必要",
-    desc: "専門スタッフの配置、大規模な研修が必要。",
+    label: "費用は高い",
+    desc: "児童1人あたり年 約155,000〜258,000円(EEF: £720–£1,200)。",
     yen: "¥¥¥¥",
   },
   {
     level: 5,
-    label: "組織的な投資が必要",
-    desc: "人員増や施設変更など、制度レベルの投資。",
+    label: "費用は非常に高い",
+    desc: "児童1人あたり年 約258,000円以上(EEF: £1,200 以上)。",
     yen: "¥¥¥¥¥",
   },
 ];
@@ -43,7 +43,8 @@ const costGroups = [
 <Layout title="コストから探す — EduEvidence JP">
   <PageHero kicker="Browse by cost">
     <Fragment slot="title">コストから探す</Fragment>
-      <p>「お金をかけずに明日から」始められるものから探せます。</p>
+      <p>導入に追加でかかる費用(児童1人あたり年間)の目安で探せます。EEF Toolkit に項目がある指導法は EEF のコスト評価、無いものはサイトの見積もりです。</p>
+      <p>費用には、すでにいる教員の時間は含みません。¥ が少なくても、準備や運用の手間が少ないとは限りません。</p>
   </PageHero>
 
   <section class="pb-24 space-y-16">

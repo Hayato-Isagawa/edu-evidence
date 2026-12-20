@@ -3,7 +3,7 @@ title: 少人数指導
 summary: 2〜5 人ほどの小さなグループで行う指導。EEF は中程度の効果・低コストと評価しており、個別指導より効果は小さいが費用対効果の高い選択肢になりうるとしている。
 monthsGained: 4
 evidenceStrength: 4
-cost: 3
+cost: 2
 subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["個別最適化"]
