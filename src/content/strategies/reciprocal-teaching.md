@@ -30,7 +30,7 @@ methodology:
     url: "https://journals.sagepub.com/doi/10.3102/00346543064004479"
   limitations: "測定テストの種類で効果量が大きく変動(標準化 0.32 vs 実験者開発 0.88)。4 方略(予測・質問・明確化・要約)の明示的指導と対話的支援が鍵。1994 年のメタ分析のため、近年の知見と合わせて解釈する必要がある(Hattie d=0.74 等の値あり)。日本語読解への翻案では語彙・統語の違いを踏まえる。"
 culturalContext: |
-  日本の国語授業でも「音読」「質問」「要約」の活動は広く行われているが、**Palincsar & Brown(1984)の相互教授法の核心は『先生役を交代する』『4つの方略を明示的に教える』こと**。日本でよく行われる「順番に読む」「感想を言い合う」とは異なる構造化された手法。日本の班活動に相互教授法の枠組みを意識的に組み込むことで、読解戦略の内面化が促進される可能性。
+  日本の国語授業でも「音読」「質問」「要約」の活動は広く行われているが、**Palincsar & Brown(1984)の相互教授法の核心は『先生役を交代する』『4つの方略を明示的に教える』こと**。日本でよく行われる「順番に読む」「感想を言い合う」とは異なる構造化された手法。日本の班活動に相互教授法の枠組みを意識的に組み込むことで、読解戦略の内面化が促進される可能性。導入コスト(¥)は、相互教授法が EEF Toolkit の「読解方略」の項目に含まれる方略なので、その評価(非常に低い)に合わせた。EEF の 1 回目の試験の報告では、読解の苦手な 6 人に行う形が 3 年で均して児童 1 人あたり年約 £135(約 29,000 円)、学級全体に行う形は年約 £35 で、絞った形では費用が上がる。
 ---
 
 ## 一言でいうと
@@ -71,6 +71,11 @@ culturalContext: |
 - Rosenshine, B., & Meister, C. (1994). [Reciprocal teaching: A review of the research](https://doi.org/10.3102/00346543064004479). *Review of Educational Research*, 64(4), 479–530. — 16研究のメタ分析。標準化テストと研究者作成テストの両方で有意な効果を確認。
 - Education Endowment Foundation (2019). [FFT Reciprocal Reading](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/reciprocal-reading). — 英国の 98 校・5,222 人の効力試験(評価は Queen's University Belfast)。読解が苦手な Year 5〜6 に絞った実施で +2ヶ月、Year 4 の学級全体では効果なし(確実性 5 段階中 3)。
 - Education Endowment Foundation (2026). [FFT Reciprocal Reading — second trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/fft-reciprocal-reading-2023-24-trial). — 英国の 295 校の効果検証試験(評価は Behavioural Insights Team)。読解が苦手な Year 5〜6 に絞った実施で +1ヶ月(確実性は高い)、FSM〔就学援助相当〕の児童は 0ヶ月。
+
+### 導入コスト(¥)の出典
+
+- Education Endowment Foundation. [Reading comprehension strategies](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies). Teaching and Learning Toolkit. — 読解方略の費用の評価(非常に低い)と、相互教授法(reciprocal reading)への言及
+- Education Endowment Foundation. [Reciprocal Reading](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/reciprocal-reading). — 1 回目の試験の費用(6 人に行う形は 3 年で均して児童 1 人あたり年約 £135、学級全体に行う形は年約 £35)
 
 ## 関連する学習指導要領
 

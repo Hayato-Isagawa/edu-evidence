@@ -3,7 +3,7 @@ title: 子どものための哲学(p4c)
 summary: 哲学的な問いについて子どもが「探究の共同体」として対話する活動。推論力・傾聴力・批判的思考を育てる。2015 年の RCT で示された学力効果は、2021 年の大規模再試験では確認されなかった。
 monthsGained: 0
 evidenceStrength: 3
-cost: 2
+cost: 1
 subjects: ["全教科"]
 grades: ["中学年", "高学年"]
 source: mixed
@@ -24,7 +24,7 @@ methodology:
   effectSize: "全体で読解 +0.12(+2 か月)・算数 +0.10(+2 か月)・書く力 +0.03(0 か月)。FSM 層では読解 +0.29(+4 か月)・算数 +0.20(+3 か月)・書く力 +0.17(+2 か月)"
   limitations: "単一の効力試験でありメタ分析ではない。2021 年公表の大規模再試験(Lord et al.、NFER 実施)では KS2 読解で FSM 層 0.02(95% CI −0.09〜0.13、p = 0.68)・全体 0.01(p = 0.81)と学力効果が再現されず、EEF セキュリティ評価は 5(最高)。再試験では児童サーベイによる社会的・コミュニケーションスキルにも効果が確認されず、EEF は P4C を Promising Projects リストから除外した。現時点で学力向上を目的とした導入の根拠は弱く、対話・思考スキルの育成を主目的とする位置づけが妥当。"
 culturalContext: |
-  **日本国内での p4c の効果を検証した RCT は存在しない**。ハワイ p4c 的な実践(ハワイ大学発祥の p4c Hawaii)を導入する日本の学校は増えているが、効果の定量的検証は今後の課題。道徳の教科化以降「考え、議論する道徳」との親和性が注目されるが、**道徳の『価値を教える』アプローチと p4c の『答えを開いたまま探究する』姿勢は根本的に異なる**点に注意が必要。
+  **日本国内での p4c の効果を検証した RCT は存在しない**。ハワイ p4c 的な実践(ハワイ大学発祥の p4c Hawaii)を導入する日本の学校は増えているが、効果の定量的検証は今後の課題。道徳の教科化以降「考え、議論する道徳」との親和性が注目されるが、**道徳の『価値を教える』アプローチと p4c の『答えを開いたまま探究する』姿勢は根本的に異なる**点に注意が必要。導入コスト(¥)は、EEF の試験報告の費用で数えた。2 回目の試験で使った、英国の普及団体 SAPERE のプログラムは 3 年で均して児童 1 人あたり年 £13.50(約 2,900 円)、1 回目の試験は年約 £16 だった。
 ---
 
 ## 一言でいうと
@@ -71,6 +71,11 @@ p4cでは、子どもが自分の考えに理由をつけて話す、他者の�
 ### 日本の研究・公式資料
 
 (該当なし — 日本国内でのp4cの効果を検証した研究は現時点で確認されていません)
+
+### 導入コスト(¥)の出典
+
+- Education Endowment Foundation. [Philosophy for Children: Effectiveness trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/philosophy-for-children-effectiveness-trial). — 英国の普及団体のプログラムの費用(3 年で均して児童 1 人あたり年 £13.50)
+- Education Endowment Foundation. [Philosophy for Children](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/philosophy-for-children). — 1 回目の試験の費用(1 校 1 年で £3,940、児童 1 人あたり年約 £16)
 
 ### 注記
 
