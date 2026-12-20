@@ -3,7 +3,7 @@ title: 学習スタイルに合わせた指導
 summary: 「視覚型」「聴覚型」など子どもの学習スタイルに合わせて教え方を変える指導。広く信じられているが、研究ではほぼ効果がないことが繰り返し示されている。
 monthsGained: 0
 evidenceStrength: 4
-cost: 2
+cost: 1
 subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["神経神話", "負の効果"]
@@ -17,7 +17,7 @@ evidence:
   hattie:
     cohensD: 0.23
     note: "Pashler et al.(2008)の大規模レビューは、学習スタイル理論を支持する質の高いエビデンスは**ほぼ存在しない**と結論。VARK 等の学習スタイル分類は神経神話(neuromyth)の代表例。教師の 90% 以上が信じているが、科学的裏付けは無い(Dekker et al. 2012)。"
-lastVerified: "2026-09-13"
+lastVerified: "2026-12-20"
 methodology:
   sampleSize: "広範な実証研究のレビュー(Psychological Science in the Public Interest)"
   effectSize: "『学習スタイル × 指導法』の交互作用を示す質の高い研究は実質的に存在しない"
