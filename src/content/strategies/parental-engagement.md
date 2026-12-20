@@ -1,6 +1,6 @@
 ---
 title: 保護者との連携
-summary: 家庭と学校が学びを支え合う仕組みづくり。低学年や読み書きの初期段階で特に効果が大きい。
+summary: 家庭と学校が学びを支え合う仕組みづくり。EEF のまとめでは、就学前・小学校とも平均 +4ヶ月と推定されている。
 monthsGained: 4
 evidenceStrength: 4
 cost: 3
@@ -57,7 +57,7 @@ culturalContext: |
 ## 研究からわかっていること
 
 - 平均的に、学習は約4ヶ月分前進します。
-- 効果は、低学年・読み書きの初期段階で大きく出やすいと報告されています(Jeynes 2012 では shared reading 型で d ≈ 0.51)。
+- EEF のまとめでは、効果は就学前と小学校で同程度です(どちらも +4ヶ月)。介入の型では、親子で本を読みながら対話する型の効果が大きいと報告されています(Jeynes 2012 では shared reading 型で d ≈ 0.51)。
 - 本を配るだけ、一般的な手助けを頼むだけより、家庭でできる具体的な方法や教材を渡す方が効果が大きい可能性がある、と EEF はまとめています。
 - ただし、具体的な提案を一律に届けるだけで伸びるとは限りません。イングランドの大規模試験(130 校、約 2,800 人)では、小学校の準備学年(Reception、4〜5 歳)の子の保護者に、週 3 通(うち 1 通が家庭でできる活動の提案)のテキストメッセージを 37 週送りました。言語発達にも自己調整にも、送らなかった家庭の子との差は見られませんでした(差の推定値はわずかにマイナス)。参加校のほとんどは、ふだんからメールや連絡アプリなどで保護者に連絡しており、家庭学習の支え方を伝えている学校もありました。
 
@@ -83,7 +83,7 @@ culturalContext: |
 
 - Jeynes, W. H. (2005). [A meta-analysis of the relation of parental involvement to urban elementary school student academic achievement](https://doi.org/10.1177/0042085905274540). *Urban Education*, 40(3), 237–269. — 41 研究のメタ分析。都市部の小学生で保護者関与と学力に有意な正の関連を確認した先行研究。
 - Jeynes, W. H. (2012). [A meta-analysis of the efficacy of different types of parental involvement programs for urban students](https://doi.org/10.1177/0042085912445643). *Urban Education*, 47(4), 706–742. — 51 研究のメタ分析。全体 d ≈ 0.30、就学前・小学校 d ≈ 0.29、中等教育 d ≈ 0.35、親子対話型(shared reading)で d ≈ 0.51 が最大。
-- [Working with Parents to Support Children's Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/supporting-parents). Education Endowment Foundation (2018, updated 2021), *Guidance Report*. — 保護者と学校が子どもの学習を支えるための 4 原則を提示。受動的な情報提供より、具体的な関わり方を伝える介入が効果的と結論。
+- [Working with Parents to Support Children's Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/supporting-parents). Education Endowment Foundation (2018, updated 2021), *Guidance Report*. — 保護者と学校が子どもの学習を支えるための 4 原則を提示。家庭での活動は、助言や支援を添えることでより効果的にできるとまとめている。学校が保護者の関与を引き出す方法の根拠はまだ一様ではない(mixed)とも書いている。
 - [The effectiveness of a text messaging programme (Tips by Text) to promote language development in early years: A randomised controlled trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/tips-by-text-engaging-parents-in-early-learning-2024-25-trial). Masset, E., et al., Education Endowment Foundation (2026), *Evaluation Report*. — イングランドの 130 校で、Reception(4〜5 歳)の学級ごとに保護者の半数を無作為に選び、事実・活動の提案・励ましの 3 種類のテキストメッセージを週 3 通、37 週送った試験(評価は英国の国立経済社会研究所と雇用研究所)。主要アウトカムの言語発達(LanguageScreen、2,789 人)は効果量 -0.03(95% 信頼区間 -0.07〜0.01)、0ヶ月で、確実性は 5 段階の 5。自己調整にも効果の証拠はなかった。事後調査に答えた介入群の保護者 294 人のうち 8 割強が、提案された活動の少なくとも一部を使ったと自己申告した(事後調査の回答率は両群を合わせて 20%)。参加校のほとんどは、ふだんからメールや連絡アプリなどで保護者に連絡していた。保護者は学級の中で無作為に分けたので、この点は両群に共通だった。
 
 ## 関連する学習指導要領
