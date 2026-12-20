@@ -1,6 +1,6 @@
 ---
 title: 少人数指導
-summary: 2〜5 人ほどの小さなグループで、対象の子を絞って行う指導。EEF は中程度の効果・低コストと評価しており、個別指導より効果は小さいが費用対効果の高い選択肢になりうるとしている。
+summary: 2〜5 人ほどの小さなグループで行う指導。EEF は中程度の効果・低コストと評価しており、個別指導より効果は小さいが費用対効果の高い選択肢になりうるとしている。
 monthsGained: 4
 evidenceStrength: 4
 cost: 3
@@ -64,7 +64,7 @@ culturalContext: |
 
 ## 主な参考研究
 
-- Nickow, A., Oreopoulos, P., & Quan, V. (2020). [The impressive effects of tutoring on preK-12 learning: A systematic review and meta-analysis of the experimental evidence](https://doi.org/10.3386/w27476). *NBER Working Paper* 27476. — 少人数指導を含む 96 件の RCT のメタ分析。教員と補助員による指導では 1 対 1 の効果が最も大きく、2 人以上を同時に教える形との差は統計的に有意でなかった(人数の区分は 1 対 1・1 対 2・1 対 3 以上で、2〜5 人という区切りでは分析していない)。
+- Nickow, A., Oreopoulos, P., & Quan, V. (2020). [The impressive effects of tutoring on preK-12 learning: A systematic review and meta-analysis of the experimental evidence](https://doi.org/10.3386/w27476). *NBER Working Paper* 27476. — 少人数指導を含む 96 件の RCT のメタ分析。教員と補助員による指導では 1 対 1 の効果が最も大きく、2 人以上を同時に教える形との差は統計的に有意でなかった(人数の区分は 1 対 1・1 対 2・1 対 3 以上で、2〜5 人という区切りでは分析していない)。小学 2〜5 年に限ると、1 対 3 以上の効果が特に大きくみえたとも報告している。
 - [Small group tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/small-group-tuition). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 少人数指導の Toolkit ストランド。効果量 +4 ヶ月。グループは小さいほどよいのが目安で、6〜7 人を超えると効果がはっきり落ちるとしている。
 - [Independent evaluation of the National Tutoring Programme: Year 2 impact evaluation](https://www.nfer.ac.uk/publications/independent-evaluation-of-the-national-tutoring-programme-year-2-impact-evaluation/). National Foundation for Educational Research (2023). — 英国政府委託の独立評価。学校主導のチューターによる算数の改善は 1 か月程度にとどまり、学習メンター・個別指導事業者の経路では英語・算数とも改善の証拠が得られなかった。
 - Forsyth, E., Harjani, T., Daly, N., & Taylor, P. (2026). [One Step Ahead: Evaluation report](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/one-step-ahead-2022-23-ks1-maths-teacher-choices). Education Endowment Foundation. — イングランドの Year 1〜2〔5〜7 歳〕の算数で、先取り指導が役立ちそうだと教員が選んだ児童を対象に、授業前の少人数の先取り指導を児童単位で無作為に割り付けた試験(評価は Behavioural Insights Team)。算数の推論力の効果量は 0.01(95% 信頼区間 −0.07〜0.09)、給食無償の対象児童は −0.09(同 −0.25〜0.07)で、一部の児童に限った分析のため全体より確かさが低いと報告書は述べている。結果の確かさは、報告書では「中〜高」、EEF の試験ページでは「低〜中」と表記が分かれている。1 回の試験で、試したのは 1 回 10〜15 分・週 2 回以上・1 学期という少ない量の、特定のやり方に限られる。
