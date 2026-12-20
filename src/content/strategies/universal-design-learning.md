@@ -27,7 +27,7 @@ methodology:
     url: "https://doi.org/10.1080/13603116.2017.1325074"
   limitations: "Capp 自身が『UDL は全ての生徒の学習プロセスの改善に有効と示唆される一方、学業成果(educational outcomes)への効果は実証されていない』と結論し、統合効果量(プール効果量)は報告していない。対象は CAST が提唱する UDL(米国発)で、日本で発展した『授業 UD』とは起源が異なる。組み入れ 18 研究は事前事後比較が中心で対照群を欠くものが多く研究設計の質に幅があり、授業 UD に特化した正式なメタ分析は確認できていない。"
 culturalContext: |
-  **授業 UD は日本の特別支援教育の文脈から発展した独自概念**で、CAST の UDL とは起源が異なる。発達障害等の診断が無くても困難を感じる子への配慮を授業設計に組み込む『**インクルーシブな授業設計**』として広く浸透。scaffolding(+4)・direct-instruction(+5)・dual-coding(+4)と重なる要素を持ち、**個別要素の足し算ではなく総合的な授業設計思想**として捉えるべき。授業UDそのものの学力への効果を月数で示せる研究は確認できていないため、効果量は「測定なし」としている。
+  **授業 UD は日本の特別支援教育の文脈から発展した独自概念**で、CAST の UDL とは起源が異なる。発達障害等の診断が無くても困難を感じる子への配慮を授業設計に組み込む『**インクルーシブな授業設計**』として広く浸透。scaffolding(+4)・direct-instruction(+5)・dual-coding(+4)と重なる要素を持ち、**個別要素の足し算ではなく総合的な授業設計思想**として捉えるべき。授業UDそのものの学力への効果を月数で示せる研究は確認できていないため、効果量は「測定なし」としている。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。授業の進め方と、板書や掲示などの教室の工夫を変える取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(フィードバック、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -72,6 +72,13 @@ culturalContext: |
 - King-Sears, M. E., et al. (2023). [Achievement of learners receiving UDL instruction: A meta-analysis](https://doi.org/10.1016/j.tate.2022.103956). *Teaching and Teacher Education*, 122, 103956. — UDL に基づく指導と通常の指導を比べた学力のメタ分析(20 研究・就学前〜成人)。中程度の正の効果(g = 0.43)を報告。
 - Bissonnette, S. (2026). [UDL et réussite scolaire : Analyse critique de la méta-analyse de King-Sears et ses collègues (2023)](https://web.archive.org/web/20260614201656/https://r-libre.teluq.ca/3987/1/UDL.pdf). カナダの大学の機関リポジトリで公開. — 上のメタ分析を、小学校・中等教育の通常の児童生徒・12 週以上・対面の研究に絞って検討した批判的な分析(査読なし)。条件を満たすのは 20 研究のうち 2 研究だとしている。
 - CAST (2024). [*CAST Universal Design for Learning Guidelines version 3.0*](https://udlguidelines.cast.org/). — UDL(学びのユニバーサルデザイン)の国際的な枠組み。取り組み(engagement)・表現(representation)・行動と表出(action & expression)のそれぞれに多様な手段を用意することを原則とする。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). — 費用は very low で、学校の費用は主に研修
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ### 注記
 

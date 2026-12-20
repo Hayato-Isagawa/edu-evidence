@@ -20,7 +20,7 @@ methodology:
   limitations: "メタ分析ではなく系統的レビューのため、単一の統合効果量はない。効果が一貫して確認されているのは小 4〜6 以上で、幼稚園〜小 1 では効果が確認されず(Miller & Pressley 1989)、低学年への適用根拠は弱い。事実リストより長く複雑な教材では効果が薄まる・逆転する報告がある。既有知識が乏しい学習者では効果が限定的。レビュー自身が『教育文脈での評価は不十分で、最終的な有効性は未確定』と明記している。EEF Toolkit に精緻化の項目は無く、EEF の 2021 年の認知科学レビューも、精緻化と自己説明の効果は検討できるだけの研究が無かったとしている。"
 lastVerified: "2026-09-28"
 culturalContext: |
-  日本の授業で『なぜ?』を問う発問は日常的に行われているが、認知科学の精緻的質問法は **学習者自身が自分の既有知識から説明を引き出す** ことに主眼がある点で、教師主導の発問とは異なる。ペアで『なぜ?クイズ』を出し合う、ノートに『学んだこと』と『なぜそうなるのか(自分の考え)』を並置する等、学習者主体の設計が鍵。低学年では抽象的『なぜ』より『どこが似ている?』等の具体的比較から始めると効果的。
+  日本の授業で『なぜ?』を問う発問は日常的に行われているが、認知科学の精緻的質問法は **学習者自身が自分の既有知識から説明を引き出す** ことに主眼がある点で、教師主導の発問とは異なる。ペアで『なぜ?クイズ』を出し合う、ノートに『学んだこと』と『なぜそうなるのか(自分の考え)』を並置する等、学習者主体の設計が鍵。低学年では抽象的『なぜ』より『どこが似ている?』等の具体的比較から始めると効果的。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。「なぜ?」を問う発問を授業に取り入れる取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(フィードバック、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -59,6 +59,13 @@ culturalContext: |
 
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). [Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology](https://doi.org/10.1177/1529100612453266). *Psychological Science in the Public Interest*, 14(1), 4–58. — 10の学習法を評価した包括的レビュー。精緻的質問法(elaborative interrogation)を「中程度の有用性」と評価し、条件と限界を整理。
 - Pressley, M., McDaniel, M. A., Turnure, J. E., Wood, E., & Ahmad, M. (1987). Generation and precision of elaboration. *Journal of Educational Psychology*, 79(1), 26–34. — 精緻化の質(正確さ)が記憶に与える影響を実験的に検証。正確な精緻化がより効果的であることを示した。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). — 費用は very low で、学校の費用は主に研修
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 

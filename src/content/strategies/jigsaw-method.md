@@ -26,7 +26,7 @@ methodology:
     url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1216437/full"
   limitations: "**研究間の異質性が極めて高い(I² = 91.03%)** ため、平均効果量 g=0.77 をそのまま代表値として扱うことはできない。信頼区間も広く [0.55, 0.98]。さらに Stanczak et al. (2022, 5 実験の内部メタ分析)では学力への ES ≈ 0.00 と効果が確認できなかった。効果の大きさは実施の質(相互依存の明確な設計、個別の説明責任、グループ構成、教材の準備)に強く依存する。EEF Toolkit に独立したエントリは無く、協同学習(Collaborative learning、+5 ヶ月)の一例として扱われる。"
 culturalContext: |
-  ジグソー法は Aronson et al. (1978) が 1970 年代アメリカの人種統合教室で、**異なる背景の子ども同士の偏見や対立を減らす** 目的で開発した手法で、日本の学級文化でも実践可能である。ただし **研究間の結果が極めて一貫性を欠いている**(I² = 91.03%、研究間のばらつきを示す指標で 100% に近いほどばらつきが大きい)ため、「必ず大きな効果が出る」とは言えない。SNS・YouTube 等では Hattie の d=1.20 を根拠に「絶大な効果」と紹介されることがあるが、これは研究数の少なさと異質性の高さを考慮しない過大評価である。実施の質(相互依存の明確な設計、個別責任、グループ構成、教材の準備)が結果を大きく左右する。日本では班活動が既に広く実施されているため、「個別の説明責任」「積極的な相互依存」というジグソーの設計原則を意識することで効果が期待できる。
+  ジグソー法は Aronson et al. (1978) が 1970 年代アメリカの人種統合教室で、**異なる背景の子ども同士の偏見や対立を減らす** 目的で開発した手法で、日本の学級文化でも実践可能である。ただし **研究間の結果が極めて一貫性を欠いている**(I² = 91.03%、研究間のばらつきを示す指標で 100% に近いほどばらつきが大きい)ため、「必ず大きな効果が出る」とは言えない。SNS・YouTube 等では Hattie の d=1.20 を根拠に「絶大な効果」と紹介されることがあるが、これは研究数の少なさと異質性の高さを考慮しない過大評価である。実施の質(相互依存の明確な設計、個別責任、グループ構成、教材の準備)が結果を大きく左右する。日本では班活動が既に広く実施されているため、「個別の説明責任」「積極的な相互依存」というジグソーの設計原則を意識することで効果が期待できる。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。授業の中のグループの組み方と課題の分け方を変える取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(協同学習、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -85,6 +85,13 @@ culturalContext: |
 
 - 『[Cooperation in the Classroom: The Jigsaw Method](https://www.amazon.com/Cooperation-Classroom-Jigsaw-Method-3rd/dp/1905177224)』 Aronson, E., & Patnoe, S. (2011), Pinter & Martin(第 3 版、ISBN 978-1905177226). — ジグソー法の開発者による解説書。
 - 『[Visible Learning: The Sequel](https://www.routledge.com/Visible-Learning-The-Sequel-A-Synthesis-of-Over-2100-Meta-Analyses-Relating-to-Achievement/Hattie/p/book/9781032462004)』 Hattie, J. (2023), Routledge. — 上記 Visible Learning MetaX DB の書籍版。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。協同学習の項目は、グループの各自が別の課題を受け持って 1 つの成果にまとめる形を定義に含みますが、ジグソー法を名指ししてはいません。
+
+- Education Endowment Foundation. [Collaborative learning approaches](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/collaborative-learning-approaches). — 費用は very low で、学校の費用は主に教員の研修と教材
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 

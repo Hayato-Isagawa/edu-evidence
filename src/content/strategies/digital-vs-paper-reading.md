@@ -27,7 +27,7 @@ methodology:
     url: "https://doi.org/10.1016/j.edurev.2018.09.003"
   limitations: "画面の種類(タブレット・電子書籍・PC)で効果が変動。2000 年以降の研究の方が差が大きくなる傾向で、画面性能の向上では自動解消しない。『Shallowing hypothesis(浅い処理仮説)』— 注意散漫・スキミング習慣・空間的手がかりの欠如 — が主な機構候補。ナラティブでは差がないため、文種・目的に応じた使い分けが現実解。"
 culturalContext: |
-  **GIGA スクール構想下で『デジタル教科書推進』が進む日本で、最も慎重な検討が必要な研究知見**。長文読解・思考を要する読みでは紙が優位という Delgado 2018 の結論は、デジタル教科書導入の是非そのものを問うものではなく、**紙とデジタルの使い分け**を示唆する。速読・検索はデジタル、深い読解は紙、というハイブリッド運用が現実的。文部科学省のデジタル教科書実証研究も参照。
+  **GIGA スクール構想下で『デジタル教科書推進』が進む日本で、最も慎重な検討が必要な研究知見**。長文読解・思考を要する読みでは紙が優位という Delgado 2018 の結論は、デジタル教科書導入の是非そのものを問うものではなく、**紙とデジタルの使い分け**を示唆する。速読・検索はデジタル、深い読解は紙、というハイブリッド運用が現実的。文部科学省のデジタル教科書実証研究も参照。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。このページが求めるのは、紙とデジタルを目的で使い分けることで、紙の教科書と GIGA スクール構想で整った1人1台の端末はすでに学校にあるので、追加で買うもの・追加の人員は要らない。すでにいる教員の勤務時間は数えないので、¥1 とした。
 ---
 
 ## 一言でいうと
@@ -72,6 +72,10 @@ culturalContext: |
 - Delgado, P., Vargas, C., Ackerman, R., & Salmerón, L. (2018). [Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension](https://doi.org/10.1016/j.edurev.2018.09.003). *Educational Research Review*, 25, 23–38. — 54研究・171,055人のメタ分析。紙の読みがデジタルより有利(g=-0.21)。
 - Clinton, V. (2019). [Reading from paper compared to screens: A systematic review and meta-analysis](https://doi.org/10.1016/j.jrp.2019.04.011). *Journal of Research in Reading*, 42(2), 288–325. — 33研究のメタ分析。紙の優位性を追認。
 - Kong, Y., Seo, Y. S., & Zhai, L. (2018). [Comparison of reading performance on screen and on paper](https://doi.org/10.1016/j.chb.2018.01.014). *Computers & Education*, 123, 138–146. — 画面読みの不利は情報テキストで顕著であることを確認。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。紙とデジタルを使い分ける取り組みで、紙の教科書と1人1台の端末はすでに学校にあるので、¥1 としています。
 
 ## 関連する政策動向
 

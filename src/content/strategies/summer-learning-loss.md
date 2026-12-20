@@ -28,7 +28,7 @@ methodology:
     url: "https://doi.org/10.3102/00346543066003227"
   limitations: "対象は夏休みが約 3 か月と長い米国の研究群(1990 年代以前)で、約 40 日の日本へそのまま換算はできない。読解の変化は家庭環境で方向が分かれるため平均値だけでは実態を表さない。Von Hippel & Hamrock(2019)は測定方法の問題から従来の損失推定は過大と批判しており、近年は効果量の解釈に異論がある。"
 culturalContext: |
-  **日本の夏休みは欧米より短い(約 40 日)が、無視できる差ではない**。日本では夏休み期間中、学習は家庭と学習塾が担う構造のため、**SES による学習機会の差が学力差に直結** する(cram-school-effect、parental-engagement を参照)。近年はプール開放縮小・公民館学習支援の縮小など、公的な夏休み支援基盤が弱まっている。summer-schools(+3)が対策候補。
+  **日本の夏休みは欧米より短い(約 40 日)が、無視できる差ではない**。日本では夏休み期間中、学習は家庭と学習塾が担う構造のため、**SES による学習機会の差が学力差に直結** する(cram-school-effect、parental-engagement を参照)。近年はプール開放縮小・公民館学習支援の縮小など、公的な夏休み支援基盤が弱まっている。summer-schools(+3)が対策候補。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。このページは夏休みの学力低下という現象を説明するページで、勧めている宿題の設計・休み明けの復習・図書館の利用の呼びかけは、すでにいる教員の仕事と学校の資源で行えるので ¥1 とした。ページが勧める夏休み中の学習支援会は、EEF の Summer schools の項目(費用は moderate)が扱い、このサイトでは「サマースクール」のページ(¥3)で扱う。
 ---
 
 ## 一言でいうと
@@ -71,6 +71,12 @@ culturalContext: |
 - Cooper, H., Nye, B., Charlton, K., Lindsay, J., & Greathouse, S. (1996). [The effects of summer vacation on achievement test scores](https://doi.org/10.3102/00346543066003227). *Review of Educational Research*, 66(3), 227–268. — 39研究のメタ分析。夏休み中の学力低下を体系的に検証した先駆的研究。
 - Alexander, K. L., Entwisle, D. R., & Olson, L. S. (2007). Lasting consequences of the summer learning gap. *American Sociological Review*, 72(2), 167–180. — 夏休みの学力低下が長期的に累積し、格差を拡大させることを20年間の追跡で実証。
 - Atteberry, A., & McEachin, A. (2021). [School's out: The role of summers in understanding achievement disparities](https://doi.org/10.3102/0002831220937285). *American Educational Research Journal*, 58(2), 239–282. — 夏休みの学力変動のパターンを大規模データで分析。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。宿題の設計や休み明けの復習は追加で買うもの・追加の人員が要らないので、¥1 としています。夏休み中の学習支援会の費用は、次の EEF の項目と、このサイトのサマースクールのページで扱っています。
+
+- Education Endowment Foundation. [Summer schools](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/summer-schools). — 費用は moderate(このサイトのサマースクールのページの ¥3)
 
 ## 日本の研究者による関連知見
 

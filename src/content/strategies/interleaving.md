@@ -31,7 +31,7 @@ methodology:
     url: "https://doi.org/10.1037/bul0000209"
   limitations: "効果は学習材料の性質に強く依存する。カテゴリ間が類似しカテゴリ内が多様な材料(算数の問題タイプ判別など)で効果が大きく、単純な単語暗記ではブロック練習が有利になる。練習中の正答率は一時的に下がるため、見かけの成績低下を効果不足と誤解しない運用が前提。習得初期はブロック練習で基本を作り、定着段階で交互練習へ移行するのが現実的。"
 culturalContext: |
-  日本の算数ドリル・漢字ドリルは基本的に『単元完結・ブロック練習型』で構成されており、交互練習を取り入れるには **教師が意図的に問題を組み替える** 必要がある。練習中の正答率が下がるため、子ども・保護者・管理職に『これは望ましい難しさ(desirable difficulty)である』と説明する必要がある。一方、日本の『百マス計算』や『復習テスト』は既に交互性を含む実践で、認知科学的な裏付けを持つ。
+  日本の算数ドリル・漢字ドリルは基本的に『単元完結・ブロック練習型』で構成されており、交互練習を取り入れるには **教師が意図的に問題を組み替える** 必要がある。練習中の正答率が下がるため、子ども・保護者・管理職に『これは望ましい難しさ(desirable difficulty)である』と説明する必要がある。一方、日本の『百マス計算』や『復習テスト』は既に交互性を含む実践で、認知科学的な裏付けを持つ。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。練習問題の並べ方を、種類を混ぜる形に変える取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(フィードバック、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -72,6 +72,13 @@ culturalContext: |
 - Education Endowment Foundation (2021). [Cognitive science approaches in the classroom: A review of the evidence](https://d2tic4wvo1iusb.cloudfront.net/documents/guidance/Cognitive_science_approaches_in_the_classroom_-_A_review_of_the_evidence.pdf). — 学校で行われた認知科学的な手法の研究のレビュー(教師向けの要約版。レビューは Perry ほか、バーミンガム大学のチーム)。交互練習は 12 研究(8〜14 歳、うち 11 本が算数・数学)を検討。
 - Rohrer, D. (2012). Interleaving helps students distinguish among similar concepts. *Educational Psychology Review*, 24(3), 355–367. — 交互練習の理論と実証をまとめたレビュー。「識別力」の向上が効果の鍵であることを指摘。
 - Pan, S. C., Tajran, J., Lovelett, J., Osuna, J., & Rickard, T. C. (2019). Does interleaved practice enhance foreign language learning?. *Educational Psychology Review*, 31, 988–994. — 交互練習の効果を外国語学習にも拡張し、領域を超えた有効性を示した。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). — 費用は very low で、学校の費用は主に研修
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 

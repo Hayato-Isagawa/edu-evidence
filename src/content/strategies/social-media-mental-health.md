@@ -27,7 +27,7 @@ methodology:
     url: "https://doi.org/10.1016/j.jad.2020.06.014"
   limitations: "両メタとも含まれる研究の大半が横断デザインで、因果の方向(SNS が抑うつを高めるのか、抑うつ傾向の子が SNS を多く使うのか)は確定できない。Ivie 2020 は研究間の異質性が非常に高く(I²=95.22%)、総利用量より『利用の種類』が効果を左右する moderator である可能性が高い。Vahedi & Zannella 2021 も SNS 利用の種類が有意な moderator と報告している。"
 culturalContext: |
-  日本の小学校高学年でも LINE・YouTube・TikTok の利用率が高く、トラブル(悪口・仲間外れ・画像の無断共有)が学級経営の課題。**学力への直接効果より、精神的健康・睡眠時間・学級風土を経由した間接効果** に注目すべき。デジタルシティズンシップ教育との組み合わせが現実的。
+  日本の小学校高学年でも LINE・YouTube・TikTok の利用率が高く、トラブル(悪口・仲間外れ・画像の無断共有)が学級経営の課題。**学力への直接効果より、精神的健康・睡眠時間・学級風土を経由した間接効果** に注目すべき。デジタルシティズンシップ教育との組み合わせが現実的。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。このページが学校に求めるのは、学習指導要領にすでにある情報モラル教育と、保護者への情報提供なので、追加で買うもの・追加の人員は要らない。すでにいる教員の勤務時間は数えないので、¥1 とした。
 ---
 
 ## 一言でいうと
@@ -73,6 +73,10 @@ SNS(LINE・Instagram・TikTok・YouTube等)の利用が、子どもの精神的�
 - Orben, A., & Przybylski, A. K. (2019). [The association between adolescent well-being and digital technology use](https://doi.org/10.1038/s41562-018-0506-1). *Nature Human Behaviour*, 3(2), 173–182. — 35万人のデータ分析。デジタル技術の影響は統計的に有意だが非常に小さい(ジャガイモを食べることと同程度)という挑発的な結論。
 - Viner, R. M., et al. (2019). [Roles of cyberbullying, sleep, and physical activity in mediating the effects of social media use on mental health](https://doi.org/10.1016/S2352-4642(19)30186-5). *Lancet Child & Adolescent Health*, 3(10), 685–696. — SNSの精神健康への影響は、サイバーいじめと睡眠を介して間接的に作用することを示した。
 - U.S. Surgeon General (2023). [*Social Media and Youth Mental Health Advisory*](https://www.hhs.gov/surgeongeneral/priorities/youth-mental-health/social-media/index.html). — SNSが子どもの精神健康に「十分で深刻なリスク」をもたらすと警告。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。既存の情報モラル教育と保護者への情報提供で、追加で買うもの・追加の人員が要らないので、¥1 としています。
 
 ## 関連する学習指導要領
 

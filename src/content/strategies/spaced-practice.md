@@ -31,7 +31,7 @@ methodology:
     url: "https://doi.org/10.1037/0033-2909.132.3.354"
   limitations: "メタ分析の中心は言語記憶課題で、概念理解・手続き学習への一般化には追加検討が必要。教室運用では『何を忘れさせて、いつ思い出させるか』の設計が鍵。短期直後のテスト中心の評価では詰め込み学習との差が見えにくい。"
 culturalContext: |
-  分散学習は日本の『復習の大切さ』という一般的な助言と整合する一方、**カリキュラムの単元完結型構造**により実践が難しい。漢字練習・計算練習など反復学習の領域では取り入れやすいが、「今日学んだ範囲だけテストする」習慣を崩す必要がある。認知科学の知見は言語・文化を問わない普遍性が高いため、日本語教育でもそのまま適用可能。
+  分散学習は日本の『復習の大切さ』という一般的な助言と整合する一方、**カリキュラムの単元完結型構造**により実践が難しい。漢字練習・計算練習など反復学習の領域では取り入れやすいが、「今日学んだ範囲だけテストする」習慣を崩す必要がある。認知科学の知見は言語・文化を問わない普遍性が高いため、日本語教育でもそのまま適用可能。導入コスト(¥)は、EEF の関連する試験の費用で数えた。SMART Spaces(2 回目)は 1 校あたり約 £3,270 で、生徒 1 人あたり £9.07(3 年で均した年あたり。研修・校内での指導・教材を含む)だった。その前の試行(SMART Spaces revision programme pilot)は 1 年目に生徒 1 人あたり £10 で、ほかに 1 日分の代わりの教員が要る。どちらも英国の中等教育で、試験前の理科の復習を短い間隔で区切る特定のプログラムの費用で、ページが扱う日や授業をまたぐ分散学習そのものの費用ではない。
 ---
 
 ## 一言でいうと
@@ -71,6 +71,11 @@ culturalContext: |
 
 - Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://doi.org/10.1037/0033-2909.132.3.354). *Psychological Bulletin*, 132(3), 354–380. — 184 論文・317 実験・839 評価のメタ分析。言葉を覚えて思い出す課題を中心に、分散学習が集中学習より優れていることを示した。
 - Dunlosky, J., et al. (2013). [Improving students' learning with effective learning techniques](https://doi.org/10.1177/1529100612453266). *Psychological Science in the Public Interest*, 14(1), 4–58. — 10の学習法を評価し、分散学習を「高い有用性」と評価。
+
+### 導入コスト(¥)の出典
+
+- Education Endowment Foundation. [SMART Spaces](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/smart-spaces). — 費用は 1 校あたり約 £3,270、生徒 1 人あたり £9.07
+- Education Endowment Foundation. [SMART Spaces (revision programme pilot)](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/smart-spaces-revision-programme-pilot). — 1 年目の費用は生徒 1 人あたり £10。ほかに 1 日分の代わりの教員が要る
 
 ## 関連する学習指導要領
 

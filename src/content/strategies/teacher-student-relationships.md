@@ -26,7 +26,7 @@ methodology:
     url: "https://doi.org/10.3102/0034654311421793"
   limitations: "Hattie(d=0.72)の値は上端寄りで、独立メタ分析(Roorda 2011, Cornelius-White 2007)の中心値は d=0.3〜0.65 程度。『関係性』の定義が広く(温かさ・信頼・期待・葛藤など)、測定方法で効果量が変動。ハイリスクな子ほど関係性の効果が大きい傾向。EEF Toolkit に教師と子どもの関係性の項目は無い。"
 culturalContext: |
-  関係性の重要性は日本の学級経営でも広く認識されているが、効果量を厳密に推定した研究は多くない。日本の学級担任制は 1 人の教師が長時間子どもと関わる構造で、海外(教科担任制)より関係性の影響が大きい可能性があるが、検証は進んでいない。また、30 人以上の学級で全員と質の高い関係を築くには教師の余裕が必要で、業務負荷との関連を無視できない。
+  関係性の重要性は日本の学級経営でも広く認識されているが、効果量を厳密に推定した研究は多くない。日本の学級担任制は 1 人の教師が長時間子どもと関わる構造で、海外(教科担任制)より関係性の影響が大きい可能性があるが、検証は進んでいない。また、30 人以上の学級で全員と質の高い関係を築くには教師の余裕が必要で、業務負荷との関連を無視できない。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。このページが求めるのは、教師と子どもの関係のつくり方を変えることなので、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので、¥1 とした。
 ---
 
 ## 一言でいうと
@@ -69,6 +69,10 @@ culturalContext: |
 - Roorda, D. L., Koomen, H. M. Y., Spilt, J. L., & Oort, F. J. (2011). [The influence of affective teacher–student relationships on students' school engagement and achievement](https://doi.org/10.3102/0034654311421793). *Review of Educational Research*, 81(4), 493–529. — 99研究のメタ分析。教師と子どもの情緒的な関係が、学校への関与と学業成績の両方に影響することを確認。
 - Cornelius-White, J. (2007). [Learner-centered teacher–student relationships are effective: A meta-analysis](https://doi.org/10.3102/003465430298563). *Review of Educational Research*, 77(1), 113–143. — 119研究のメタ分析。学習者中心の関係性(共感、温かさ、真正性)と学業成績の正の関連を実証。
 - Education Endowment Foundation & Youth Endowment Fund (2026). [Four new evaluations of programmes and approaches designed to improve attendance and prevent persistent absence](https://educationendowmentfoundation.org.uk/news/evaluations-improve-attendance-and-prevent-persistent-absence). — 出席・家庭連絡を担う職員の配置(独立評価機関 ICF が実施、中等学校・約 50 万人/621 校)を含む 4 つの評価。専門職の配置だけでは持続的な欠席にほぼ効果がなく(各期間で約 0.1 パーセントポイント、確実性は中〜高)、役割や仕組みより関係性・文化・個別支援の質が鍵と結論。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。教師の関わり方を変える取り組みで、追加で買うもの・追加の人員が要らず、費用は主に教員の研修なので、¥1 としています。
 
 ## 関連する学習指導要領
 

@@ -26,7 +26,7 @@ methodology:
     url: "https://doi.org/10.1037/bul0000209"
   limitations: "効果は学習材料の性質に強く依存する。カテゴリ間が類似していてカテゴリ内が多様な複雑材料(算数の問題タイプ判別など)で効果が大きく、単純な単語暗記ではブロック練習が有利になる。習得初期はブロック練習で基本を作り、定着段階で交互練習に切り替えるのが現実的。"
 culturalContext: |
-  日本の算数ドリル・漢字練習帳は典型的なブロック練習型で、**見かけの成績(練習時の正答率)は上がるが、時間をおいたテストでは交互練習に及ばないことが多い**。保護者や管理職に『練習中の正答率が下がっても問題ない』と説明するには、**望ましい難しさ(desirable difficulty)** の概念共有が必要。
+  日本の算数ドリル・漢字練習帳は典型的なブロック練習型で、**見かけの成績(練習時の正答率)は上がるが、時間をおいたテストでは交互練習に及ばないことが多い**。保護者や管理職に『練習中の正答率が下がっても問題ない』と説明するには、**望ましい難しさ(desirable difficulty)** の概念共有が必要。導入コスト(¥)は、費用を示した資料が無いので、取り組みの中身で決めた。練習問題の並べ方を、同じ種類のまとまりから種類を混ぜる形に変える取り組みで、追加で買うもの・追加の人員は要らず、費用は主に教員の研修になる。すでにいる教員の勤務時間は数えないので ¥1 とした。EEF は、同じく教え方を変える取り組み(フィードバック、メタ認知と自己調整)の費用を very low としている(このページの取り組みの費用を EEF が評価したものではない)。
 ---
 
 ## 一言でいうと
@@ -85,6 +85,13 @@ culturalContext: |
 ### 関連読み物
 
 - Bjork, R. A. (1994). Memory and metamemory considerations in the training of human beings. In J. Metcalfe & A. Shimamura (Eds.), *Metacognition: Knowing about knowing* (pp. 185–205). — 「望ましい難しさ(desirable difficulty)」の考え方を論じた章。
+
+### 導入コスト(¥)の出典
+
+このページの取り組みの費用を示した資料は見つかっていません。下は、同じく教え方を変える取り組みについての EEF の費用の評価で、このページの取り組みの費用を EEF が評価したものではありません。
+
+- Education Endowment Foundation. [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). — 費用は very low で、学校の費用は主に研修
+- Education Endowment Foundation. [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). — 費用は very low(very low〜low の幅がある)で、主に教員の研修
 
 ## 関連する学習指導要領
 
