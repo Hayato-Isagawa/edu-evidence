@@ -3,7 +3,7 @@ title: 就学前教育への介入
 summary: 幼児期に質の高い教育・保育を提供すること。EEF Teaching and Learning Toolkit(2018 年版 strand)で +5ヶ月。Heckman 等の経済学研究が長期的なリターン(就学・学歴・収入)を実証した代表領域。
 monthsGained: 5
 evidenceStrength: 4
-cost: 4
+cost: 5
 subjects: ["全教科"]
 grades: ["低学年"]
 tags: ["幼小接続", "就学前"]
@@ -22,7 +22,7 @@ evidence:
     strength: 2
     note: "赤林英夫(慶應義塾大学)らが日本の幼児教育の経済分析を行っているが、EEF のような体系的な効果量推定は限定的。文部科学省の幼児教育に関する大規模縦断調査は 2023 年度予備調査・2024 年度本調査(第 1 年次)の報告書が公表済みで、国内エビデンスの蓄積はこれから本格化する段階。"
     researcher: "赤林英夫(慶應義塾大学)、文部科学省"
-lastVerified: "2026-09-17"
+lastVerified: "2026-12-20"
 methodology:
   studies: 11
   sampleSize: "+5ヶ月は 11 本のメタ分析の総合(2018 年 Technical Appendix。プールした効果量は 0.15〜0.55)。現行 Early Years Toolkit の下位領域では『コミュニケーションと言語』66 研究、『より早い開始年齢』41 研究"

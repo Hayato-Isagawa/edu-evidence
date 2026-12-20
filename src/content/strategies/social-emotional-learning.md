@@ -3,7 +3,7 @@ title: 社会性と情動の学習(SEL)
 summary: 自己理解・自己管理・他者理解・対人スキル・意思決定の5領域を育てる学習。学力にも好影響を与える。
 monthsGained: 3
 evidenceStrength: 4
-cost: 2
+cost: 1
 subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["学級経営", "生徒指導", "情動"]
@@ -15,7 +15,7 @@ evidence:
     monthsGained: 3
     strength: 3
     note: "EEF Toolkit の 2025 年 5 月レビュー(119 研究)で +3ヶ月。確実性評価は 5 段階中 3(moderate)。Durlak et al.(2011)の 213 プログラム(270,034 人)メタ分析で、学力が平均 11 パーセンタイル向上、社会性・態度・行動にも正の効果。Taylor et al.(2017)が効果の持続も確認。"
-lastVerified: "2026-09-17"
+lastVerified: "2026-12-20"
 methodology:
   studies: 213
   sampleSize: "270,034 名(小学校 56% / 中学校 31% / 高校 他)"
