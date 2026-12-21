@@ -30,7 +30,7 @@ methodology:
     year: 2026
     title: "ChatGPT's impact on student learning outcomes: a meta-analysis of 35 experimental studies"
     url: "https://doi.org/10.1057/s41599-026-07019-z"
-  limitations: "①このメタ分析は生成 AI(ChatGPT)の効果であり、日本の小学校で普及するドリル型 AI(すらら・Qubena 等の知的個別指導システム)とは別系統で、そのまま適用できない。②対象の大半は高等教育(26 研究)で、小学校は 2 研究のみ・効果は有意でなく、『小学校での効果量』としては根拠が乏しい。③2022〜2024 年の短期実験が中心で、長期効果は未検証。④同領域では別のメタ分析(Wang & Fan, 2025)が 2026 年に撤回されるなど、エビデンスはなお流動的。これらを踏まえ、edu-evidence では現時点で月数換算を行わず効果量を 0 ヶ月(保守的設定)とする。生成 AI については、EEF は 2026 年 6 月、学習に与える実際の影響について堅牢なエビデンスを集める作業は、特に 16 歳未満では始まったばかりだとしている(最初の研究成果は 2027 年の予定)"
+  limitations: "①このメタ分析は生成 AI(ChatGPT)の効果であり、日本の小学校で普及するドリル型 AI(すらら・Qubena 等の知的個別指導システム)とは別系統で、そのまま適用できない。②対象の大半は高等教育(26 研究)で、小学校は 2 研究のみ・効果は有意でなく、『小学校での効果量』としては根拠が乏しい。③2022〜2024 年の短期実験が中心で、長期効果は未検証。④同領域では別のメタ分析(Wang & Fan, 2025)が 2026 年に撤回されるなど、エビデンスはなお流動的。これらを踏まえ、edu-evidence では現時点で月数換算を行わず効果量を 0 ヶ月(保守的設定)とする。生成 AI については、EEF の最高責任者が 2026 年 6 月、学習に与える実際の影響について堅牢なエビデンスを集める作業は、特に 16 歳未満では始まったばかりだと述べている(EEF は最初の研究成果を 2027 年に見込む)。その後 EEF は 2026 年 11 月、生成 AI の無作為化比較試験 3 本の参加校の募集を始めた。対象はイングランドの中等学校の Year 9〜10〔13〜15 歳〕で、試験は 2027 年 2 月から夏にかけて行う予定で、報告は 2027 年秋〜2028 年春の予定。小学校での結果は、この 3 本からは得られない"
 lastVerified: "2026-09-29"
 culturalContext: |
   **AI の教育利用は『効果量 +X ヶ月』で議論できる段階ではない**。Wu et al.(2026)のメタ分析(ChatGPT、35 実験研究)は学習成果全体に中程度の正の効果(g = 0.670)を報告しているが、対象の大半は高等教育(26 研究)で、**小学校(2 研究)の効果は統計的に有意ではなかった**(著者は解釈の正確性のため小学校群を除外して分析している)。文部科学省のガイドラインも『情報活用能力の育成』を主目的に据え、学力向上は明示的な目標に入っていない。効果量を**保守的に 0 に設定** — 『可能性は大きいが、小学校を対象としたエビデンスはまだ薄い』という立場を明示。導入コスト(¥)は、横浜市が市立学校全校に入れた AI ドリルの事業費(令和 8 年度 875,697 千円、市独自の開発費を含む)を利用目標の 24.4 万人で割った、児童生徒 1 人あたり年約 3,600 円で数えた。生成 AI の利用料は確認できていない。
@@ -60,6 +60,7 @@ ChatGPTなどの生成AIや、AIドリル・AIチューターといったAIツ�
 - AIチューターの効果に関する初期のメタ分析では正の効果が報告されているが、研究の数と質が限られている
 - 既存のエビデンスは主に「AIドリル」型(反復練習の個別最適化)に集中しており、生成AIの教育効果の検証はほぼ未開拓
 - その一例が、適応型算数プログラム Maths-Whizz(知的個別指導システム)の独立RCT(英・NFER 実施、小学63校、2026年報告)。通常授業に**加えて**週約32分利用した児童は、算数が全体で **+1ヶ月**(効果量 g=0.08、信頼性の高い結果)、就学援助(FSM)対象児で **+2ヶ月**(g=0.14)進んだ。ただし FSM 分は対象数が少なく、報告書自身が「信頼性は全体より低く、既存研究と整合しない例外的な結果」と注記している。全体効果は知的個別指導システム一般(効果量0.01〜0.09)と同程度に小さく、本項の慎重な評価と整合する
+- 生成AIについては、英国の EEF が 2026 年 11 月、無作為化比較試験を 3 本行うと発表した。対象はイングランドの中等学校の Year 9〜10〔13〜15 歳〕で、報告は 2027 年秋〜2028 年春の予定。小学校での結果は、この 3 本からは得られない
 - フィードバック(+6ヶ月)や個別化学習(+4ヶ月)の研究が示唆するように、AIが「質の高いフィードバック」を提供できれば効果は大きい可能性がある
 - ただし、AI任せの完全自習は「学習の完全自由化」(±0ヶ月)と同じリスクを持つ
 
@@ -79,6 +80,14 @@ ChatGPTなどの生成AIや、AIドリル・AIチューターといったAIツ�
 - Aston, K., Sahasranaman, A., Schwendel, G., & Welbourne, S. (2026). [Maths-Whizz Intelligent Tutoring Programme: Evaluation Report](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/maths-whizz-23-24-trial). Education Endowment Foundation / NFER. — 英国の小学63校を対象とした無作為化比較試験(efficacy trial、2024/25年度、ベースライン10,369名)。適応型算数プログラムを通常授業に追加利用し、算数で全体 +1ヶ月(g=0.08、EEFの信頼性評価は高)、FSM児で +2ヶ月(g=0.14、ただし信頼性は全体より低い)。知的個別指導システムを独立評価した具体例。
 - Chen, L., Chen, P., & Lin, Z. (2020). [Artificial intelligence in education: A review](https://doi.org/10.1109/ACCESS.2020.2988510). *IEEE Access*, 8, 75264–75278. — AI教育利用の現状と課題を包括的にレビュー。
 - Holmes, W., Bialik, M., & Fadel, C. (2019). *Artificial Intelligence in Education: Promises and Implications for Teaching and Learning*. Center for Curriculum Redesign. — AI教育利用の可能性と倫理的課題を整理した書籍。
+
+### 進行中の研究(効果量の根拠ではない)
+
+- Education Endowment Foundation (2026). [New landmark programme of research to investigate the impact of Generative AI on learning and cognition](https://educationendowmentfoundation.org.uk/news/new-research-generative-ai-on-cognition). — 2026 年 6 月 8 日の発表。生成 AI が学習に与える影響を調べる研究に最大 250 万ポンドを充てる見込み。最初の研究成果は 2027 年の見込み
+- Education Endowment Foundation (2026). [EEF launches three landmark studies to investigate how AI affects how young people learn](https://educationendowmentfoundation.org.uk/news/how-ai-affects-how-young-people-learn). — 2026 年 11 月 27 日の発表。イングランドの中等学校で行う 3 本の試験の参加校を募集。研究の実施は 2027 年の春〜夏の予定
+- Education Endowment Foundation. [Does using Gemini Guided Learning (a guided AI tool) for maths homework support greater knowledge and understanding of maths than usual maths homework approaches?](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/does-using-gemini-guided-learning-a-guided-ai-tool-for-maths-homework-support-greater-knowledge-and-understanding-of-maths-than-usual-maths-homework-approaches). — Year 9 の数学の宿題。報告は 2028 年春の予定
+- Education Endowment Foundation. [Does using guided AI tools more effectively support GCSE science revision than using standard AI tools or revising without AI?](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/does-using-guided-ai-tools-more-effectively-support-gcse-science-revision-than-using-standard-ai-tools-or-revising-without-ai). — Year 10 の理科の復習。報告は 2027 年秋の予定
+- Education Endowment Foundation. [How does using AI tools affect what pupils learn and remember, and how well do they judge when to use it to support their learning?](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/how-does-using-ai-tools-affect-what-pupils-learn-and-remember-and-how-well-do-they-judge-when-to-use-it-to-support-their-learning). — Year 9 の生物。報告は 2028 年春の予定
 
 ### 日本の研究・公式資料
 
