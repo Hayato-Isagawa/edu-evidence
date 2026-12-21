@@ -47,6 +47,7 @@ culturalContext: |
 - 全体共有では2〜3つの解法を意図的に取り上げ、比較・検討させる
 - 「練り上げ」の場面で「どこが同じ？どこが違う？」と問いかけ、数学的な見方を引き出す
 - 板書計画を事前に立て、子どもの思考の流れが見える板書を意識する
+- 授業を設計して問題を選ぶときに、その問題で何をねらうか(算数への興味を引く・推論の力を伸ばす・「順序よく調べる」などの方略を身につける)を決めておく。EEF のブログ(Coker, 2026)が提案している実践で、効果を測ったものではない。ブログの例(英国の Year 2〔6〜7 歳〕の授業)では、ねらいを決めていた教師が、そのねらいを念頭に、ペアの観察と会話の聞き取りに集中できた
 
 ## 研究からわかっていること
 
@@ -55,6 +56,9 @@ culturalContext: |
 - 教師の発問の質と「練り上げ」の深さが、学習効果を大きく左右します。
 - 効果量は約4ヶ月分とされていますが、教師の力量への依存度が高い手法です。
 - ただし487報告のメタ分析(Hembree 1992)では、小学校段階(K-5)で優位な指導法は確認されておらず、発見的指導の優位が明確になるのは高校段階です。小学校では「型」より教師の発問・練り上げの質が鍵になります。
+- 英国の EEF の算数の手引き(Key Stage 2〜3〔7〜14 歳〕、2017 年。2022 年にデザインを更新)は、推奨の 1 つに「問題解決の方略を教える」を挙げています。根拠をまとめた節では、問題解決の指導を扱ったメタ分析 3 本は問題解決を使うことを一定程度支持するものの、効果はまちまちだったとしています。そのうえで、米国教育省の What Works Clearinghouse がまとめた実践の手引き(4〜8 年生〔9〜14 歳ごろ〕が対象)をもとに、図などの視覚的な表現、解き方の例、解く過程を子ども自身に見直させることの 3 つを、根拠が最も強いとまとめています。ただしその手引き自身の評価では、解き方の例を含む推奨(複数の方略に触れさせる・概念と記法を説明させる)は、どちらも中程度の根拠です。
+- EEF のいう解き方の例は、用意した正しい解答・途中までの解答・誤りを含む解答を見せて、異なる方略の使い方を子どもに分析させるものです。子ども自身が自力解決で出した解き方を比べる練り上げとは別のものです。米国の手引きは、授業の早い段階で解き方の例を見せたほうが、少ない負担でよく学べる場合があるとも書いています。問題を先に解かせるか、例を先に見せるかは研究で見解が分かれており、このページが引く Kapur (2014) は問題を先に解かせる側の研究です。
+- EEF の推奨は方略の指導についてのもので、日本の「問題提示 → 自力解決 → 練り上げ」の授業の型そのものを評価したものではありません。
 
 ## 注意したいこと
 
@@ -68,6 +72,9 @@ culturalContext: |
 - Stigler, J. W., & Hiebert, J. (1999). *The Teaching Gap: Best Ideas from the World's Teachers for Improving Education in the Classroom*. Free Press. — 日本の授業研究と問題解決型学習の強みを国際的に紹介した著作。
 - Kapur, M. (2014). [Productive failure in learning math](https://doi.org/10.1111/cogs.12107). *Cognitive Science*, 38(5), 1008–1022. — 最初に「失敗」する経験が、その後の理解を深めることを実証。問題解決型学習の理論的根拠を補強。
 - Hembree, R. (1992). [Experiments and relational studies in problem solving: A meta-analysis](https://eric.ed.gov/?id=EJ447764). *Journal for Research in Mathematics Education*, 23(3), 242–273. — 487報告を統合した問題解決研究の包括的メタ分析。図解付き問題提示と表現スキル訓練の効果、学校段階による指導法効果の違いを示した。
+- Education Endowment Foundation (2017). [Improving Mathematics in Key Stages 2 and 3](https://d2tic4wvo1iusb.cloudfront.net/production/eef-guidance-reports/maths-ks-2-3/EEF-Improving-Mathematics-in-Key-Stages-2-and-3-2022-Update.pdf). — 7〜14 歳の算数・数学の指導の手引き(2022 年にデザインを更新した版)。推奨 3「問題解決の方略を教える」(pp.14–15)。効果量の根拠ではない。
+- Woodward, J., Beckmann, S., Driscoll, M., et al. (2012). [Improving Mathematical Problem Solving in Grades 4 Through 8](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/mps_pg_052212.pdf). What Works Clearinghouse. — 上の手引きが根拠に引く米国の実践の手引き。解く過程の見直しと視覚的な表現の推奨を根拠が強い、複数の解き方に触れさせる推奨を中程度としている。
+- Coker, G. (2026). [How a clear purpose can help you make the most of problem-solving activities in maths](https://educationendowmentfoundation.org.uk/news/decisions-to-design-problem-solving). Education Endowment Foundation, 2026 年 11 月 19 日. — 問題を選ぶときにねらいを決める実践の提案。効果を測った研究ではない。
 
 ### 導入コスト(¥)の出典
 
