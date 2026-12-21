@@ -3,7 +3,7 @@ title: 直接教授法(明示的指導)
 summary: 学習目標を明確にし、教師がモデルを示し、段階的に子どもへ任せていく構造化された指導法。半世紀分のメタ分析で総合 d=0.54(調整後 0.60)、Hattie は d=0.59 と報告。
 monthsGained: 5
 evidenceStrength: 3
-cost: 1
+cost: 3
 subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["一斉指導", "構造化"]
@@ -29,7 +29,7 @@ methodology:
     url: "https://doi.org/10.3102/0034654317751919"
   limitations: "『Direct Instruction』は Engelmann 由来の体系化されたプログラム群(DISTAR 等)を含み、単なる『講義型』の同義語ではない。日本の『一斉指導』と完全には重ならない。教材のスクリプト化・反応確認・マスタリー前提の反復が本質で、この要素が薄いと効果は得にくい。著者らはこの論文の一部を National Institute for Direct Instruction に非常勤で雇用されていた期間に執筆している(原典の注記)。効果量は研究の質で揺れる — 同論文でも無作為割付の研究ほど効果が小さく、包括的学校改革モデルとして集計した Borman et al.(2003)は d=0.21(95% CI 0.17〜0.25)と報告している。"
 culturalContext: |
-  日本の一斉授業は「明示的指導」の要素を多く含んでいるが、EEF が定義する「モデル提示 → 段階的な移行(I do, We do, You do)」の明確な構造とは必ずしも一致しない。特に「よくある誤概念の想定」や「小さなステップへの分解」の意識が弱い場合がある。現在の一斉指導に EEF の原則を統合することで、追加の効果が期待できる可能性がある。
+  日本の一斉授業は「明示的指導」の要素を多く含んでいるが、EEF が定義する「モデル提示 → 段階的な移行(I do, We do, You do)」の明確な構造とは必ずしも一致しない。特に「よくある誤概念の想定」や「小さなステップへの分解」の意識が弱い場合がある。現在の一斉指導に EEF の原則を統合することで、追加の効果が期待できる可能性がある。導入コスト(¥)は、効果の代表値の出典が検証した Direct Instruction のカリキュラムの費用で数えた。WWC の Reading Mastery の報告書(2010 年)では、児童の教材(教科書・ワークブック・テスト冊子)が初年度に 1 人 200〜300 ドルかかる。教師用の教材は学年ごとに 650〜1,000 ドル(一度きり)で、研修の費用は別にかかる。児童の教材には消耗品が入っているので毎年かかるとみると、1 ドル 140〜160 円で 1 人約 2.8 万〜4.8 万円になり、上の端が帯 3(約 43,000 円以上)に入る。価格は 2010 年のもので、高い側の ¥3 とした。2 年目以降の教材費がかからないとみて初年度の額を 3 年でならすと 1 人約 0.9 万〜1.6 万円で ¥1 になるが、教師用の教材と研修の費用は、どちらの計算にも含めていない。このページの「日本の小学校で取り入れるヒント」は教材を買わない教え方で、その場合の費用は主に教員の研修になる。
 ---
 
 ## 一言でいうと
@@ -68,6 +68,10 @@ Rosenshine の「指導の原則」(2012)は、効果的な教師の授業行動
 
 - Rosenshine, B. (2012). [Principles of instruction: Research-based strategies that all teachers should know](https://www.aft.org/sites/default/files/Rosenshine.pdf). *American Educator*, 36(1), 12–19, 39. — 認知科学・熟達教師の研究・認知的支援の研究から導いた 10 原則。教師教育の文脈で広く参照される。後年の書籍版で 17 原則に拡張。PDF は American Federation of Teachers 公式。
 - Stockard, J., Wood, T. W., Coughlin, C., & Rasplica Khoury, C. (2018). [The effectiveness of Direct Instruction curricula: A meta-analysis of a half century of research](https://doi.org/10.3102/0034654317751919). *Review of Educational Research*, 88(4), 479–507. — 328 研究・413 研究設計・約 4,000 効果の大規模メタ分析(1966〜2016)。Direct Instruction(Engelmann 由来の構造化プログラム)が読み・算数・言語・スペリング等で有意な正の効果を持ち、介入終了後も効果が持続することを確認。
+
+### 導入コスト(¥)の出典
+
+- What Works Clearinghouse (2010). [Reading Mastery (Adolescent Literacy)](https://ies.ed.gov/ncee/WWC/Docs/InterventionReports/wwc_readmast_081010.pdf). — 児童の教材は初年度 1 人 200〜300 ドル、教師用の教材は学年ごとに 650〜1,000 ドル(一度きり)
 
 ## 関連する学習指導要領
 
