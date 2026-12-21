@@ -2,7 +2,7 @@
 title: 通常学級の 8.8% — 特別支援教育のエビデンス、教員ができること
 summary: 通常学級で「学習面または行動面で著しい困難を示す」児童生徒は 8.8%(文科省 2022)。1クラス 3 人相当。この現実に対してエビデンスが示すのは「特別な指導」ではなく、質の高い通常授業の 5 原則だった。
 date: "2026-04-18"
-lastVerified: "2026-07-10"
+lastVerified: "2026-12-21"
 tags: ["特別支援", "学級経営", "通常学級"]
 relatedStrategies: ["scaffolding", "feedback", "metacognition", "universal-design-learning", "one-to-one-tuition"]
 ---
@@ -125,6 +125,12 @@ EEF は 2026 年 7 月、包摂的な指導全体を扱う新しい手引き [Gu
 
 上の「教室で今できる 3 つのこと」で挙げた **困難の言語化** と **個別計画** は、特別支援教育コーディネーターを経由します。**個別の教育支援計画・個別の指導計画** として校内で共有するのが出発点です。担任の役割は「観察し、言語化し、つなぐ」こと。個別対応を全部担任が背負う構造ではありません。
 
+学校全体で特別支援の体制を見直す取り組みには、英国の試験があります。「SEND Review」は、特別支援の調整役の教員(日本の特別支援教育コーディネーターに近い役割)が管理職とともに中心になり、自己評価・他校との相互訪問・改善計画で校内の体制を見直すプログラムです。EEF が資金を出した無作為化比較試験で、イングランドの中等学校(11〜16 歳)156 校が参加しました。追跡の評価報告書は 2026 年 12 月に出ています。
+
+試験が主な評価の対象にした、プログラム終了の約 2 年後に卒業する学年の特別支援の対象の生徒の英語(日本の国語にあたる教科)は 0ヶ月で、EEF はこの結果の確かさを高いと評価しています。ほかの学年・教科の特別支援の対象の生徒は +1ヶ月と推定されましたが、偶然の差と区別できる効果は確かめられていません。学年全体では、16 歳で受ける全国試験の英語と数学が、終了の約 1 年後に受けた学年で +2ヶ月、約 2 年後に受けた学年で +1ヶ月でした。ただし約 2 年後の学年の英語は、偶然の差と区別できませんでした。
+
+評価報告書は、学年全体の推定値のほうが大きいことを、対象の生徒が取り残された証拠とは読めないとしています。一方で、対象の生徒がより伸びた、差が縮んだとも言えません。EEF は、特別支援の体制を良くするには、リーダーシップが続くこと、協働での自己評価、調整役の時間の確保が必要になる見込みが高いとしています。英国の制度のもとで中等学校を対象にした試験で、コロナ禍で期間が 16 か月から 11 か月に短縮された点もあり、日本の小学校にそのまま当てはまるとは限りません。
+
 ## まとめ
 
 - 8.8% は「1 クラスに 3 人」。通常学級の担任が日常的に向き合う規模
@@ -145,4 +151,5 @@ EEF は 2026 年 7 月、包摂的な指導全体を扱う新しい手引き [Gu
 - [生徒指導提要(改訂版)](https://www.mext.go.jp/a_menu/shotou/seitoshidou/1404008_00001.htm). 文部科学省 (2022). — 特別支援教育を含む校内組織対応(特別支援教育コーディネーター・通級指導教員・関係機関連携)の運用面を体系化。
 - [Special Educational Needs in Mainstream Schools](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/send). Education Endowment Foundation, *Guidance Report*. — 通常学級で SEND の子を支える 5 原則(Five-a-day)。明示的指導・メタ認知・足場かけ・柔軟グルーピング・ICT 活用。
 - [The EEF Guide to Inclusive Teaching](https://educationendowmentfoundation.org.uk/education-evidence/inclusive-teaching). Education Endowment Foundation (2026), 2026 年 7 月 6 日公表. — 包摂的な指導を「全員に効く土台(universal approaches)」と「一部の子に必要な配慮・追加支援(adaptations)」の 2 層で整理。効果的な配慮は指導の本質を変えず強度を上げ通常授業に統合すること、過度な単純化などの非効果的な配慮は学習を妨げうることを示す。旧「Special Educational Needs in Mainstream Schools」報告(Five-a-day)と同じく質の高い通常授業を土台に据え、EEF の既存ガイダンスや系統的レビューを踏まえている。
+- [SEND Review — trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/send-review). Education Endowment Foundation (2026). — イングランドの中等学校 156 校の無作為化比較試験。追跡の評価報告書(Gellen, S., Morris, S., Lewin, C. & Wicker, K., 2026 年 12 月、[PDF](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/SEND-review_evaluation-report_cohort-2.pdf))で、主な評価の対象(約 2 年後の学年の特別支援の対象の生徒の英語)は 0ヶ月。学年全体は +1〜2ヶ月で、約 2 年後の学年の英語は偶然の差と区別できなかった。
 - [High-SEND Schools: Understanding the uneven distribution of pupils with SEND across England's mainstream schools](https://www.nfer.ac.uk/publications/high-send-schools-understanding-the-uneven-distribution-of-pupils-with-send-across-england-s-mainstream-schools/). Tang, S., Julius, J., Walker, M. & Classick, R., NFER (2025), 2025 年 11 月. — イングランドで法的な支援計画(最も支援ニーズの大きい子に自治体が出す)を持つ児童生徒の過半数(2024/25 年度で 56%、2015/16 年度の 49% から増加)が通常校に在籍。支援ニーズの大きい子を通常校が受けとめる傾向の国際的事例。
