@@ -13,7 +13,7 @@ ADR 0002 は、ファミリーの全プロジェクトの Node を 24 LTS にそ
 ファミリー各リポの `.tool-versions` を `nodejs 26.13.1` にする。mise と `.tool-versions` で版を管理するという 0002 の決定は、そのまま残す。
 
 - `package.json` の `engines.node` は `>=24.0.0` のまま変えない。下限を書いているだけで、26 も満たす
-- 本番のビルドの版は `.tool-versions` では決まらず、Workers Builds のビルド変数 `NODE_VERSION` で決まる。`.tool-versions` と同じ版にそろえる(手順は `CLAUDE.md` の「環境」)。0002 にある Cloudflare Pages の版の指定は、0032 の移行で使わなくなった
+- 本番のビルドの版は `.tool-versions` では決まらず、Workers Builds のビルド変数 `NODE_VERSION` で決まる。`.tool-versions` と同じ版にそろえる(手順は `CLAUDE.md` の「環境」)(注 2026-12-25: 手順は `docs/node-upgrade.md` に移した)。0002 にある Cloudflare Pages の版の指定は、0032 の移行で使わなくなった
 
 ## 帰結
 

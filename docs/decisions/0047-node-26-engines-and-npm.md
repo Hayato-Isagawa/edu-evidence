@@ -13,7 +13,7 @@ ADR 0046 は Node を 26.13.1 に上げ、`engines.node` は `>=24.0.0` のま�
 ## 決定
 
 - `package.json` の `engines.node` を `>=26.0.0` にする。
-- `package.json` に `"packageManager": "npm@11.20.0"` を置く。Workers Builds の npm を変えられるのはこれだけで(Cloudflare の build image の文書。`engines.npm` は効かない)、値は `.tool-versions` の Node に同梱の版にそろえる。Node を上げるときの手順は `CLAUDE.md` の「環境」に書く。
+- `package.json` に `"packageManager": "npm@11.20.0"` を置く。Workers Builds の npm を変えられるのはこれだけで(Cloudflare の build image の文書。`engines.npm` は効かない)、値は `.tool-versions` の Node に同梱の版にそろえる。Node を上げるときの手順は `CLAUDE.md` の「環境」に書く。(注 2026-12-25: 手順は `docs/node-upgrade.md` に移した)
 - setup-node は `packageManager` が npm を指すと、`cache` の指定が無い step でもキャッシュを有効にする。`cache` の指定が無いのは `audit.yml` だけで、そこに `package-manager-cache: false` を置く(`npm ci` をしないのでキャッシュは要らない。`issues: write` を持つジョブに、汚染されたキャッシュを読む経路を残さない)。(注 2026-11-15: #847 で、`issues: write` を持つ `link-check.yml` と `stale-check.yml` も `cache` の指定を外し、`package-manager-cache: false` にした)
 
 ## 帰結
