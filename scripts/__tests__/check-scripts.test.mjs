@@ -1025,7 +1025,7 @@ test("check-package-manager.ts は npm -v が失敗すれば、同じ版を出�
 // ファイルごと消えたときに縛りも一緒に消える。逆向き(`test:scripts` / `test:hooks` / `test:gate`)は
 // `scripts/__tests__/workflows/vrt-targets.test.mjs` にある。edu-law の同型を移植。
 //
-// **塞げるのは「片方だけを静かに薄める」まで**(限界は CLAUDE.md「下限の決め方」)。
+// **塞げるのは「片方だけを静かに薄める」まで**(限界は docs/test-gates.md「残る限界」)。
 // ---------------------------------------------------------------------------
 
 const WORKFLOW_TEST_FILES = [

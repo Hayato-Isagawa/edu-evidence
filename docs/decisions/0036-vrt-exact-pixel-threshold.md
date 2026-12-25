@@ -63,6 +63,8 @@ ADR は不変とする運用のため、旧 ADR は書き換えず本 ADR で訂
 | ADR 0034「閾値は現在 **0.001**（`playwright.vrt.config.ts`）」 | 本 ADR 以降は `threshold: 0` + `maxDiffPixels: 0` |
 | ADR 0034「`playwright.vrt.config.ts` のコメントは『portfolio で実施、36 件中 34 件が通った』と書いており」 | そのコメントは本 ADR で config から外した。実験の記録は `CLAUDE.md` の VRT 節に残る |
 
+(注 2026-12-25: `CLAUDE.md` の縮小で、VRT 節にあった「0.01 → 0.001」の経緯と実験の記録は外した。0.01 で 2 件だったことは本 ADR の背景に、0.001 で 19 件だったことは ADR 0034 の検証の表にある)
+
 ## 撤回 / 再検討の条件
 
 - CI で収束失敗（"Failed to take two consecutive stable screenshots"）が繰り返し出るなら、`maxDiffPixels` を

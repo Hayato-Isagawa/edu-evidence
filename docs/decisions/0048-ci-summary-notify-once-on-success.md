@@ -33,7 +33,7 @@ edu-law ADR 0036 の決定をこのリポでも採る。
 このリポで読むときの点:
 
 - 失敗はこの仕組みでは通知されない。required の check が赤のままでは、保護をバイパスしない限りマージできない(管理者はバイパスできる。ADR 0022)。それでも、赤になったことは PR の check 一覧を見るまで分からない。required でない workflow の赤は、マージも止めず通知もされない。Dependabot が起こした run では、成功も通知しない
-- 壊れても静かに壊れるので、workflow 全体と `run:` の本文をテストで固定している(`CLAUDE.md` の「ビルド・テスト」の節の `ci-summary-workflow.test.mjs` の段落)
+- 壊れても静かに壊れるので、workflow 全体と `run:` の本文をテストで固定している(`CLAUDE.md` の「ビルド・テスト」の節の `ci-summary-workflow.test.mjs` の段落。注 2026-12-25: この段落は `CLAUDE.md` から外した。固定する範囲と理由は `ci-summary-workflow.test.mjs` のコメントにある)
 - PR 起動の workflow を足したら、`workflows:` の列挙にも足す。列挙と各 workflow の `on:` の突き合わせはテストが見ている
 
 ## 撤回 / 再検討の条件

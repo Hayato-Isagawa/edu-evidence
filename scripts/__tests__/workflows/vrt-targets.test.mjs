@@ -120,8 +120,8 @@ function listPageTemplates(dir) {
 const templates = listPageTemplates(path.join(ROOT, "src/pages"));
 
 test("撮影対象が 25 件ある", () => {
-  // 下限(>=)ではなく固定。増やしたときにも赤にすることで、`CLAUDE.md` に書いた
-  // 代表 URL 数と撮影件数を一緒に直す機会を作る。
+  // 下限(>=)ではなく固定。増やしたときにも赤にすることで、撮影件数が
+  // 変わったことに気づく機会を作る。
   assert.equal(targets.length, 25);
 });
 
@@ -681,7 +681,7 @@ test("npm run vrt が VRT の config を指している", () => {
 // 縛ると、ファイルごと消えたときに縛りも一緒に消える。逆向き(`test:workflows`)は
 // `scripts/__tests__/check-scripts.test.mjs` にある。edu-law の同名テストと同型。
 //
-// **塞げるのは「片方だけを静かに薄める」まで**(限界は CLAUDE.md「下限の決め方」)。
+// **塞げるのは「片方だけを静かに薄める」まで**(限界は docs/test-gates.md「残る限界」)。
 // ---------------------------------------------------------------------------
 
 /** `.test.mjs` / `.test.cjs` で終わるファイル名を昇順で返す(ディレクトリは除く) */
