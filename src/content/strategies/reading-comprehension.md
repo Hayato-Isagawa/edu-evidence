@@ -5,7 +5,7 @@ monthsGained: 7
 evidenceStrength: 4
 cost: 1
 subjects: ["国語", "全教科"]
-grades: ["中学年", "高学年"]
+grades: ["低学年", "中学年", "高学年"]
 tags: ["読解", "言語"]
 source: eef
 sourceUrl: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies
@@ -15,7 +15,7 @@ evidence:
     monthsGained: 7
     strength: 3
     note: "EEF Toolkit で +7ヶ月(184 研究・2025年10月更新)。確実性評価は 5 段階中 3(moderate)。独立評価でない研究の割合が高いことと、結果のばらつきが大きく説明しきれていないことで、2 段階下がっている。言語理解と意味構築を明示的に教える手法。『予測・質問・要約・関連付け』などの戦略を段階的に指導することが効果的。"
-lastVerified: "2026-08-31"
+lastVerified: "2026-12-25"
 methodology:
   studies: 184
   sampleSize: "初等・中等教育(EEF Toolkit は 184 研究を統合)"
@@ -25,7 +25,7 @@ methodology:
     year: 2025
     title: "Teaching and Learning Toolkit — Reading comprehension strategies(2025年10月更新・184研究)"
     url: "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies"
-  limitations: "戦略を『明示的に教える』ことが鍵で、単に文章を読ませても効果は出ない。小学校低学年より中学年以降で効果が大きい傾向。対象言語・テキストタイプにより効果量に幅がある。EEF は確実性評価を 2 段階下げており、理由は独立評価でない研究の割合が高いことと、研究間の結果のばらつきが大きく、文脈・方法・手法の違いでは説明しきれていないこと。"
+  limitations: "戦略を『明示的に教える』ことが鍵で、単に文章を読ませても効果は出ない。学年による効果の差は、研究によって結果が分かれる。米国の National Reading Panel(2000)は、有意な効果が出た割合を学年のまとまりごとに数え、学年との関係は無かったとした(調べた学年の 76% は 3〜6 年生)。一方、同じ報告書は、相互教授法では年長の読み手のほうが恩恵が大きいとする分析も紹介している。学級全体での指導を集めたメタ分析(Okkinga ら、2018)でも、6〜8 年生(日本の小6〜中2)の研究で効果が大きい傾向があった。対象言語・テキストタイプにより効果量に幅がある。EEF は確実性評価を 2 段階下げており、理由は独立評価でない研究の割合が高いことと、研究間の結果のばらつきが大きく、文脈・方法・手法の違いでは説明しきれていないこと。"
 culturalContext: |
   日本の国語授業では「段落要約」「問いを立てる」「要点を見つける」などの読解戦略指導が既に広く行われている。EEF の +7ヶ月は英語圏での効果だが、同様の枠組みは日本でも機能すると考えられる。ただし、EEF が強調する『戦略を明示的に教える(メタ認知的に学習者が意識する)』ことと、日本の『漫然と読む → 教師が解釈を示す』パターンには差がある。「どう読むか」を子ども自身が言語化できる指導が、日本での追加の効果に繋がる可能性。
 ---
@@ -52,7 +52,7 @@ culturalContext: |
 ## 研究からわかっていること
 
 - 平均的に、子どもの学習は約7ヶ月分前進します。ただし EEF の確実性評価は 5 段階中 3(moderate)で、独立評価でない研究が多いことと、研究間の結果のばらつきが説明しきれていないことを理由に 2 段階下げられています。
-- 効果は中学年・高学年で特に顕著ですが、低学年でも口頭での予測や要約は効きます。
+- EEF は、小学校でも中学校以降でも効果があるとしています。低学年についても、幼稚園〜3年生を対象にした米国の実践ガイド(Shanahan ら 2010)が、読解戦略を教えることを強い根拠のある方法として勧めています。
 - 戦略を「教える」だけでなく「使い方を一緒に試す」段階が必須です。
 
 ## 注意したいこと
@@ -62,8 +62,9 @@ culturalContext: |
 
 ## 主な参考研究
 
-- National Reading Panel (2000). [*Teaching children to read*](https://www.nichd.nih.gov/publications/pubs/nrp/smallbook). National Institute of Child Health and Human Development. — 読解戦略指導の有効性を大規模に検証した米国の報告書。予測・要約・質問生成・構造の把握などの戦略が効果的であることを示した。
-- Shanahan, T., et al. (2010). Improving reading comprehension in kindergarten through 3rd grade. IES Practice Guide. — 読解力向上のための実践ガイド。語彙指導と読解戦略の明示的指導を推奨。
+- National Reading Panel (2000). [*Teaching children to read*](https://www.nichd.nih.gov/publications/pubs/nrp/smallbook). National Institute of Child Health and Human Development. — 読解戦略指導の有効性を大規模に検証した米国の報告書。要約・質問づくり・図による整理・自分の理解の確認などの戦略に、読解を高める科学的な根拠があるとした。予測は、主に、複数の戦略を組み合わせる指導の一部として扱っている。学年と効果の関係は、[分冊版](https://www.nichd.nih.gov/sites/default/files/publications/pubs/nrp/Documents/report.pdf)の 4-51 ページと 4-79 ページにある。
+- Shanahan, T., et al. (2010). [Improving reading comprehension in kindergarten through 3rd grade](https://ies.ed.gov/ncee/wwc/PracticeGuide/14). IES Practice Guide. — 読解力向上のための実践ガイド。読解戦略を教える、文章の構造を教える、話し合いを導く、教材を目的に合わせて選ぶ、意欲を高める環境を作る、の 5 つを推奨し、読解戦略を教えることの根拠を「強い」としている。
+- Okkinga, M., van Steensel, R., van Gelderen, A. J. S., van Schooten, E., Sleegers, P. J. C., & Arends, L. R. (2018). [Effectiveness of reading-strategy interventions in whole classrooms: A meta-analysis](https://doi.org/10.1007/s10648-018-9445-7). *Educational Psychology Review*, 30, 1215–1239. — 学級全体での読解戦略の指導を調べた 52 研究のメタ分析。読解の効果は、標準化テストで d = 0.186、研究者が作ったテストで d = 0.431 だった。6〜8 年生の研究で効果が大きい傾向を報告した(要旨で確認)。
 - [Reading comprehension strategies](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 2021年7月のレビュー(141研究)では効果量 +6ヶ月だったが、2025年10月の更新(184研究)で +7ヶ月に引き上げられた。
 
 ## 関連する学習指導要領

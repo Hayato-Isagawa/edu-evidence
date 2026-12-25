@@ -43,21 +43,22 @@ frontmatter の `source` の値は描画に使わない(出典のバッジと欄
 
 frontmatter 例:
 ```yaml
-monthsGained: 2  # 代表値 = 日本研究優先(EEF は +5 だが日本文脈では +2)
+# 書式の例。値は架空で、実在の研究の結果ではない
+monthsGained: 2  # 代表値 = 日本研究優先(EEF は +5、日本研究は +2 の場合)
 evidenceStrength: 3
 source: mixed    # eef / japan / hattie / mixed の 4 値
 evidence:
   eef:
     monthsGained: 5
     strength: 4
-    note: "英国での効果。宿題と学力の関係をメタ分析で検証"
+    note: "(書式の例)EEF が評価した内容と範囲を、EEF のページにある範囲で書く"
   japan:
     monthsGained: 2
     strength: 3
-    note: "日本では既に宿題量が多いため追加効果は限定的"
-    researcher: "中室牧子"
+    note: "(書式の例)日本の研究の対象・方法・結果を、出典にある範囲で書く"
+    researcher: "(研究者名と所属)"
 culturalContext: |
-  日本の家庭学習時間は既に国際的に長い水準にあるため、EEF の +5 ヶ月をそのまま期待できない可能性がある。量を増やすより質(授業との連動・フィードバック)に投資する方が効果的。
+  (書式の例)EEF と日本の研究で値が違う理由を、出典で言える範囲で書く。
 ```
 
 ### Rule 1.1c — `evidence.eef` は EEF 自身がそのテーマを評価したときだけ置く

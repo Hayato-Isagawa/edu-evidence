@@ -1,6 +1,6 @@
 ---
 title: 宿題(小学校)
-summary: 小学校段階での宿題の効果は中高より小さい(EEF で +3ヶ月、中高は +5ヶ月。エビデンスの強さは低い)。日本は既に家庭学習時間が多いため、量より質と目的の明確さが鍵。
+summary: 小学校段階での宿題の効果は中高より小さい(EEF で +3ヶ月、中高は +5ヶ月。エビデンスの強さは低い)。量より質と目的の明確さが鍵。
 monthsGained: 3
 evidenceStrength: 2
 cost: 1
@@ -8,20 +8,15 @@ subjects: ["全教科"]
 grades: ["全学年"]
 tags: ["家庭学習"]
 category: "家庭・外部"
-source: mixed
+source: eef
 sourceUrl: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/homework
 sourceTitle: "EEF Teaching and Learning Toolkit — Homework"
 evidence:
   eef:
     monthsGained: 3
     strength: 1
-    note: "小学校段階は +3ヶ月、中学校以上は +5ヶ月。ストランド全体のエビデンスは EEF 自身が 'low'(錠前 1、43 研究)と評価しており、無作為化比較試験でない研究と独立評価を経ていない研究が多いことを減点理由に挙げている。量よりも授業との連動と短く集中した課題が効果的。"
-  japan:
-    monthsGained: 1
-    strength: 2
-    note: "日本の子どもは家庭学習時間が既に国際的に長い水準(OECD PISA 等)。『家庭学習の充実』として宿題量をさらに増やしても、EEF が示す効果はそのまま期待できない。"
-    researcher: "中室牧子・教育経済学"
-lastVerified: "2026-09-08"
+    note: "小学校段階は +3ヶ月、中学校以上は +5ヶ月。ストランド全体のエビデンスは EEF 自身が 'low'(錠前 1、43 研究)と評価しており、無作為化比較試験でない研究と独立評価を経ていない研究が多いことを減点理由に挙げている。量よりも課題の質が重要とみられ、授業と連動した宿題のほうが効果が高い傾向があるとしている。"
+lastVerified: "2026-12-25"
 methodology:
   studies: 32
   sampleSize: "1987〜2003 年の米国研究の設計別統合。宿題時間×学力の相関 32 研究(69 相関・35 サンプル)+ 宿題の有無を操作した 5 研究"
@@ -31,9 +26,9 @@ methodology:
     year: 2006
     title: "Does Homework Improve Academic Achievement? A Synthesis of Research, 1987–2003"
     url: "https://doi.org/10.3102/00346543076001001"
-  limitations: "操作研究は 5 件と少なく、うち無作為割付は 3 件のみ。著者ら自身が全研究に設計上の欠陥があると明記している。相関は因果を示さず、対象は米国の研究に限られる。小学校段階では相関がほぼゼロで、EEF も小学校の宿題を +3 か月・エビデンス強度 low と控えめに評価しており、効果は量より質と授業との連動に依存する。"
+  limitations: "効果の大きさを計算できた操作研究は 5 件と少なく、うち無作為割付は 3 件のみ。著者ら自身が全研究に設計上の欠陥があると明記している。相関は因果を示さず、対象は米国の研究に限られる。小学校段階では相関がほぼゼロで、EEF も小学校の宿題を +3 か月・エビデンス強度 low と控えめに評価しており、効果は量より質と授業との連動に依存する。"
 culturalContext: |
-  日本の小学生の家庭学習時間は、国際比較で既に長い水準にある。EEF の +3ヶ月(小学校)をそのまま適用すると過大評価になりやすい。研究は「量を増やす」ことより「授業との連動」「質の高いフィードバック」「取り組みやすい設計」を強調している。中室牧子氏の『「学力」の経済学』でも、宿題量と学力の単純な関係は日本では小さいことが示唆されている。
+  日本の小学生の宿題の時間が国際的に長いとは、確認できていない。小学4年生の算数では、宿題を毎日出す教員に教わる児童が 62% で、国際平均の 30% より多い(TIMSS 2023)。一方、算数で 1 回 30分を超える宿題を出す教員に教わる児童は 8.5% で、国際平均の 11.9% より少ない(TIMSS 2019)。日本の小学校で、宿題の効果を実験などで測った研究は、探した範囲では確認できていない。宿題と成績の関係を調べた国内の調査はあるが、宿題が成績を変えたかは分からない。宿題の量をさらに増やしたときに、EEF の +3ヶ月(小学校)がそのまま得られるかは分からない。研究は「量を増やす」ことより「授業との連動」「質の高いフィードバック」「取り組みやすい設計」を強調している。
 ---
 
 ## 一言でいうと
@@ -78,9 +73,16 @@ culturalContext: |
 
 ## 主な参考研究
 
-- Cooper, H., Robinson, J. C., & Patall, E. A. (2006). [Does homework improve academic achievement?](https://doi.org/10.3102/00346543076001001) *Review of Educational Research*, 76(1), 1–62. — 宿題時間と学力の相関を分析した 32 研究などを統合したメタ分析。宿題と学力の関係は正だが、小学校段階では中高に比べて効果が小さいことを示した。
-- Fan, H., Xu, J., Cai, Z., He, J., & Fan, X. (2017). [Homework and students' achievement in math and science](https://doi.org/10.1016/j.edurev.2016.11.003). *Educational Research Review*, 20, 35–54. — 数学・理科に限定したメタ分析。宿題の量より質(フィードバック付き)が重要であることを確認。
-- Fernández-Alonso, R., Suárez-Álvarez, J., & Muñiz, J. (2015). Adolescents' homework performance in mathematics and science. *Journal of Educational Psychology*, 107(4), 1075–1092. — 宿題の最適な時間は1日60〜70分程度で、それ以上は効果が頭打ちになることを示した。
+- Cooper, H., Robinson, J. C., & Patall, E. A. (2006). [Does homework improve academic achievement?](https://doi.org/10.3102/00346543076001001) *Review of Educational Research*, 76(1), 1–62. — 宿題時間と学力の相関を分析した 32 研究などを統合したメタ分析。宿題時間と学力の相関は中高で正、小学校ではほぼゼロだった。宿題の有無を操作し、効果の大きさを計算できた 5 研究では、宿題を出した側の単元テストの得点が高かった。
+- Fan, H., Xu, J., Cai, Z., He, J., & Fan, X. (2017). [Homework and students' achievement in math and science](https://doi.org/10.1016/j.edurev.2016.11.003). *Educational Research Review*, 20, 35–54. — 数学・理科に限定したメタ分析。宿題と成績の関係は小さい正で、小学生と高校生で中学生より強く、アジアの生徒を対象にした研究で最も弱かった(要旨で確認)。
+- Fernández-Alonso, R., Suárez-Álvarez, J., & Muñiz, J. (2015). [Adolescents' homework performance in mathematics and science](https://doi.org/10.1037/edu0000032). *Journal of Educational Psychology*, 107(4), 1075–1085. — スペインの中学生 7,725 名の調査。全教科を合わせて 1 日 1 時間ほどを最適とし、70 分を超えると成績の伸びはわずかだとした。
+- Fishbein, B., Taneva, M., & Kowolik, K. (2025). [TIMSS 2023 User Guide for International Database](https://timss2023.org/data/). — 同じページにある小学4年生の教員質問紙の集計表(Context Almanacs – Grade 4)の値。算数の宿題を毎日出す教員に教わる児童は、日本 62.0%、国際平均 30.4%。
+- Fishbein, B., Foy, P., & Yin, L. (2021). [TIMSS 2019 User Guide for the International Database (2nd ed.)](https://timss2019.org/international-database/). — 同じページにある小学4年生の教員質問紙の集計表(Data Almanacs – Grade 4)の値。算数の宿題を 1 回 16〜30 分出す教員に教わる児童は、日本 64.2%、国際平均 50.4%。30 分を超える宿題(31〜60 分と 60 分超の合計)では、日本 8.5%、国際平均 11.9%。
+- Mullis, I. V. S., Martin, M. O., & Foy, P. (2008). [TIMSS 2007 International Mathematics Report, Chapter 4](https://timssandpirls.bc.edu/TIMSS2007/PDF/T07_M_IR_Chapter4.pdf). — 児童の回答による値。30分を超える算数の宿題が週3〜4回以上ある小学4年生は、日本 11%、国際平均 21%(Exhibit 4.7)。
+- ベネッセ教育総合研究所 (2007). [学習基本調査・国際6都市調査 速報版](https://web.archive.org/web/20210118021520/https://berd.benesse.jp/up_images/research/gakukihon_6toshi_soku.pdf). — 2006〜2007年に 10〜11 歳を調査。平日の学習時間(塾などを含む)は東京 101.1 分で、欧米の 3 都市(62.6〜74.1 分)より長い。うち宿題は 33.4 分で、6 都市で最も短い。対象校は無作為に選ばれておらず、国の平均を示すものではない。
+- 淡野将太・浦内桜・越中康治 (2026). [日本の小学校における宿題と算数の成績の関連](https://doi.org/10.24564/0002021815). *琉球大学教育学部紀要*, 108, 105–107. — 小学校 1 校の4〜6年生 303 名の相関研究。宿題の時間と算数の成績(教師の評定)に、有意な正の相関は無かった。4年生では一部の成績と負の相関があった(「評定」で r = −.26)。
+- 淡野将太・浦内桜・越中康治 (2026). [日本の小学校における宿題と国語，算数，理科および社会の成績の関連](https://doi.org/10.24564/0002022372). *琉球大学教育学部紀要*, 109, 67–69. — 小学校 1 校の4〜6年生 211 名の相関研究。4 教科の成績のどれにも、宿題の時間との有意な正の相関は無かった。4年生では国語の「知識・技能」と負の相関があった(r = −.33)。
+- 広島県. [平成30年度全国学力・学習状況調査「質問紙調査の回答状況と教科調査の結果との関連」](https://www.pref.hiroshima.lg.jp/uploaded/attachment/337301.pdf). — 全国学力調査を受けた県内の公立小学校の6年生の結果。国語Bの平均正答率は、家で宿題を「している」児童が 60.1%、「全くしていない」児童が 28.5%(11 ページ)。宿題の時間ではなく、しているかどうかを聞いた値。
 
 ## 関連する政策動向
 
