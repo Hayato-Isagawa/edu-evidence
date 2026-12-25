@@ -2,7 +2,7 @@
 title: 少人数学級にどれだけの効果があるか? — 費用対効果で見る「人数」と「指導」
 summary: 35 人学級の実現が進む中、学級人数を減らすだけで学力は上がるのか。テネシー STAR の古典的 RCT と EEF Toolkit のメタ分析を踏まえ、同じ予算を別の指導へ投じた場合との費用対効果を比較する。
 date: "2026-04-09"
-lastVerified: "2026-09-01"
+lastVerified: "2026-12-25"
 tags: ["学級規模", "制度", "費用対効果"]
 relatedStrategies: ["reducing-class-size", "small-group-tuition", "feedback", "metacognition"]
 ---
@@ -85,5 +85,5 @@ EEF の費用対効果評価は **学力効果に対する評価** ですが、�
 - Finn, J. D., & Achilles, C. M. (1990). [Answers and questions about class size: A statewide experiment](https://doi.org/10.3102/00028312027003557). *American Educational Research Journal*, 27(3), 557–577. — テネシー州 STAR 計画(大規模 RCT)の初期結果報告。小規模学級 13〜17 人の効果を実証した古典。
 - [Reducing class size](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reducing-class-size). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 学級規模縮小は +1 ヶ月、コストに対して効果は限定的と評価。
 - [Small group tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/small-group-tuition). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 特定の子を対象とした少人数指導は +4 ヶ月、学級全体の縮小より費用対効果が高い。
-- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 形成的評価・フィードバックで +6 ヶ月(エビデンスが堅牢)。
+- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — フィードバックで +6 ヶ月(エビデンスが堅牢)。
 - [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). Education Endowment Foundation, *Teaching and Learning Toolkit*. — メタ認知と自己調整学習で +8 ヶ月(355 研究のメタ分析)。

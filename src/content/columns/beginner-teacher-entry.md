@@ -2,7 +2,7 @@
 title: 新任・若手の「どこから始めるか」— エビデンスから選ぶ最初の 3 つ
 summary: 74 の指導法の中から、新任・若手の先生が最初に取り組む価値のある 3 つを選ぶとしたら。「効果量 × エビデンス強度 × コスト」の 3 軸で絞り込むと、フィードバックとメタ認知が残る。
 date: "2026-04-18"
-lastVerified: "2026-07-27"
+lastVerified: "2026-12-25"
 tags: ["入門", "新任", "キャリア"]
 relatedStrategies: ["feedback", "metacognition", "teacher-student-relationships", "teacher-credibility", "reading-comprehension"]
 ---
@@ -42,19 +42,19 @@ relatedStrategies: ["feedback", "metacognition", "teacher-student-relationships"
 
 ### 1. フィードバック(+6ヶ月・★5)
 
-**選ぶ理由**: 毎日の授業で即使える。特別な準備が要らない。すべての教科・学年で効く。
+**選ぶ理由**: 毎日の授業で使える。すべての教科・学年で効く。ただし EEF は、教員の時間が一定程度、継続してかかるとし、逆効果になった研究もあると書いている。
 
-EEF Toolkit で **エビデンスが堅牢とされる領域の一つ(確実性評価は 5 段階中 4、155 研究)** です。小学校での効果は +7 ヶ月(中学校 +5)。さらに **口頭フィードバックは +7 ヶ月** で、書面フィードバックよりわずかに効果量が高いと報告されています。EEF は「書面だけに限定すべきではない」「職員の負担を監視しながら運用せよ」と明記しています。
+EEF Toolkit で **エビデンスが堅牢とされる領域の一つ(確実性評価は 5 段階中 4、155 研究)** です。小学校での効果は +7 ヶ月(中学校 +5)。さらに **口頭フィードバックは +7 ヶ月** で、フィードバック全体の平均(+6 ヶ月)よりわずかに効果量が高いと報告されています。EEF は、書面だけに限定すべきではないとし、書面の添削については、職員の負担への影響を見ることが欠かせないとしています。
 
-**書面フィードバックは質の高いコメントが残せる一方、1 クラス分を継続するだけの時間を確保しづらく、続けるほど教員の負担が積み上がって持続が困難になります**。毎日書くのではなく **口頭を主軸にし、書くのは本当に必要な場面に絞る** のが、効果と持続性を両立させる現実的な姿です。
+**書面フィードバックは質の高いコメントが残せる一方、1 クラス分を継続するだけの時間を確保しづらく、続けるほど教員の負担が積み上がって持続が困難になります**。そこで本コラムでは、毎日書くのではなく **口頭を主軸にし、書くのは本当に必要な場面に絞る** 形を提案します。
 
-**明日からできること**(口頭を主軸に、書くのは最小限):
+**明日からできること**(本コラムの提案):
 
 - **机間指導中の即時の口頭フィードバック** — 「ここがいい」「次はここを」を声で短く伝える。紙に書かない分、教師の負担も少ない
 - **授業終わりの 2〜3 分フィードバック** — クラス全体に向けて、**今日出た多様な解法・考え方の中から、よかった筋や次につながる視点** を取り上げて共有する。「誰の誤答か」を名指しで指摘すると、発言してくれた児童の気持ちを損ねるため、**ポジティブな事例で全体の学びを広げる方向** で設計する
 - **書く場合は短く、行動指向に** — 「がんばったね」ではなく **「どこをがんばったか、次に何を試すか」** を 1 文で。ノート所見に長文は要らない
 
-EEF が強調するのは「**フィードバックの質**」(曖昧な称賛より、次の行動を指す具体的な情報)と「**職員の負担の持続可能性**」(書くのは最小限、口頭を主軸に)。両者を両立できる指導法として設計するのが実践上の鍵です。
+EEF は、どう改善するかの具体的な情報を返すことと、書面の添削が職員の負担に与える影響を見ることを挙げています。上の提案は、この 2 点を踏まえたものです。
 
 ### 2. メタ認知の指導(+8ヶ月・★5)
 
@@ -151,7 +151,7 @@ EEF が強調するのは「**フィードバックの質**」(曖昧な称賛�
 ## 参考資料
 
 - [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). Education Endowment Foundation, *Teaching and Learning Toolkit*. — メタ認知・自己調整学習で +8 ヶ月(355 研究、EEF の確実性評価は 5 段階中 4)。本コラム最上位推奨の根拠。
-- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 形成的評価・フィードバックで +6 ヶ月(小学校 +7、中学校 +5)、EEF の確実性評価は 5 段階中 4(155 研究)。**口頭フィードバックは +7 ヶ月** で書面よりわずかに効果量が高く、EEF は「書面だけに限定せず、職員の負担を監視しながら運用すべき」と提言。
+- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — フィードバックで +6 ヶ月(小学校 +7、中学校 +5)、EEF の確実性評価は 5 段階中 4(155 研究)。**口頭フィードバックは +7 ヶ月** でフィードバック全体の平均よりわずかに効果量が高く、EEF は、書面だけに限定せず、書面の添削では職員の負担への影響を見ることを求めている。
 - [Reading comprehension strategies](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 読解戦略の明示的指導で +7 ヶ月(184 研究)、EEF の確実性評価は 5 段階中 3。本コラムでは 2〜3 年目以降の「次のステップ」として扱う。
 - [Visible Learning MetaX](https://www.visiblelearningmetax.com/). Hattie, J. 公開データベース. — 教師と子どもの関係性(d ≒ 0.72)・教師の信頼性(d ≒ 0.90)など、関係性 × 学習成果のエビデンスを網羅的に検索できる Hattie 監修の公開 DB。
 - [Oral language interventions](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/oral-language-interventions). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 口頭言語の指導で +6 ヶ月(188 研究)、EEF の確実性評価は 5 段階中 4。

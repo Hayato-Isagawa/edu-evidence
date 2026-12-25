@@ -2,7 +2,7 @@
 title: 「主体的・対話的で深い学び」は本当に効果があるのか? — 構成要素ごとのエビデンス
 summary: 学習指導要領が掲げる授業改善の柱を、構成要素(主体的/対話的/深い)ごとに分解して研究エビデンスで照合する。フレーズとして定量検証したメタ分析はなく、下位要素ごとに効果量は大きく異なる。
 date: "2026-04-11"
-lastVerified: "2026-07-27"
+lastVerified: "2026-12-25"
 tags: ["学習指導要領", "アクティブラーニング", "メタ認知", "協同学習"]
 relatedStrategies: ["metacognition", "cooperative-learning", "feedback", "classroom-discussion", "oral-language"]
 ---
@@ -55,7 +55,7 @@ relatedStrategies: ["metacognition", "cooperative-learning", "feedback", "classr
 
 - 何でも子どもに選ばせるやり方は効果が小さいか、負の効果
 - メタ認知スキルを明示的に教えると +8 ヶ月
-- 形成的評価でフィードバックを返すと +6 ヶ月
+- フィードバックを返すと +6 ヶ月
 
 「主体的」「対話的」というラベルだけでは、効果の有無を判断できません。
 
@@ -90,7 +90,7 @@ relatedStrategies: ["metacognition", "cooperative-learning", "feedback", "classr
 - [小学校学習指導要領](https://www.mext.go.jp/content/1413522_001.pdf). 文部科学省 (2017). — 「主体的・対話的で深い学び」を掲げた現行版。
 - [Metacognition and self-regulation](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation). Education Endowment Foundation, *Teaching and Learning Toolkit*. — メタ認知と自己調整学習で +8 ヶ月(355 研究のメタ分析)。
 - [Collaborative learning approaches](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/collaborative-learning-approaches). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 構造化された協同学習で +5 ヶ月。
-- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 形成的評価・フィードバックで +6 ヶ月。
+- [Feedback](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback). Education Endowment Foundation, *Teaching and Learning Toolkit*. — フィードバックで +6 ヶ月。
 - [Oral language interventions](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/oral-language-interventions). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 口頭言語介入で +6 ヶ月(188 研究)。
 - [Project Based Learning — trial report](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/project-based-learning). Education Endowment Foundation. — PBL の RCT。読み書きへの正の効果なし、FSM(Free School Meals)児童に負の影響を示唆(ただし学校脱落が多く、解釈には慎重さを要する)。
 - Krajcik, J., Schneider, B., Miller, E. A., et al. (2023). [Assessing the effect of project-based learning on science learning in elementary schools](https://doi.org/10.3102/00028312221129247). *American Educational Research Journal*, 60(1), 70–102. — 米国ミシガン州の小学 3 年、46 校・2,371 人のクラスター RCT。PBL の理科単元を受けた子どもは、標準化された理科テストの得点が比較群より標準偏差の約 0.28 倍高かった。
