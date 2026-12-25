@@ -1,6 +1,6 @@
 # Node.js の版の上げ方
 
-Node を上げるときにそろえる値は 3 つある: `.tool-versions`、Cloudflare Workers Builds のビルド変数 `NODE_VERSION`、`package.json` の `packageManager`(ADR 0046・0047)。順序を誤ると本番のビルドが落ちうるので、下の手順で上げる。
+Node を上げるときにそろえる値は 3 つある: `.tool-versions`、Cloudflare Workers Builds のビルド変数 `NODE_VERSION`、`package.json` の `packageManager`(ADR 0046・0047)。順序を誤ると本番のビルドが落ちうるので、下の手順で上げる。`README.md` の「セットアップ」にも版が書いてあり、古いまま残っても検査は赤にならない。
 
 ## Cloudflare 側の版の決まり方
 
@@ -18,10 +18,10 @@ Cloudflare の API `GET /accounts/{account_id}/builds/workers/{Worker のタグ}
 ## 手順
 
 1. ダッシュボードで `NODE_VERSION` を新しい版にし、上の API で本番とプレビューの両方の値を確かめる
-2. `.tool-versions` と、`package.json` の `packageManager` を上げる PR を出し、プレビュービルドのログの `Detected the following tools from environment:` に `nodejs@<新しい版>` と `npm@<同梱の版>` が出て、成功するのを確かめる。`packageManager` を上げ忘れると、Content Checks の `check:package-manager` が赤になる
+2. `.tool-versions` と、`package.json` の `packageManager` を上げ、`README.md` の版も直す PR を出し(メジャーを上げるときは、同じ節の `mise install` の上のコメントにある番号も直す)、プレビュービルドのログの `Detected the following tools from environment:` に `nodejs@<新しい版>` と `npm@<同梱の版>` が出て、成功するのを確かめる。`packageManager` を上げ忘れると、Content Checks の `check:package-manager` が赤になる。落ちたら・版上げをやめるなら、下の「落ちたとき・やめるとき」に進む
 3. CI も通ったら PR をマージする
 
-手順 1 から手順 2 の確認までの間に `main` へ入った変更(Dependabot の自動マージを含む)は、そのビルドも新しい版で走り、入らない版なら落ちる(デプロイのコマンドまで進まないので、配信は前のビルドのまま残る)。**この間は手で `main` に入れない。**
+手順 1 から、手順 2 の成功を確かめるか、下の「落ちたとき・やめるとき」で元の版に戻したことを確かめるまでの間に `main` へ入った変更(Dependabot の自動マージを含む)は、そのビルドも新しい版で走り、入らない版なら落ちる(デプロイのコマンドまで進まないので、配信は前のビルドのまま残る)。**この間は手で `main` に入れない。**
 
 ## 落ちたとき・やめるとき
 
