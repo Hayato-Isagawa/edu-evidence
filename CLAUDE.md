@@ -16,7 +16,7 @@ npm ci                     # 依存をロックから復元
 npm run prepare            # Git フックを有効化(clone ごとに 1 回。.npmrc の ignore-scripts=true で npm ci は prepare を走らせない)
 ```
 
-**Node の版を上げるときは、先に [`docs/node-upgrade.md`](docs/node-upgrade.md) を読む。** `.tool-versions` を上げても Cloudflare のビルドの版は変わらない(ビルド変数 `NODE_VERSION` が決める)。`NODE_VERSION` を先に上げ、プレビュービルドが新しい版で成功したことか、元の版に戻したことを確かめるまでの間は、手で `main` に入れない。順序を誤ると本番のビルドが落ちうる。
+**Node の版を上げるときは、先に [`docs/node-upgrade.md`](docs/node-upgrade.md) を読む。** `.tool-versions` を上げても Cloudflare のビルドの版は変わらない(ビルド変数 `NODE_VERSION` が決める)。`NODE_VERSION` は本番とプレビューで別々の値を持つ。両方を先に上げ、同じ文書の手順で確かめ終えるまでの間(元の版に戻すときも同じ)は、手で `main` に入れない。順序を誤ると本番のビルドが落ちうる。
 
 ## ビルド・テスト
 
