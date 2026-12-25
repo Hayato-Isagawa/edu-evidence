@@ -18,7 +18,7 @@ evidence:
 lastVerified: "2026-08-31"
 methodology:
   studies: 184
-  sampleSize: "小中学生を中心とした複数メタ分析"
+  sampleSize: "初等・中等教育(EEF Toolkit は 184 研究を統合)"
   effectSize: "+7ヶ月(EEF Toolkit)"
   primaryEvidenceReview:
     authors: "Education Endowment Foundation"

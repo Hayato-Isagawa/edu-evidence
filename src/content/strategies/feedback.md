@@ -14,17 +14,17 @@ evidence:
   eef:
     monthsGained: 6
     strength: 4
-    note: "EEF Toolkit で +6ヶ月。確実性評価は 5 段階中 4(high)で、ランダム化比較試験でない研究の割合が高いため 1 段階下がっている(155 研究)。小学校 +7ヶ月、中学校 +5ヶ月。算数・理科で効果がやや大きい。『課題や学び方へのフィードバック』が『個人や称賛へのフィードバック』より効果的。"
-lastVerified: "2026-09-24"
+    note: "EEF Toolkit で +6ヶ月。確実性評価は 5 段階中 4(high)で、ランダム化比較試験でない研究の割合が高いため 1 段階下がっている(155 研究)。小学校 +7ヶ月、中学校 +5ヶ月。算数・理科で効果がやや大きい。『課題や学び方についてのフィードバック』が『子ども自身についてのフィードバック』より効果的。"
+lastVerified: "2026-12-25"
 methodology:
-  sampleSize: "幼児〜中等教育(EEF Toolkit は複数メタ分析を集約。Wisniewski 2020 は 435 研究、Kluger & DeNisi 1996 は 131 研究)"
-  effectSize: "+6ヶ月(小学校 +7、中学校 +5)。Hattie & Timperley 2007 で d=0.70〜0.79、Kluger & DeNisi 1996 メタ分析で d=0.38(約 3 分の 1 で負効果)"
+  sampleSize: "EEF Toolkit は 155 研究を統合。Wisniewski 2020 は幼稚園〜大学の 435 研究、Kluger & DeNisi 1996 は職場の研究も含む 131 研究"
+  effectSize: "+6ヶ月(小学校 +7、中学校 +5)。Hattie & Timperley 2007 で d=0.79、Kluger & DeNisi 1996 メタ分析で d=0.41(3 分の 1 を超える事例で負効果)"
   primaryEvidenceReview:
     authors: "Education Endowment Foundation"
     year: 2021
     title: "Teacher Feedback to Improve Pupil Learning: Guidance Report"
     url: "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback"
-  limitations: "『フィードバックを与えれば効果が出る』わけではなく、フィードバックの質によって効果は大きく変わる。曖昧な『がんばったね』より、次の行動を指す具体的な情報が効果的。タイミング・内容・受け手の理解度により効果量に大きな幅があり、Kluger & DeNisi(1996)は約 3 分の 1 の事例で負効果と報告。EEF は、ランダム化比較試験でない研究の割合が高いことを理由に確実性評価を 1 段階下げている。"
+  limitations: "『フィードバックを与えれば効果が出る』わけではなく、フィードバックの質によって効果は大きく変わる。曖昧な『がんばったね』より、次の行動を指す具体的な情報が効果的。タイミング・内容・受け手の理解度により効果量に大きな幅があり、Kluger & DeNisi(1996)は 3 分の 1 を超える事例で負効果と報告。EEF は、ランダム化比較試験でない研究の割合が高いことを理由に確実性評価を 1 段階下げている。"
 culturalContext: |
   日本の教室文化では「みんなの前で個別に褒める」方式が有効でない場合があるが、フィードバックそのものの効果は高い。書面での個別コメント、小集団での振り返り、ノート上のコメントなど、日本文化に合わせた形式で実施することで効果が期待できる。「褒めることが目的」ではなく「次の一歩を示す具体的な情報」であることが鍵。
 ---
@@ -57,13 +57,13 @@ culturalContext: |
 
 - フィードバックは「量」より「質」です。毎日の全課題に詳細なコメントを書く必要はありません。
 - 子どもの人格ではなく、行動や考え方に対して返すことを意識しましょう。
-- 特に低学年では、口頭での短いフィードバックが書面より効果的な場面が多くあります。
+- 口頭か書面かよりも、何をどう伝えるかを優先しましょう。EEF のガイダンスは、効果的なフィードバックの原則を守ることのほうが、返し方の選択より重要だとしています。
 
 ## 主な参考研究
 
-- Hattie, J., & Timperley, H. (2007). [The power of feedback](https://doi.org/10.3102/003465430298487). *Review of Educational Research*, 77(1), 81–112. — フィードバックの効果量をd=0.70〜0.79と報告。フィードバックの4つのレベル(課題・プロセス・自己調整・自己)を提唱した、この分野の基礎文献。
-- Kluger, A. N., & DeNisi, A. (1996). [The effects of feedback interventions on performance](https://doi.org/10.1037/0033-2909.119.2.254). *Psychological Bulletin*, 119(2), 254–284. — 131 研究・12,000 人以上を対象としたメタ分析。平均効果量 d=0.38 だが、約 3 分の 1 の事例で効果が負になることを示し、フィードバックの「質」によって効果が大きく変わることを明らかにした。
-- Wisniewski, B., Zierer, K., & Hattie, J. (2020). [The power of feedback revisited](https://doi.org/10.3389/fpsyg.2019.03087). *Frontiers in Psychology*, 10, 3087. — 435研究を再分析。フィードバックの効果は内容(情報の質)と形式(いつ・どう伝えるか)の両方に依存することを示した。
+- Hattie, J., & Timperley, H. (2007). [The power of feedback](https://doi.org/10.3102/003465430298487). *Review of Educational Research*, 77(1), 81–112. — フィードバックの効果量をd=0.79と報告。フィードバックの4つのレベル(課題・プロセス・自己調整・自己)を提唱した、この分野の基礎文献。
+- Kluger, A. N., & DeNisi, A. (1996). [The effects of feedback interventions on performance](https://doi.org/10.1037/0033-2909.119.2.254). *Psychological Bulletin*, 119(2), 254–284. — 131 研究・12,000 人以上を対象としたメタ分析。平均効果量 d=0.41 だが、3 分の 1 を超える事例(38% 超)で効果が負になることを示し、受け手の注意が課題から自分自身に向くほど効果が下がることを示唆した。
+- Wisniewski, B., Zierer, K., & Hattie, J. (2020). [The power of feedback revisited](https://doi.org/10.3389/fpsyg.2019.03087). *Frontiers in Psychology*, 10, 3087. — 435研究を再分析。効果は伝える情報の内容によって大きく変わり、口頭か書面かなどの伝える手段では有意な差が無かった。
 
 ## 関連する学習指導要領
 
