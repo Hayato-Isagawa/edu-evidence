@@ -22,7 +22,7 @@ export const comparisons: PolicyComparison[] = [
     policy: "家庭学習の充実(宿題の量の増加)",
     assumption: "宿題の量を増やせば学力が向上する",
     evidence:
-      "小学校段階では量と学力の関係は弱い。量よりも質(授業との連動・フィードバック付き)が効果を決める。",
+      "小学校段階では量と学力の関係は弱い。量よりも質(授業との連動・フィードバック付き)が重要とみられている。",
     strategies: [{ name: "宿題(小学校)", href: "/strategies/homework" }],
     column: {
       name: "宿題は本当に学力を上げるのか？",

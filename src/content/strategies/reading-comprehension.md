@@ -5,7 +5,7 @@ monthsGained: 7
 evidenceStrength: 4
 cost: 1
 subjects: ["国語", "全教科"]
-grades: ["低学年", "中学年", "高学年"]
+grades: ["全学年"]
 tags: ["読解", "言語"]
 source: eef
 sourceUrl: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reading-comprehension-strategies
