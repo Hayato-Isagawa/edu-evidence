@@ -33,7 +33,7 @@ npm run prepare            # Git フックを有効化(clone ごとに 1 回。.
 ```bash
 npm run dev                # 開発サーバー(localhost:4322。ファミリー各リポで固定・4321 は未設定プロジェクト用に空けている)
 npm run build              # 本番ビルド(OG画像74枚 + Pagefindインデックス生成、約2分)
-npm run test:e2e           # Playwright E2Eテスト(137テスト・15ファイル=`playwright test --list` の数、ビルド後に実行)
+npm run test:e2e           # Playwright E2Eテスト(ビルド後に実行。件数は `npx playwright test --list` で見る)
 npm run vrt                # ビジュアルリグレッションテスト(現 dist を撮影・比較。権威ある比較は CI、後述)
 npm run a11y:baseline      # axe-core で a11y 違反一覧を再生成(dev 起動後 `node scripts/a11y-baseline.mjs http://localhost:<port>`)
 npm run lint               # oxlint(correctness ルール。warning でも止める。.astro は frontmatter と <script> を見る)
@@ -52,7 +52,7 @@ npm run check:package-manager # package.json の packageManager と、.tool-vers
 npm run check:links:source # md の外部 URL の到達性(ネットワークに出る。Content Checks では走らない。理由は ADR 0028。週次の link-check.yml〈lychee〉が dist を見る)
 npm run check:links:internal # dist の内部リンク切れ(ビルド後に実行。Content Checks では走らない。週次の link-check.yml〈lychee〉が dist を見る)
 npm run check:source-sync  # 出典別の照合期限(docs/source-sync-protocol.md。check:all にも CI にも含まない)
-npm run check:all          # package.json の連鎖で lint から test:hooks までを一括実行(手元用。format は含まない)。CI の Content Checks とは中身が違う(各行の注記。注記の無い行と test:* は Content Checks でも走る)
+npm run check:all          # package.json の連鎖で lint から test:hooks までを一括実行(手元用。format は含まない)。CI の Content Checks とは中身が違う(check:all に入る行のうち、Content Checks で走らないものには各行に注記がある)
 npm run test:gate          # 下 3 つの口が通す判定器(assert-test-*.mjs)自身の検証(判定器を通さない・check:all に含む)
 npm run test:scripts       # 上の各ゲートが壊れた入力で確実に落ちることの回帰テスト(check:connectors は落ちない代わりに報告の中身を固定。check:all に含む)
 npm run test:workflows     # link-check.yml の通知分岐・VRT の配線・ci-summary.yml の通知判定・dependabot-auto-merge.yml の job の if:・cf-purge のビルドの扱い・zizmor の設定の回帰テストと、全部の workflow に当てる曖昧な YAML の判定(下限つき・check:all に含む)
@@ -243,7 +243,7 @@ Markdown ソースしか見ず、E2E も a11y 監査も属性値の中身まで�
 
 ## ソースバッジの仕組み
 
-`StrategyRow.astro` と `[...slug].astro` は `evidence` オブジェクト内の eef/japan/hattie キーの**有無**でバッジを動的表示する。`source` フィールドはバッジ表示には使わない。
+`src/components/ui/SourceBadge.astro` が `evidence` オブジェクト内の eef/japan/hattie キーの**有無**でバッジを出し分ける(呼び出し元は `StrategyRow.astro`・`RelatedStrategyCard.astro`・`strategies/[...slug].astro`)。キーが 1 つも無いときは EEF のバッジが出る。`source` フィールドはバッジ表示には使わない。
 
 ## 用語ツールチップ
 
