@@ -41,7 +41,7 @@ export const concernCategories: ConcernCategory[] = [
         slug: "classroom-unrest",
         title: "学級が落ち着かない・荒れている",
         diagnosis:
-          "全体への一律指導より、困っている子への個別対応の方が効率的というのが EEF の知見。教師と子どもの関係性を土台に、行動への明示的な働きかけと SEL を重ねる。",
+          "EEF は、学級全体への働きかけと、困っている子への個別の支援の両方に正の効果があるとしている。教師と子どもの関係性を土台に、行動への明示的な働きかけと SEL を重ねる。",
         strategies: [
           "teacher-student-relationships",
           "behaviour-interventions",
