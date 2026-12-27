@@ -1,6 +1,6 @@
 # テストの口と下限 — 足し方と、残る限界
 
-`test:scripts` / `test:workflows` / `test:hooks` は、判定器 `scripts/assert-test-files.mjs` と `scripts/assert-test-results.mjs` を通し、失敗があるか、通った件数が下限を割るか、skip / todo があれば落ちる。`test:gate` は、その判定器自身を検証する。
+`test:scripts` / `test:workflows` / `test:hooks` は、判定器 `scripts/assert-test-files.mjs` と `scripts/assert-test-results.mjs` を通し、失敗か時間切れがあるか、通った件数が下限を割るか、skip / todo があれば落ちる。`test:gate` は、その判定器自身を検証する。
 
 仕組みと理由は、それぞれのファイルの冒頭と該当箇所のコメントにある(判定器の 2 本、`scripts/__tests__/gate/assert-test-scripts.test.mjs`、`scripts/__tests__/check-scripts.test.mjs`、`scripts/__tests__/workflows/vrt-targets.test.mjs`)。この文書には、下限の決め方、テストを足すときの手順、CI では止まらない形を置く。
 

@@ -45,7 +45,7 @@ const FILES = path.join(REPO, "scripts/assert-test-files.mjs");
 // `process.exit(0)` をこの登録より前に置くと止められない(字面の禁止は冒頭のとおり別の口)。
 // 定数は `vrt-targets.test.mjs` の `GATE_TESTS` と同じ値(あちらが静的数と突き合わせる)。
 // ---------------------------------------------------------------------------
-const GATE_TESTS = 11;
+const GATE_TESTS = 12;
 let ran = 0;
 const tmpDirs = [];
 process.on("exit", () => {
@@ -122,6 +122,41 @@ test("results: fail が 1 件あると、下限を満たしていても exit 1",
   const r = run(RESULTS, ["1", "*.test.mjs"], dir);
   assert.equal(r.status, 1);
   assert.match(r.stderr, /^\[assert-test-results\] 1 件が失敗$/m);
+  ran++;
+});
+
+test("results: 時間切れのテストがあると、下限を満たしていても exit 1", () => {
+  // 時間切れは fail でなく cancelled に数えられる。`before` が時間切れになると、
+  // その describe のテストがまとめて cancelled になる。
+  const slow = "() => new Promise((r) => setTimeout(r, 2000))";
+  const timedOut = fixture({
+    "a.test.mjs": PASS(1),
+    "b.test.mjs": `import test from "node:test";\ntest("slow", { timeout: 20 }, ${slow});\n`,
+  });
+  const r = run(RESULTS, ["1", "*.test.mjs"], timedOut);
+  assert.equal(r.status, 1);
+  assert.match(
+    r.stderr,
+    /^\[assert-test-results\] 1 件が時間切れなどで打ち切られた$/m
+  );
+
+  const hook = fixture({
+    "a.test.mjs": PASS(1),
+    "b.test.mjs": `import { before, describe, it } from "node:test";
+import assert from "node:assert/strict";
+describe("s", () => {
+  before(${slow}, { timeout: 20 });
+  it("a", () => { assert.equal(1 + 1, 2); });
+  it("b", () => { assert.equal(1 + 1, 2); });
+});
+`,
+  });
+  const h = run(RESULTS, ["1", "*.test.mjs"], hook);
+  assert.equal(h.status, 1);
+  assert.match(
+    h.stderr,
+    /^\[assert-test-results\] 2 件が時間切れなどで打ち切られた$/m
+  );
   ran++;
 });
 
