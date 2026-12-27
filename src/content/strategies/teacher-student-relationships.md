@@ -56,7 +56,7 @@ culturalContext: |
 - 特に低学年・学習困難を抱える子ども・社会経済的に不利な環境の子どもに対して効果が大きいことが示されています。
 - 温かさと高い期待の「両方」が重要です。温かいだけ(甘やかし)、厳しいだけ(管理的)では効果が弱まります。
 - 関係性の質は、学力だけでなく学校適応・出席率・行動面にも正の影響を与えます。
-- この「関係性が出席にも効く」方向は、海外の大規模評価とも整合します。英国の教育研究財団 EEF が委託した中等学校対象の評価(2026 年)では、出席や家庭連絡を担う職員を配置するだけでは欠席はほぼ改善しませんでした。改善の鍵は役割や仕組みより、学校全体の関係性・文化と個別支援にあると結論づけられています。ただし英国の継続的な欠席は日本の不登校と同義ではなく、上記の効果量もこの評価から導いたものではありません。
+- 出席については、英国の教育研究財団 EEF が委託した中等学校対象の評価(2026 年)があります。出席や家庭連絡を担う職員を配置するだけでは欠席はほぼ改善しませんでした。EEF の担当者は、出席の改善では、決まった役割や仕組み、プログラムよりも、保護者との信頼関係を築く文化や、一人ひとりに合わせた対応が大切だと述べています。これは学校への聞き取りなどから示唆されたことで、効果の大きさを測った結果ではありません。ただし英国の継続的な欠席は日本の不登校と同義ではなく、上記の効果量もこの評価から導いたものではありません。
 
 ## 注意したいこと
 
@@ -68,7 +68,7 @@ culturalContext: |
 
 - Roorda, D. L., Koomen, H. M. Y., Spilt, J. L., & Oort, F. J. (2011). [The influence of affective teacher–student relationships on students' school engagement and achievement](https://doi.org/10.3102/0034654311421793). *Review of Educational Research*, 81(4), 493–529. — 99研究のメタ分析。教師と子どもの情緒的な関係が、学校への関与と学業成績の両方に影響することを確認。
 - Cornelius-White, J. (2007). [Learner-centered teacher–student relationships are effective: A meta-analysis](https://doi.org/10.3102/003465430298563). *Review of Educational Research*, 77(1), 113–143. — 119研究のメタ分析。学習者中心の関係性(共感、温かさ、真正性)と学業成績の正の関連を実証。
-- Education Endowment Foundation & Youth Endowment Fund (2026). [Four new evaluations of programmes and approaches designed to improve attendance and prevent persistent absence](https://educationendowmentfoundation.org.uk/news/evaluations-improve-attendance-and-prevent-persistent-absence). — 出席・家庭連絡を担う職員の配置(独立評価機関 ICF が実施、中等学校・約 50 万人/621 校)を含む 4 つの評価。専門職の配置だけでは持続的な欠席にほぼ効果がなく(各期間で約 0.1 パーセントポイント、確実性は中〜高)、役割や仕組みより関係性・文化・個別支援の質が鍵と結論。
+- Education Endowment Foundation & Youth Endowment Fund (2026). [Four new evaluations of programmes and approaches designed to improve attendance and prevent persistent absence](https://educationendowmentfoundation.org.uk/news/evaluations-improve-attendance-and-prevent-persistent-absence). — 出席・家庭連絡を専門に担う職員の配置を含む 4 つの評価の発表。職員の配置の [評価報告書](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/AFLO_evaluation-report_v.1.1.0.pdf) では、持続的な欠席の変化は、コロナ前の導入時に −0.11 ポイント(中等学校 621 校・約 50 万人)、コロナ後に +0.06 ポイント(298 校・約 15 万人)で、意味のある改善は見られなかった。
 
 ### 導入コスト(¥)の出典
 

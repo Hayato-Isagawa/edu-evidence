@@ -54,7 +54,7 @@ export const concernCategories: ConcernCategory[] = [
         slug: "bullying",
         title: "いじめ・仲間はずれが心配",
         diagnosis:
-          "認知件数の増加は『見える化の進展』という側面もある。予防は SEL と教師との関係性の土台づくり。対応は行動への働きかけを個別計画で。",
+          "認知件数の増加には、見つけられるようになった影響も含まれると考えられる。日頃は、SEL と教師との関係づくりを学級の土台にする。起きたときは、学校の組織で対応し、必要な子には個別の計画を立てる。",
         strategies: [
           "social-emotional-learning",
           "teacher-student-relationships",
