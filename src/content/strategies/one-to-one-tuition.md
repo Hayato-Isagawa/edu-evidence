@@ -15,8 +15,8 @@ evidence:
   eef:
     monthsGained: 5
     strength: 3
-    note: "EEF Toolkit の 2021 年 7 月レビュー(123 研究)で +5ヶ月。確実性評価は 5 段階中 3(moderate)。Nickow, Oreopoulos & Quan(2020)の 96 件 RCT メタ分析で d=0.37。教師が行う指導の効果が最も大きく、パラプロフェッショナル・親・ボランティアの順に効果が小さくなる。短期集中(8〜12週)で効果が出やすい。"
-lastVerified: "2026-12-20"
+    note: "EEF Toolkit の 2021 年 7 月レビュー(123 研究)で +5ヶ月。確実性評価は 5 段階中 3(moderate)。Nickow, Oreopoulos & Quan(2020)の 96 件 RCT メタ分析で d=0.37。教師が行う指導の効果が最も大きく、パラプロフェッショナル・親・ボランティアの順に効果が小さくなる。EEF は、1 回約 30 分・週 3〜5 回・最長 10 週ほどの形が最も効果的とみている。小学校は +6 ヶ月、中等学校は +4 ヶ月。読み書きは +6 ヶ月、算数は +2 ヶ月。"
+lastVerified: "2026-12-27"
 methodology:
   studies: 96
   sampleSize: "幼児〜高校生(preK-12)"
@@ -26,7 +26,7 @@ methodology:
     year: 2020
     title: "The Impressive Effects of Tutoring on PreK-12 Learning: A Systematic Review and Meta-Analysis"
     url: "https://doi.org/10.3386/w27476"
-  limitations: "教師が実施するときに最大の効果。パラプロフェッショナル・親・ボランティアの順に効果は小さくなる。短期集中(8〜12週間)で最も効果が出やすく、長期化すると効果が逓減する。"
+  limitations: "教師が実施するときに最大の効果。パラプロフェッショナル・親・ボランティアの順に効果は小さくなる。20 週を超えるプログラムの平均効果は 20 週以下より小さいが、著者は、指導者の違いによる見かけの差かもしれないとしている。"
 culturalContext: |
   日本では放課後学習や個別の補充指導、特別支援教育の文脈で類似の実践が行われているが、**全校的・体系的なチュータリングプログラムは定着していない**。コロナ禍後の英国では National Tutoring Programme が大規模に展開された一方、日本では個別指導塾・家庭教師が私費で担う構造。EEF はコストを中程度と評価しつつ、教員が行うと高くつきやすいとしており、公教育で広く導入するには費用が障壁になる。EEF は、個別指導を検討する前に試す方法として、費用の低い少人数指導を挙げている。
 ---
@@ -34,7 +34,7 @@ culturalContext: |
 ## 一言でいうと
 
 教員と子どもが1対1で行う指導です。
-特に学習につまずきの大きい子に対し、短期集中で行うと大きな効果が得られることが知られています。
+特に学習につまずきの大きい子に対し、期間を決めて集中的に行うと、大きな効果が期待できます。
 
 ## なぜ効果があるのか
 
@@ -44,16 +44,17 @@ culturalContext: |
 
 ## 日本の小学校で取り入れるヒント
 
-- 放課後や朝の時間に、つまずきの大きい子と短時間(10〜15分)の個別の時間を持つ
+- 放課後や朝の時間に、つまずきの大きい子と短時間(10〜15分)の個別の時間を持つ(EEF が最も効果的とみている形は 1 回約 30 分)
 - 「教える」より「その子の考え方を聞く」ことを意識する
 - つまずきの根本(どこで分からなくなったか)を一緒に探る
-- 短期間(数週間)で集中的に行い、長期化させない
+- 期間と目標を決めて行い、続けるかどうかを途中で見直す
 - 子どもが「特別扱いされている」と感じすぎないよう配慮する
 
 ## 研究からわかっていること
 
 - 平均的に、学習は約5ヶ月分前進します。
-- 短期間(8〜12週間)の介入で大きな効果が出ることが示されています。
+- 1 回約 30 分・週 3〜5 回・最長 10 週ほどの形が最も効果的とみられています(EEF)。
+- 小学校は +6 ヶ月、中等学校は +4 ヶ月です。読み書きは +6 ヶ月、算数は +2 ヶ月で、教科による差があります(EEF)。
 - 効果は、指導者の専門性が高いほど大きくなります。
 
 ## 注意したいこと
@@ -65,8 +66,8 @@ culturalContext: |
 ## 主な参考研究
 
 - Bloom, B. S. (1984). [The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring](https://doi.org/10.3102/0013189X013006004). *Educational Researcher*, 13(6), 4–16. — 1 対 1 の個別指導の効果量が 2σ(平均の学生が上位 2% に到達)と報告した古典。
-- Nickow, A., Oreopoulos, P., & Quan, V. (2020). [The impressive effects of tutoring on preK-12 learning: A systematic review and meta-analysis of the experimental evidence](https://doi.org/10.3386/w27476). *NBER Working Paper* 27476. — 96 件の RCT を分析。チュータリングの平均効果量 d = 0.37。特に読みの指導で効果が大きい。
-- [One to one tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/one-to-one-tuition). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 個別指導の Toolkit ストランド。効果量 +5 ヶ月、短期集中(8〜12 週間)の効果が高い。
+- Nickow, A., Oreopoulos, P., & Quan, V. (2020). [The impressive effects of tutoring on preK-12 learning: A systematic review and meta-analysis of the experimental evidence](https://doi.org/10.3386/w27476). *NBER Working Paper* 27476. — 96 件の RCT を分析。チュータリングの平均効果量 d = 0.37。読みと算数の効果は全体では同じくらいで、低学年では読み、高い学年では算数の効果が大きい傾向。
+- [One to one tuition](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/one-to-one-tuition). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 個別指導の Toolkit ストランド。効果量 +5 ヶ月。1 回約 30 分・週 3〜5 回・最長 10 週ほどの形が最も効果的とみている。
 
 ## 関連する学習指導要領
 
