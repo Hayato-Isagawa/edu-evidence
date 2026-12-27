@@ -18,7 +18,7 @@
 // **fixture の spawn では `NODE_TEST_CONTEXT` / `NODE_TEST_WORKER_ID` を落とす。**
 // `node --test` 配下で走らせると子プロセスがこの 2 つを継承し、判定器がさらに起動する
 // 内側の `node --test` が「run() is being called recursively … skipping running files」で
-// 0 件実行に落ちる(実測。落とさないと results 系のうち判定器を spawn する 7 本が
+// 0 件実行に落ちる(実測。落とさないと results 系のうち判定器が内側のテストを走らせるものが、どれも
 // 「TAP の集計行を読めませんでした」)。直接実行では未設定だが、手元で `node --test` に
 // 渡しても壊れないよう落としておく。
 //
@@ -45,7 +45,7 @@ const FILES = path.join(REPO, "scripts/assert-test-files.mjs");
 // `process.exit(0)` をこの登録より前に置くと止められない(字面の禁止は冒頭のとおり別の口)。
 // 定数は `vrt-targets.test.mjs` の `GATE_TESTS` と同じ値(あちらが静的数と突き合わせる)。
 // ---------------------------------------------------------------------------
-const GATE_TESTS = 12;
+const GATE_TESTS = 14;
 let ran = 0;
 const tmpDirs = [];
 process.on("exit", () => {
@@ -157,6 +157,60 @@ describe("s", () => {
     h.stderr,
     /^\[assert-test-results\] 2 件が時間切れなどで打ち切られた$/m
   );
+  ran++;
+});
+
+test("results: describe の after が失敗すると、集計が全部通過でも exit 1", () => {
+  // この失敗は fail にも cancelled にも数えられず、`node --test` の終了コードにだけ出る。
+  const dir = fixture({
+    "a.test.mjs": `import { after, describe, it } from "node:test";
+import assert from "node:assert/strict";
+describe("s", () => {
+  after(() => { throw new Error("after"); });
+  it("a", () => { assert.equal(1 + 1, 2); });
+});
+`,
+  });
+  const r = run(RESULTS, ["1", "*.test.mjs"], dir);
+  assert.match(r.stdout, /^# fail 0\n# cancelled 0$/m);
+  assert.equal(r.status, 1);
+  assert.match(
+    r.stderr,
+    /^\[assert-test-results\] 集計に出ない失敗で node --test が終了コード 1 で終わった$/m
+  );
+  ran++;
+});
+
+test("results: テストが集計行と同じ形の行を出しても、本物の集計で判定する", () => {
+  // テストの出力も、TAP では `# ` の付いた行になって集計より前に出る。
+  const printing = (line, rest = "") =>
+    run(
+      RESULTS,
+      ["1", "*.test.mjs"],
+      fixture({
+        "a.test.mjs": `import { it } from "node:test";
+import assert from "node:assert/strict";
+it("print", () => { console.log("${line}"); assert.equal(1 + 1, 2); });
+${rest}
+`,
+      })
+    );
+  const slow = printing(
+    "cancelled 0",
+    'it("slow", { timeout: 20 }, () => new Promise((r) => setTimeout(r, 2000)));'
+  );
+  assert.equal(slow.status, 1);
+  assert.match(
+    slow.stderr,
+    /^\[assert-test-results\] 1 件が時間切れなどで打ち切られた$/m
+  );
+  const failed = printing("fail 0", 'it("ng", () => { assert.equal(1, 2); });');
+  assert.equal(failed.status, 1);
+  assert.match(failed.stderr, /^\[assert-test-results\] 1 件が失敗$/m);
+  for (const line of ["cancelled 1", "fail 1"]) {
+    const passed = printing(line);
+    assert.equal(passed.status, 0, `${line}: ${passed.stderr}`);
+  }
   ran++;
 });
 

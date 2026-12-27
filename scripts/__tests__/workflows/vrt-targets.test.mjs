@@ -870,7 +870,7 @@ test("test:scripts / test:hooks / test:gate の口が checks.yml に配線され
 const GATE_FILE = "scripts/__tests__/gate/assert-test-scripts.test.mjs";
 
 /** `test:gate` で走るべきテストの総数。**守る対象から導出しない**(`SCRIPT_TESTS` と同じ理由) */
-const GATE_TESTS = 12;
+const GATE_TESTS = 14;
 
 test("test:gate の口にあるテストファイルが 1 本である", () => {
   // 1 ファイルを直接実行するので囮を足しても実行数は変わらないが、gate/ に別ファイルが
