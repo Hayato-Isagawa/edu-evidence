@@ -639,6 +639,15 @@ body[data-menu="open"] {
 .prose-article ul li {
   margin-bottom: 0.4rem;
 }
+/* 目次(.toc)も article の中の ol なので外す */
+.prose-article ol:not(.toc ol) {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.prose-article ol:not(.toc ol) > li {
+  margin-bottom: 0.4rem;
+}
 .prose-article blockquote {
   border-left: 3px solid var(--color-accent);
   padding-left: 1rem;
