@@ -116,6 +116,9 @@
     "postcss": "^8.5.25",
     "fflate": "^0.7.5",
     "sharp": "$sharp",
-    "compression": "^1.8.2"
+    "compression": "^1.8.2",
+    "css-select@^6.0.0": "^7.0.0",
+    "css-what@^7.0.0": "^8.1.0",
+    "glob@^13.0.0": "^14.0.6"
   }
 }
