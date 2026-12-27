@@ -2,7 +2,7 @@
 title: 少人数学級にどれだけの効果があるか? — 費用対効果で見る「人数」と「指導」
 summary: 35 人学級の実現が進む中、学級人数を減らすだけで学力は上がるのか。テネシー STAR の古典的 RCT と EEF Toolkit のメタ分析を踏まえ、同じ予算を別の指導へ投じた場合との費用対効果を比較する。
 date: "2026-04-09"
-lastVerified: "2026-12-25"
+lastVerified: "2026-12-27"
 tags: ["学級規模", "制度", "費用対効果"]
 relatedStrategies: ["reducing-class-size", "small-group-tuition", "feedback", "metacognition"]
 ---
@@ -56,7 +56,7 @@ EEF の費用対効果評価は **学力効果に対する評価** ですが、�
 
 こうした負担の軽減は、EEF のような学力指標には現れにくいものの、**教員の健康と持続可能な教育運営** に直結します。執筆者の立場からは、人数を減らすことそれ自体に価値が高いと感じています。
 
-ただし、[教員不足の現在地](/columns/teacher-shortage-evidence) で論じたように、現実には **35 人化自体の実施が困難な地域・学校** が出ています。教員採用倍率が過去最低を更新し、学期途中に代替が見つからない状況では、「少人数学級で得た余裕を高効果の指導に振り向ける」設計以前に、**定員どおりの配置が維持できない** ケースが現場では生じています。
+ただし、[教員不足の現在地](/columns/teacher-shortage-evidence) で見たように、教員を確保できない学校が出ています。教員採用倍率が過去最低を更新し、学期途中に代替が見つからない状況では、「少人数学級で得た余裕を高効果の指導に振り向ける」設計以前に、**教育委員会が配置することにしている人数の教員を確保できない** ケースが生じています。なお、法律に基づく小中学校の定数に対しては、[全国平均で 100.9%](https://www.mext.go.jp/content/20260302-mxt_kyoikujinzai01-000047773_1_1.pdf) が配置されています(令和 7 年度)。
 
 ## 考えたいこと
 
@@ -77,10 +77,11 @@ EEF の費用対効果評価は **学力効果に対する評価** ですが、�
 - 同じ予算でフィードバック(+6 ヶ月)・メタ認知の指導(+8 ヶ月)・少人数指導(+4 ヶ月)に投じる方が効果が大きい
 - 35 人学級の意義は **教員の負担軽減** が中核。小学校ではテストの採点・指導要録・通知表・配布物処理など「1 人あたりの事務」が多く、人数減の体感効果は大きい
 - 学力向上を主目的にするなら、生まれた余裕を **高効果の指導** に振り向ける設計が必要
-- 一方、教員不足により **定員どおりの配置が維持できない** 現実があり、35 人化自体が運用上難しくなっている地域・学校も存在する
+- 一方、教員不足により **配置することにしている人数を確保できない** 学校がある
 
 ## 参考資料
 
+- [令和 7 年度「教師不足」に関する実態調査の結果](https://www.mext.go.jp/content/20260302-mxt_kyoikujinzai01-000047773_1_1.pdf). 文部科学省 (2026). — 教育委員会が配置することにしている人数に対する不足と、法律に基づく小中学校の定数に対する充足率(全国平均 100.9%)。
 - Opatrny, M., Havranek, T., Irsova, Z., & Scasny, M. (2025). [Publication bias and model uncertainty in measuring the effect of class size on achievement](https://doi.org/10.1086/737989). *Journal of Labor Economics*. — 66 件の研究から 2,819 の推定値を集めたメタ分析。出版バイアスの補正後、効果は STAR を分析した研究と 15 人未満の学級を除いてごく小さく、STAR 自体は追試で再現されていないとする。
 - Finn, J. D., & Achilles, C. M. (1990). [Answers and questions about class size: A statewide experiment](https://doi.org/10.3102/00028312027003557). *American Educational Research Journal*, 27(3), 557–577. — テネシー州 STAR 計画(大規模 RCT)の初期結果報告。小規模学級 13〜17 人の効果を実証した古典。
 - [Reducing class size](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/reducing-class-size). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 学級規模縮小は +1 ヶ月、コストに対して効果は限定的と評価。

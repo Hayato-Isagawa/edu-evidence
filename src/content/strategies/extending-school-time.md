@@ -15,7 +15,7 @@ evidence:
   eef:
     monthsGained: 3
     strength: 3
-    note: "EEF Toolkit で +3ヶ月・エビデンス★3。単に時間を延長するだけでは効果は限定的で、延長時間の『質』(少人数・targeted・構造化)が効果を決める。社会経済的に不利な子どもでより大きな効果が見られる傾向。コスト(+3)も大きな負担。"
+    note: "EEF Toolkit で +3ヶ月・エビデンス★3。単に時間を延長するだけでは効果は限定的で、増えた時間の使い方が効果を左右する。小学校は +4 ヶ月、中等学校は +2 ヶ月。授業を足す形の延長では、大人数でも少人数でも効果は同じくらいとされる。大幅に時間を増やして、不利な家庭の子や学力の低い子の結果が下がった例も少数ある。コスト(+3)も大きな負担。"
 methodology:
   studies: 35
   sampleSize: "統制群・比較群を持つ放課後・夏季プログラム(OST)研究 35 件のメタ分析(低学力・at-risk の K-12 児童生徒対象、米国中心)"
@@ -26,7 +26,7 @@ methodology:
     title: "Out-of-School-Time Programs: A Meta-Analysis of Effects for At-Risk Students"
     url: "https://eric.ed.gov/?id=EJ751154"
   limitations: "対象は低学力・at-risk 児童生徒であり、全児童への一般化はできない。実施時期(放課後か夏季か)で効果に差はない。45 時間超のプログラムで効果が大きい一方、最長時間帯(読解 210 時間超・算数 100 時間超)では効果がゼロと有意差なし(時間を増やすほど効くわけではない)。学年は有意なモデレータで、読解の最大効果(0.26)は K-2。※レンジ・モデレータの数値は同一プロジェクトのレポート版(McREL 2004 更新版)による"
-lastVerified: "2026-09-17"
+lastVerified: "2026-12-27"
 culturalContext: |
   日本では放課後児童クラブ(学童保育)・放課後子供教室が広く整備されているが、これらは **保育・居場所機能が主で学習支援機能は副次的**。EEF の知見が示すのは『時間を増やせば学力が上がる』のではなく『質の高い追加介入が必要』という点。教員の働き方改革と逆行するため、導入には**外部人材(学習支援員・地域ボランティア)**との組み合わせが現実的。
 ---
@@ -41,7 +41,7 @@ culturalContext: |
 
 ## 日本の小学校で取り入れるヒント
 
-- 放課後学習は「全員一律」ではなく「つまずきのある子」に焦点を当てると効果的
+- 誰の、どのつまずきを補う時間なのかを決めてから始める
 - 補習の内容は個別のつまずきに対応する形にする
 - 夏休みの学習会は、学習習慣の維持と復習に焦点を絞る
 - 教師の負担を考慮し、地域ボランティアや学習支援員との連携を検討する
@@ -49,9 +49,9 @@ culturalContext: |
 
 ## 研究からわかっていること
 
-- 平均的に+3ヶ月の効果があります
+- 平均的に+3ヶ月の効果があります(小学校 +4 ヶ月、中等学校 +2 ヶ月)
 - 効果は、追加された時間の「質」に大きく依存します。ただ座っている時間を増やすだけでは効果が出ません
-- 学力の低い子への集中的な補習で最も効果が大きくなります
+- 大幅に時間を増やすと、不利な家庭の子や学力の低い子の結果が下がった例も、少数ですが報告されています
 - 夏休み中の学習支援(サマースクール)は、長期休暇中の学力低下を防ぐ効果があります
 
 ## 注意したいこと
@@ -63,7 +63,7 @@ culturalContext: |
 
 ## 主な参考研究
 
-- Meyer, E., & Van Klaveren, C. (2020). [How deficiency subsidies could reduce inequality in education](https://doi.org/10.1016/j.econedurev.2020.101960). *Economics of Education Review*, 78. — 放課後学習の効果は特に低学力層で大きいことを示した研究。
+- Meyer, E., & Van Klaveren, C. (2013). [The effectiveness of extended day programs: Evidence from a randomized field experiment in the Netherlands](https://doi.org/10.1016/j.econedurev.2013.04.002). *Economics of Education Review*, 36, 1–11. — オランダの小学校 7 校での無作為化比較試験。3 か月の延長プログラムで、算数・言語の学力に有意な効果は見られなかった。
 - [Extending School Time](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/extending-school-time). Education Endowment Foundation, *Teaching and Learning Toolkit*. — 効果量 +3 ヶ月。時間の延長そのものより、延長された時間の質が効果を大きく左右することを指摘。
 - Cooper, H., Charlton, K., Valentine, J. C., & Muhlenbruck, L. (2000). Making the most of summer school. *Monographs of the Society for Research in Child Development*, 65(1). — サマースクールの効果を包括的にレビュー。
 - Lauer, P. A., Akiba, M., Wilkerson, S. B., Apthorp, H. S., Snow, D., & Martin-Glenn, M. L. (2006). [Out-of-school-time programs: A meta-analysis of effects for at-risk students](https://eric.ed.gov/?id=EJ751154). *Review of Educational Research*, 76(2), 275–313. — 35 研究を統合し、読解・算数とも小さいが有意な正の効果と「時間より質」の条件を示したメタ分析([レポート版全文](https://files.eric.ed.gov/fulltext/ED483021.pdf))。

@@ -264,7 +264,7 @@ export const glossary: GlossaryTerm[] = [
   {
     term: "TALIS",
     en: "Teaching and Learning International Survey",
-    short: "OECD が 5 年ごとに実施する国際教員指導環境調査",
+    short: "OECD が数年ごとに実施する国際教員指導環境調査",
     def: "OECD が 2008 年から実施する国際教員指導環境調査(Teaching and Learning International Survey)。教員と校長の 2 種類の質問紙で、職務背景・労働環境・職能開発・信念と態度を国際比較する。世界最大の教員調査で、国際的に教員の代表サンプルを集める唯一の調査。日本の教員長時間労働が国際比較で浮き彫りになる主要データソース。TALIS 2024 では 55 教育システム 28 万教員が回答。",
     category: "japan_context",
   },
