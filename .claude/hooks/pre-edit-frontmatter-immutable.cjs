@@ -24,7 +24,8 @@
  * old_string と new_string だけを比べると、`monthsGained` の数字だけ・`sourceUrl` の末尾だけの
  * 置き換えには、キー名が現れないので見えない。
  * 編集後を組み立てられない・現物を読めない・frontmatter を切り出せない・比べ終わらないときは
- * 確認を出す。
+ * 確認を出す。ただし、機体がとても詰まったときと、入力がとても大きいときは、確認が出ないことが
+ * ある(CHECK_TIMEOUT_MS の上のコメント)。
  *
  * 読む書き方の目安(正確な条件は、下の関数とテストを見る):
  *   - 行頭(字下げと `- ` の後ろを含む)の `キー: 値` で、値がその行で終わるもの
@@ -56,6 +57,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { spawnSync } = require("node:child_process");
+const { Worker } = require("node:worker_threads");
 
 const PROTECTED_KEYS = [
   "sourceUrl",
@@ -501,11 +503,28 @@ function run(inputOrRaw, _options = {}) {
 // 比べる処理は子プロセスで走らせ、終わらなければ確認を出す。hook 自身が settings.json の
 // `timeout: 5`(秒)を超えるかメモリ不足で落ちると、確認が出ないまま編集が通る。入力の作り方で
 // 遅くなる処理・大きくなる出力はいくつもあるので、1 つずつ上限を置かずに、ここでまとめて受ける。
-// 受けられないのは、入力の JSON を読むところ。hook 自身が読むので打ち切りが効かず、入力が
-// とても大きいと、確認が出ないことがある。
+// 起動が遅れても 5 秒に間に合うように、打ち切りは hook の起動からも数える。
+// それでも確認が出ないことがある: 入力の JSON は hook 自身が読むので、とても大きいと打ち切りが
+// 効かない。Node が動き出すまでの遅れは数えられない。機体がとても詰まると、打ち切りも時間どおり
+// には効かない。
 const CHECK_TIMEOUT_MS = 3000;
+const CHECK_DEADLINE_MS = 4300;
 const CHECK_HEAP_MB = 512;
 const CHECK_OUTPUT_BYTES = 8 * 1024 * 1024;
+
+const timeLeft = () => {
+  const left = Math.floor(CHECK_DEADLINE_MS - performance.now());
+  return Math.max(1, Math.min(CHECK_TIMEOUT_MS, left));
+};
+
+// 親だけが外から止められると、子を打ち切る相手がいなくなる。比べる処理の間はタイマーが動かない
+// ので、別のスレッドから止める
+function stopItself() {
+  new Worker(
+    `setTimeout(() => process.kill(process.pid, "SIGKILL"), ${CHECK_TIMEOUT_MS + 500})`,
+    { eval: true }
+  ).unref();
+}
 
 function runGuarded(raw) {
   const input = targetInput(raw);
@@ -516,7 +535,7 @@ function runGuarded(raw) {
     {
       input: raw,
       encoding: "utf8",
-      timeout: CHECK_TIMEOUT_MS,
+      timeout: timeLeft(),
       killSignal: "SIGKILL",
       maxBuffer: CHECK_OUTPUT_BYTES,
     }
@@ -545,9 +564,11 @@ module.exports = {
   PROTECTED_KEYS,
   TARGET_PATH_RE,
   CHECK_TIMEOUT_MS,
+  CHECK_DEADLINE_MS,
 };
 
 if (require.main === module) {
+  if (process.argv[2] === "--check") stopItself();
   let data = "";
   process.stdin.setEncoding("utf8");
   process.stdin.on("data", (c) => {

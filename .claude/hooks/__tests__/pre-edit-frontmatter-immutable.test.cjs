@@ -15,6 +15,7 @@ const {
   withParents,
   TARGET_PATH_RE,
   CHECK_TIMEOUT_MS,
+  CHECK_DEADLINE_MS,
 } = require("../pre-edit-frontmatter-immutable.cjs");
 
 // ガードはディスクの現物に編集を当てて比べるので、現物を一時フォルダに置いてから渡す。
@@ -431,8 +432,43 @@ test("空白の多い入力でも探索が線形にとどまる", () => {
 const { spawn, spawnSync } = require("node:child_process");
 const HOOK = path.join(__dirname, "..", "pre-edit-frontmatter-immutable.cjs");
 
-const runCli = (payload) =>
-  spawnSync(process.execPath, [HOOK], { input: payload, encoding: "utf8" });
+const runHook = (hook, payload, ...args) =>
+  spawnSync(process.execPath, [hook, ...args], {
+    input: payload,
+    encoding: "utf8",
+  });
+/** pairs の [前, 後] を順に置き換えた hook の写し */
+const hookCopy = (name, ...pairs) => {
+  let src = fs.readFileSync(HOOK, "utf8");
+  for (const [from, to] of pairs) {
+    assert.equal(src.split(from).length, 2, `${name}: ${from}`);
+    src = src.replace(from, () => to);
+  }
+  const file = path.join(TMP, `${name}.cjs`);
+  fs.writeFileSync(file, src);
+  return file;
+};
+// 打ち切りの時間だけを延ばした写し。時間を見ないテストが、遅い機体で時間切れに化けて赤に
+// なるのを防ぐ
+const PATIENT = hookCopy(
+  "patient",
+  ["CHECK_TIMEOUT_MS = 3000", "CHECK_TIMEOUT_MS = 60_000"],
+  ["CHECK_DEADLINE_MS = 4300", "CHECK_DEADLINE_MS = 60_000"]
+);
+const runCli = (payload) => runHook(PATIENT, payload);
+
+test("CLI: 写しでない本物のファイルも、変更に確認を出し、無関係な入力には黙る", () => {
+  const res = runHook(
+    HOOK,
+    editOn(STRATEGY, "monthsGained: 5", "monthsGained: 9")
+  );
+  assert.equal(res.status, 0);
+  assert.equal(
+    JSON.parse(res.stdout).hookSpecificOutput.permissionDecision,
+    "ask"
+  );
+  assert.equal(runHook(HOOK, "{not json").stdout, "");
+});
 
 test("CLI: 保護フィールドの変更で permissionDecision を stdout に出す", () => {
   const res = runCli(editOn(STRATEGY, "monthsGained: 5", "monthsGained: 9"));
@@ -1363,6 +1399,85 @@ test("CLI: 比べ終わらない入力でも、時間切れやメモリ不足で
   );
 });
 
+test("CLI: 打ち切りは、hook の起動が遅れた分だけ早める", () => {
+  // 起動から 1 秒で打ち切る写しを、1.5 秒遅らせる。残り時間が無いので、すぐ終わる比べ方でも必ず
+  // 打ち切られる。遅れを数えなければ、比べ終わって値が出る。経過した時間は見ない
+  const late = hookCopy(
+    "late",
+    ["CHECK_DEADLINE_MS = 4300", "CHECK_DEADLINE_MS = 1000"],
+    [
+      "if (require.main === module) {",
+      `if (require.main === module) {
+  if (process.argv[2] !== "--check")
+    Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 1500);`,
+    ]
+  );
+  const res = runHook(
+    late,
+    editOn(STRATEGY, "monthsGained: 5", "monthsGained: 9")
+  );
+  assert.equal(res.status, 0);
+  assert.match(reasonOf(res), /did not finish \(ETIMEDOUT\)/);
+});
+
+test("CLI: 比べる処理に渡す時間は、起動から 4.3 秒までの残りで、3 秒を超えない", () => {
+  // 時計を止め、子を起こす代わりに、渡された打ち切りの時間を出す写し
+  for (const [ms, want] of [
+    [0, "3000"],
+    [2300, "2000"],
+    [4400, "1"],
+  ]) {
+    const hook = hookCopy(`left${ms}`, [
+      '"use strict";',
+      `"use strict";
+performance.now = () => ${ms};
+require("node:child_process").spawnSync = (_cmd, _args, { timeout }) => ({ status: 0, stdout: String(timeout), stderr: "" });`,
+    ]);
+    const res = runHook(
+      hook,
+      editOn(STRATEGY, "monthsGained: 5", "monthsGained: 9")
+    );
+    assert.equal(res.stdout, want);
+  }
+});
+
+// 子が自分で止まる時間を 0.6 秒に縮めた写し
+const quickHook = () =>
+  hookCopy("quick", ["CHECK_TIMEOUT_MS = 3000", "CHECK_TIMEOUT_MS = 100"]);
+
+test("CLI: 比べる処理は、打ち切る親がいなくても自分で止まる", () => {
+  const input = seeded(`---${"\n".repeat(200_000)}cost: 1\n`, {
+    tool_name: "Edit",
+    tool_input: {
+      file_path: STRATEGY,
+      old_string: "cost: 1",
+      new_string: "cost: 2",
+    },
+  });
+  const res = spawnSync(process.execPath, [quickHook(), "--check"], {
+    input: JSON.stringify(input),
+    timeout: 30_000,
+  });
+  assert.equal(res.error, undefined);
+  assert.equal(res.signal, "SIGKILL");
+  // 比べ終わってから止まったのなら、結果が出ている
+  assert.equal(String(res.stdout), "");
+});
+
+test("CLI: 子が自分で止まる時間は、入力を待つ hook には掛からない", async () => {
+  const hook = spawn(process.execPath, [quickHook()], {
+    stdio: ["pipe", "ignore", "ignore"],
+  });
+  const exited = new Promise((resolve) =>
+    hook.on("exit", (status, signal) => resolve({ status, signal }))
+  );
+  // hook は、子なら自分を止めている時間が過ぎてから届いた入力も読む
+  await new Promise((resolve) => setTimeout(resolve, 1500));
+  hook.stdin.on("error", () => {});
+  hook.stdin.end("{}");
+  assert.deepEqual(await exited, { status: 0, signal: null });
+});
+
 test("CLI: 本文が大きくても、小さな Edit は変わった値を出す", () => {
   const input = seeded(`---\ncost: 1\n---\n${"本文\n".repeat(20_000)}`, {
     tool_name: "Edit",
@@ -1409,6 +1524,7 @@ test("settings.json が PreToolUse の Edit / Write / MultiEdit にこのガー�
   assert.ok(wired);
   // 比べる処理を打ち切ってから確認を出すまでに、2 つのプロセスの起動の分を残す
   assert.ok(CHECK_TIMEOUT_MS <= 3000);
+  assert.ok(CHECK_DEADLINE_MS <= 4300);
   // 全フックを止める設定があると、配線が残っていても何も走らない
   assert.notEqual(settings.disableAllHooks, true);
 });
